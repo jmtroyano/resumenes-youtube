@@ -1,0 +1,81 @@
+{
+  "video_id": "Qzk-_dA3YG8",
+  "url": "https://www.youtube.com/watch?v=Qzk-_dA3YG8",
+  "titulo": "Por qué Sigo Comprando CONSTELLATION SOFTWARE Pese a la Amenaza de la IA",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-11-28T19:00:22+00:00",
+  "fecha_resumen": "2026-11-28T23:50:46.949749+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "En esta conversación de Inversión Racional, se debate la posición de Constellation Software como principal activo en cartera pese al temor por la disrupción de la inteligencia artificial. El inversor invitado explica que, aunque la IA puede dañar algunas de sus filiales, la empresa cuenta con clientes cautivos, altos costes de cambio y una directiva que ordenó activamente integrar la IA en sus productos. Además, se destaca la disciplina financiera de la compañía, su estructura descentralizada y su capacidad de generar rentabilidades compuestas de doble dígito a 10 años.",
+    "ideas_clave": [
+      "Constellation Software representa entre el 10% y el 15% de la cartera del inversor invitado, manteniéndose como su principal posición.",
+      "El impacto de la inteligencia artificial puede destruir valor en filiales concretas, pero la empresa agrupa más de 1.000 negocios con software crítico y clientes cautivos.",
+      "Aproximadamente el 50% de los ingresos de Constellation Software procede del sector público, donde los costes de sustitución de software son especialmente elevados.",
+      "Hace más de un año la dirección ordenó a todas las filiales auto-disrumpirse e incorporar herramientas de IA para personalizar y mejorar su oferta.",
+      "Tras una caída pronunciada desde la zona de 5.500 hasta cerca de 2.300, el inversor estuvo comprando en las caídas y redujo levemente tras el rebote del 50% para gestionar liquidez.",
+      "La salida del fundador Mark Leonard por motivos de salud no altera la tesis, dado el modelo totalmente descentralizado y la delegación previa del despliegue de capital."
+    ],
+    "tesis_principal": "Constellation Software mantiene una ventaja competitiva sólida basada en costes de cambio elevados, cartera diversificada de más de 1.000 filiales y disciplina en fusiones y adquisiciones, lo que le permitirá aprovechar la IA y seguir generando rentabilidades medias de doble dígito a largo plazo.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Value investing",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "Constellation Software"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Consideran que, aunque la IA amenaza a empresas de software genéricas, compañías con clientes cautivos pueden usarla para aumentar el valor del producto y elevar barreras de entrada."
+      },
+      {
+        "tema": "Value investing",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Se defiende el modelo de negocio 'compounder' serial con ROIC elevado, bajo apalancamiento y asignación disciplinada de capital."
+      },
+      {
+        "tema": "Valoración de mercado y burbujas",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Se redujo exposición cuando las valoraciones eran muy exigentes en máximos y se aumentó de forma agresiva tras la corrección profunda del mercado."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Constellation Software puede ofrecer una rentabilidad media anual de doble dígito a un horizonte de 10 años desde los niveles actuales de valoración.",
+        "activo_o_variable": "Constellation Software",
+        "direccion": "sube",
+        "horizonte": "10 años",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Constellation Software integra más de 1.000 empresas de software vertical en su estructura corporativa.",
+      "Aproximadamente la mitad de la facturación proviene de clientes del sector público, con costes de cambio notablemente altos.",
+      "La cotización cayó desde la zona de 5.500 hasta rondar los 2.300 antes de experimentar un rebote cercano al 50%.",
+      "La compañía opera prácticamente sin deuda y mantiene retornos sobre el capital invertido (ROIC) muy elevados."
+    ],
+    "riesgos_mencionados": [
+      "Disrupción de negocios individuales dentro del conglomerado provocada por la inteligencia artificial.",
+      "Salida de Mark Leonard por problemas de salud.",
+      "Riesgo de valoración en momentos de euforia de mercado."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
