@@ -696,8 +696,28 @@
    "publicado": "2026-11-26T08:34:56+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
+   "intentos": 2,
    "en_cola_desde": "2026-11-26T16:59:35.163789+00:00"
+  },
+  {
+   "video_id": "Z6gkB9uyQyI",
+   "titulo": "Esta DECISIÓN de la Fed Puede HUNDIR los Mercados",
+   "url": "https://www.youtube.com/watch?v=Z6gkB9uyQyI",
+   "publicado": "2026-11-29T11:00:32+00:00",
+   "canal": "Los Locos de Wall Street",
+   "clave_canal": "UCCVIYA5kpLvEToE8Gj8Fszw",
+   "intentos": 1,
+   "en_cola_desde": "2026-11-29T17:55:51.616656+00:00"
+  },
+  {
+   "video_id": "QZv9m5LoHO8",
+   "titulo": "Previsiones IA ¿Utopía? - Cárpatos",
+   "url": "https://www.youtube.com/watch?v=QZv9m5LoHO8",
+   "publicado": "2026-11-29T09:04:00+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-11-29T17:55:51.616656+00:00"
   }
  ],
  "fallidos": {
@@ -756,7 +776,8 @@
   "L_q7QbxBYhg": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
   "fukI-XY3V8o": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "FH1xHnOsNqY": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "QoNYDgP5Ijg": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "QoNYDgP5Ijg": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "OQ4PUNBaRy4": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
  },
  "aviso_config": null
 }
