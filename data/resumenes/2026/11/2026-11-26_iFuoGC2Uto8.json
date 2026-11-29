@@ -1,0 +1,112 @@
+{
+  "video_id": "iFuoGC2Uto8",
+  "url": "https://www.youtube.com/watch?v=iFuoGC2Uto8",
+  "titulo": "7250 resistencia clave SP500 -  Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-11-26T12:53:32+00:00",
+  "fecha_resumen": "2026-11-29T07:42:06.363184+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "En una jornada semifestiva por el cierre de Wall Street con motivo de Acción de Gracias, las bolsas europeas experimentan una sesión lenta pero en positivo. El futuro del S&P 500 intenta rebotar tras formar una vela de vuelta, enfrentándose a una fuerte resistencia cuantitativa entre los 7.250 y 7.300 puntos. En Europa destacan las alzas en defensa, automoción y banca, mientras que JP Morgan atribuye el rebote principalmente a cierres de coberturas.",
+    "ideas_clave": [
+      "Festivo en EE. UU. por Acción de Gracias, lo que genera una sesión de baja volatilidad y volumen reducido en Europa.",
+      "El futuro del Mini S&P 500 rebota tras una vela pin bar alcista, pero encara una resistencia cuantitativa crítica en la zona 7.250-7.300 puntos y el retroceso del 38,2% de Fibonacci.",
+      "JP Morgan señala que las subidas desde mínimos de la sesión previa se debieron casi exclusivamente al cierre de coberturas antes del fin de semana largo.",
+      "Crédit Agricole prevé que los rebalanceos de fin de mes en divisas favorezcan al dólar estadounidense frente al resto.",
+      "Fuerte subida en Europa del sector de defensa impulsado por Babcock (+6%) y las conversaciones de la UE para enviar más armamento a Ucrania.",
+      "El sector automoción repunta un 2,71% al confirmarse que los aranceles de Trump respetan los límites del acuerdo con la Unión Europea.",
+      "Goldman Sachs publica un informe sobre la Bolsa de Taiwán señalando que prohibir las ventas en corto no frenó caídas previas (con descensos medios de entre el 5% y el 28% a seis meses)."
+    ],
+    "tesis_principal": "El mercado experimenta un rebote técnico y sectorial facilitado por cierres de coberturas ante el festivo en Wall Street, pero el S&P 500 se encuentra ante una resistencia cuantitativa decisiva en 7.250-7.300 puntos que determinará la continuidad alcista.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Análisis técnico",
+      "Semiconductores",
+      "Aranceles y comercio",
+      "Bancos",
+      "Dólar y divisas"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Mini S&P 500",
+      "Nasdaq 100",
+      "Dólar",
+      "Babcock",
+      "Nvidia",
+      "Bolsa de Taiwán"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.2,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Wall Street está cerrado y el rebote en futuros se atribuye a cierres técnicos de coberturas ante una fuerte resistencia."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Avances generalizados liderados por materias primas, defensa, banca y automoción tras menores temores arancelarios."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Hay una vela de vuelta alcista pero el índice choca contra la resistencia de 7.250-7.300 y el 38,2% de Fibonacci."
+      },
+      {
+        "tema": "Aranceles y comercio",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Alivio para los fabricantes europeos de automóviles al comprobarse que las medidas arancelarias de Trump no sobrepasan acuerdos previos."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.3,
+        "justificacion": "Crédit Agricole anticipa entradas favorables hacia el dólar por rebalanceo de carteras a fin de mes."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el futuro del Mini S&P 500 consigue superar la zona de 7.250-7.300, podría alcanzar con rapidez la media de 200 sesiones.",
+        "activo_o_variable": "Mini S&P 500",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Los rebalanceos de fin de mes en el mercado de divisas favorecerán al dólar frente a otras divisas.",
+        "activo_o_variable": "Dólar estadounidense",
+        "direccion": "sube",
+        "horizonte": "fin de mes",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Resistencia cuantitativa clave y nivel de retroceso del 38,2% de Fibonacci en el rango 7.250 - 7.300 del futuro del S&P 500.",
+      "Babcock se revaloriza más de un 6% tras lograr un contrato de mantenimiento de submarinos de la Armada británica.",
+      "El sector de automoción europeo repunta un 2,71% tras aclararse el impacto de los aranceles de Trump.",
+      "El sector bancario europeo rebota un 2,38% y materiales básicos sube un 3,51%.",
+      "Estudio de Goldman Sachs: en las seis ocasiones anteriores en las que Taiwán prohibió cortos, el mercado cayó entre un 5% y un 28% de media a los 6 meses."
+    ],
+    "riesgos_mencionados": [
+      "Bloqueo y rechazo en la fuerte resistencia técnica de 7.250-7.300 en el S&P 500.",
+      "Suspensión de envíos de chips de Nvidia y otros fabricantes a cuatro países del sudeste asiático por riesgo de desvío a China.",
+      "Fragilidad del rebote al estar motivado principalmente por cierre de posiciones cortas previo al festivo."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "video_id": "GYjx3sYdo_I",
+  "url": "https://www.youtube.com/watch?v=GYjx3sYdo_I",
+  "titulo": "Causas bajadas explicadas - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-11-25T17:05:47+00:00",
+  "fecha_resumen": "2026-11-29T07:52:04.964783+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza una sesión de fuertes caídas en Wall Street en la víspera de Acción de Gracias, liderada por el desplome del sector tecnológico y del Nasdaq. Explica que la corrección responde a ventas forzadas por rebalanceo de ETFs apalancados, ventas de fondos cuantitativos (CTAs) y un entorno de gamma negativa que amplifica la volatilidad. Además, los datos macroeconómicos en EE. UU. (PIB, PCE y empleo) salieron más fuertes de lo esperado, alejando bajadas de tipos por parte de la Fed. También presenta un proyecto de financiación participativa inmobiliaria a través de la plataforma Urbanitae.",
+    "ideas_clave": [
+      "Caída histórica en víspera de Acción de Gracias: El Nasdaq registra una caída superior al 4%, acercándose a su peor registro histórico en esta fecha (noviembre de 2000 durante la burbuja punto com).",
+      "Ausencia de capitulación: Según Goldman Sachs, en las últimas 33 sesiones han entrado 200.000 millones de dólares netos en ETFs de renta variable estadounidense y 20.000 millones en ETFs apalancados, evidenciando que los inversores continúan comprando las caídas sin capitular.",
+      "Flujos sistemáticos y gamma negativa: Charlie McElligott (Nomura) advierte de ventas obligadas por parte de ETFs apalancados de entre 26.000 y 30.000 millones de dólares al cierre, agravadas por la gamma negativa de los creadores de mercado y ventas sistemáticas de CTAs.",
+      "Datos macro alejan el auxilio de la Fed: Un PCE subyacente del 3,3%, un PIB revisado al 4,3% y peticiones semanales de desempleo en 189.000 descartan apoyos monetarios inmediatos; los derivados descuentan con alta probabilidad tipos más altos.",
+      "Pinchazo en infraestructuras de IA y tensión crediticia: Valores vinculados a infraestructura de IA sufren fuertes desplomes (CoreWeave, Iren, Nebius); los CDS de CoreWeave alcanzan 1.332 puntos básicos (70% de probabilidad de impago implícita) y sus bonos no asegurados rinden al 17%.",
+      "Europa como cobertura ('hedge') de la IA: Goldman Sachs muestra que en los 8 episodios de corrección por IA desde 2023, el índice STOXX 600 europeo ha batido sistemáticamente al S&P 500 y al Nasdaq.",
+      "Publicidad de inversión inmobiliaria (Urbanitae): Proyecto de préstamo para refinanciación de un apartotel de 106 apartamentos en Playa de las Américas (Tenerife) con un 9,75% de rentabilidad anual a 24 meses y LTV del 54,5%."
+    ],
+    "tesis_principal": "El mercado bursátil estadounidense sufre una profunda corrección mecánica y fundamental provocada por ventas sistemáticas forzadas, el desinfle de la burbuja de infraestructuras de IA y unos datos macroeconómicos demasiado sólidos que impiden a la Reserva Federal relajar su política monetaria.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Bonos y renta fija",
+      "Liquidez y crédito",
+      "Valoración de mercado y burbujas",
+      "Bolsa Europa",
+      "Inmobiliario y vivienda",
+      "Análisis técnico",
+      "Aranceles y comercio"
+    ],
+    "activos_mencionados": [
+      "Nasdaq 100",
+      "S&P 500",
+      "Dow Jones",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "STOXX Europe 600",
+      "VIX",
+      "CoreWeave",
+      "Nebius",
+      "Iren",
+      "Nvidia",
+      "Apple",
+      "Tesla",
+      "Amazon",
+      "Alphabet",
+      "Oro",
+      "Petróleo",
+      "Bitcoin",
+      "Bono del Tesoro EE. UU. a 10 años",
+      "Bono del Tesoro EE. UU. a 30 años",
+      "Bund alemán"
+    ],
+    "sentimiento_general": "muy bajista",
+    "puntuacion_sentimiento": -0.85,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.9,
+        "justificacion": "Fuertes caídas generalizadas, niveles técnicos rotos a la baja, ventas forzadas por derivados y ausencia de capitulación compradora."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.95,
+        "justificacion": "Desplomes agudos en empresas de infraestructura de IA y dudas severas sobre la rentabilización y financiación de su elevado capex."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "La fortaleza económica y de la inflación descarta bajadas de tipos y eleva la probabilidad de que la Fed mantenga una postura dura."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "Tensión notable en el mercado crediticio de empresas tecnológicas con disparada de CDS y rendimientos de bonos al 17%."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Aunque cae hoy, Goldman Sachs resalta que el STOXX 600 funciona históricamente como cobertura frente al pinchazo tecnológico estadounidense."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "La deuda soberana estadounidense y europea actúa claramente como activo refugio durante la jornada."
+      },
+      {
+        "tema": "Inmobiliario y vivienda",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se presenta como alternativa de diversificación patrimonial a través de un proyecto de deuda crowdlending patrocinado."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Los fondos de control de volatilidad venderán aproximadamente 8.000 millones de dólares adicionales en la siguiente sesión completa debido a la fuerte caída.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Los fondos cuantitativos (CTAs) tendrán que vender 68.000 millones de dólares en renta variable en los próximos 5 días según Goldman Sachs.",
+        "activo_o_variable": "Renta variable global / EE. UU.",
+        "direccion": "baja",
+        "horizonte": "5 días",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Si el S&P 500 cierra por segunda semana consecutiva bajo su media de 50 semanas, las estadísticas históricas apuntan a nuevas caídas a 1 y 3 meses (mediana de -5,6%).",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "3 meses",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El Nasdaq cae más de un 4%, la segunda mayor caída en víspera de Acción de Gracias tras el 22 de noviembre de 2000 (-4,04%).",
+      "Goldman Sachs reporta que en las últimas 33 sesiones han entrado 200.000 millones de dólares netos en ETFs de renta variable estadounidense y 20.000 millones en apalancados.",
+      "Charlie McElligott cuantifica en 19.500 millones de dólares las ventas automáticas de ETFs apalancados, sumando 5.700 millones extra por cada 1% adicional de caída.",
+      "El índice VIX se dispara un 24,8% situándose por encima de 33 puntos, marcando un nivel de volatilidad que históricamente solo se da en 2 de cada 1.000 días.",
+      "El deflactor PCE subyacente se sitúa en el 3,3% frente al 3,2% esperado, y el general en el 3,8%.",
+      "El PIB de EE. UU. del tercer trimestre se revisó al alza al 4,3% (frente al 3,5% esperado) y las peticiones de subsidio por desempleo bajaron a 189.000 (mínimos en décadas).",
+      "Los CDS de CoreWeave suben a 1.332 puntos básicos (1,33 millones por cada 10 millones asegurados) y la rentabilidad de sus bonos 2031 alcanza el 17%.",
+      "En los 8 episodios de desplome tecnológico desde 2023, el STOXX 600 subió de media un 0,7% frente a pérdidas del 4% en el S&P 500 y del 11% en el Nasdaq."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de liquidez y ventas en cascada por rebalanceo de fondos sistemáticos y gamma negativa.",
+      "Incapacidad o encarecimiento extremo de la refinanciación para empresas intensivas en capex de inteligencia artificial.",
+      "Deterioro crediticio e impago en deuda de proveedores de computación e infraestructura de IA.",
+      "Amenaza de nuevos aranceles comerciales anunciados por Trump (40% a China, 15-20% a Europa, Corea y Japón).",
+      "Riesgos de retrasos en refinanciación, desocupación o iliquidez en proyectos inmobiliarios."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Charlie McElligott (citado)",
+      "Mike Zaccardi (citado)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

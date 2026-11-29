@@ -1,0 +1,147 @@
+{
+  "video_id": "BDt9ZMxJUyQ",
+  "url": "https://www.youtube.com/watch?v=BDt9ZMxJUyQ",
+  "titulo": "Gobiernos rescatan bolsas - Las 4 claves de la semana Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-11-28T11:26:41+00:00",
+  "fecha_resumen": "2026-11-29T07:39:54.497268+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la reciente purga en los valores vinculados a la inteligencia artificial y el posterior rebote propiciado por las intervenciones de gobiernos como los de EE. UU., China, Corea del Sur y Taiwán para evitar mayores caídas bursátiles. A corto plazo, múltiples indicadores técnicos de estrés y la estacionalidad positiva de diciembre sugieren la continuidad del rebote, a pesar de que el volumen negociado ha sido muy escaso. Sin embargo, a medio plazo advierte de graves problemas estructurales, como el colapso del flujo de caja libre de los hiperescaladores, la depreciación acelerada de los chips y una descomunal oferta de deuda corporativa estimada para 2027.",
+    "ideas_clave": [
+      "La corrección bursátil reciente no ha mostrado signos de capitulación real: el indicador de apetito por el riesgo de Goldman Sachs cerró en -0,9 (lejos de la zona de capitulación en -2,0) y los gestores institucionales de 'dinero lento' mantienen niveles de liquidez en el 3,6%.",
+      "El rebote de las bolsas ha sido impulsado directamente por intervenciones estatales: el respaldo político a Nvidia en EE. UU., fondos soberanos de rescate en China y Corea del Sur, y la prohibición de posiciones cortas en Taiwán.",
+      "A corto plazo, la señal de 'Estrés Crítico' de Bank of America se ha activado (en 15 de 16 ocasiones históricas el mercado estuvo a menos de un 5% del suelo) y el oscilador McClellan junto a bandas de desviación de 20 sesiones apoyan un rebote negociable.",
+      "La estacionalidad histórica respalda las alzas en diciembre: según Pictet, desde 1928, en los 11 años donde el S&P 500 subía más del 10% hasta octubre y caía en noviembre, diciembre cerró en positivo el 100% de las veces con una subida media del +3,9%.",
+      "Los hiperescaladores de IA afrontan un grave deterioro de caja: se proyecta que en 2027 necesitarán emitir hasta 985.000 millones de dólares en deuda e inversiones para cubrir el capex, mientras que más de la mitad del gasto se destinará a reponer chips cuya vida útil se deprecia drásticamente.",
+      "El mercado de cobre sufre distorsiones extremas: los inventarios en almacenes estadounidenses se han multiplicado por nueve (hasta ~732.000 toneladas oficiales y 1,6 Mt estimadas) por el adelanto preventivo ante aranceles, mientras que la demanda real para centros de datos solo representa el 1,7% del total global.",
+      "Michael Hartnett (BofA) plantea tres escenarios para el S&P 500 en 2027: 6.666 puntos si hay aterrizaje duro, 7.777/7.800 como escenario base de aterrizaje suave, y 8.888 puntos si los gobiernos reactivan la burbuja de IA sin aterrizaje."
+    ],
+    "tesis_principal": "El rebote actual de las bolsas responde a intervenciones gubernamentales coordinadas y cuenta con apoyo técnico y estacional a corto plazo, pero no ha existido una capitulación real y la rentabilidad de las inversiones en infraestructura de inteligencia artificial enfrenta riesgos financieros críticos hacia 2027.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Materias primas",
+      "Oro y metales",
+      "Bonos y renta fija",
+      "Análisis técnico",
+      "Valoración de mercado y burbujas",
+      "Liquidez y crédito"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Nvidia",
+      "Dell",
+      "CoreWeave",
+      "FTSE 100",
+      "Oro",
+      "Cobre",
+      "Petróleo Brent",
+      "Bitcoin",
+      "EUR/USD",
+      "USD/JPY",
+      "Bono EE. UU. a 10 años",
+      "Bono EE. UU. a 30 años",
+      "Russell 2000"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.15,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "A corto plazo los indicadores de sobreventa y la estacionalidad de fin de año favorecen subidas, pero la falta de capitulación y los problemas de beneficios ensombrecen el horizonte."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "El capex excesivo, la rápida obsolescencia del hardware y la masiva emisión de deuda proyectada para 2027 amenazan la rentabilidad y sostenibilidad del sector."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "La reciente corrección se debió a su uso como cajero automático para cubrir llamadas de margen ('margin calls'), manteniendo Goldman Sachs y BofA objetivos alcistas hacia 4.600 - 5.000 dólares la onza."
+      },
+      {
+        "tema": "Materias primas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "En el cobre existe un exceso descomunal de inventarios acumulados en EE. UU. pendientes de salir al mercado y una exagerada atribución de su demanda a la inteligencia artificial."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Según Michael Hartnett, los bonos se encuentran en mínimos relativos de rentabilidad a 100 años y ofrecen una excelente oportunidad contraria frente a la renta variable hacia 2027."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Goldman Sachs prevé que el oro subirá a 4.210 $ en 3 meses, 4.290 $ en 6 meses y 4.610 $ en 12 meses.",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "12 meses",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Bank of America pronostica el oro en 5.000 $ la onza para finales de 2027.",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Bank of America proyecta el cobre en 16.000 $ la tonelada para finales de 2027.",
+        "activo_o_variable": "Cobre",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "baja"
+      },
+      {
+        "afirmacion": "El S&P 500 alcanzará 7.777 o 7.800 puntos en 2027 en el escenario base de BofA, con riesgo de caer a 6.666 en aterrizaje duro o dispararse a 8.888 si resurge la burbuja de IA.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Diciembre tiene una altísima probabilidad estadística de registrar subidas en el S&P 500 tras un noviembre en negativo dentro de un año alcista.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "sube",
+        "horizonte": "1 mes",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El Nasdaq perdió 8 billones de dólares de capitalización en 30 sesiones previas al rebote, y solo Nvidia destruyó 2,7 billones (equivalente a todo el FTSE 100 de Londres).",
+      "Los hedge funds VIP registraron un rendimiento inferior en 14 puntos porcentuales frente al S&P 500 a 6 meses, nivel solo visto en 2008 y 2022.",
+      "La exposición de los hogares estadounidenses a la bolsa alcanza un récord histórico del 38% de sus activos financieros netos, superando el 31% del pico de la burbuja puntocom del 2000.",
+      "Para 2027, el gasto e inversiones en infraestructura de IA sumarán 985.000 millones de dólares entre deuda de hiperescaladores (440.000 M$) y financiación de proyectos (545.000 M$).",
+      "Una GPU Nvidia B300 conserva entre el 78% y 81% de su valor al primer año, pero se deprecia al 12%-21% en su quinto año, obligando a constantes reinversiones masivas.",
+      "El CDS a 5 años de CoreWeave se disparó a 1.411 puntos básicos, reflejando una probabilidad implícita de quiebra del 75%.",
+      "Las existencias de cobre en almacenes privados y oficiales de EE. UU. pasaron de unas 83.800 toneladas en marzo de 2025 a más de 731.000 toneladas en noviembre de 2026."
+    ],
+    "riesgos_mencionados": [
+      "Crisis de crédito y eventos de impago en compañías sobreendeudadas de computación e infraestructura de IA.",
+      "Falta de suministro eléctrico e infraestructuras de red para satisfacer la demanda de los centros de datos (como la discrepancia en Texas de 438 GW solicitados frente a 105 GW de capacidad).",
+      "Sobrevaloración de sectores defensivos tradicionales (inmobiliario cotizando a un PER de 35,4x y consumo básico a 24,5x) provocada por la excesiva rotación de capital.",
+      "Revisión a la baja de las previsiones de beneficios corporativos en tecnología e IA, lo que encarecería bruscamente los múltiplos PER reales.",
+      "Desplome de los precios del cobre si los inventarios masivos acumulados en EE. UU. se liquidan en el mercado internacional."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

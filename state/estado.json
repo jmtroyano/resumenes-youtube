@@ -613,7 +613,10 @@
   "7XzJzPiiLEA": "2026-11-28T07:59:16.585970+00:00",
   "s-vH0NeYPwY": "2026-11-28T08:13:07.216220+00:00",
   "3BaRUK5R8ZE": "2026-11-28T17:46:29.437716+00:00",
-  "Qzk-_dA3YG8": "2026-11-28T23:50:48.504399+00:00"
+  "Qzk-_dA3YG8": "2026-11-28T23:50:48.504399+00:00",
+  "BDt9ZMxJUyQ": "2026-11-29T07:39:57.773140+00:00",
+  "iFuoGC2Uto8": "2026-11-29T07:42:07.892088+00:00",
+  "GYjx3sYdo_I": "2026-11-29T07:52:08.024355+00:00"
  },
  "cola": [
   {
@@ -677,16 +680,6 @@
    "en_cola_desde": "2026-11-24T23:55:45.252390+00:00"
   },
   {
-   "video_id": "GYjx3sYdo_I",
-   "titulo": "Causas bajadas explicadas - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=GYjx3sYdo_I",
-   "publicado": "2026-11-25T17:05:47+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 2,
-   "en_cola_desde": "2026-11-25T19:22:12.034456+00:00"
-  },
-  {
    "video_id": "C8iLEJFmhiw",
    "titulo": "Nasdaq pierde todo lo ganado el día del rebote - Media sesión Cárpatos",
    "url": "https://www.youtube.com/watch?v=C8iLEJFmhiw",
@@ -697,34 +690,14 @@
    "en_cola_desde": "2026-11-25T19:22:12.034456+00:00"
   },
   {
-   "video_id": "iFuoGC2Uto8",
-   "titulo": "7250 resistencia clave SP500 -  Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=iFuoGC2Uto8",
-   "publicado": "2026-11-26T12:53:32+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-11-26T16:59:35.163789+00:00"
-  },
-  {
    "video_id": "EtjN0ABL_ig",
    "titulo": "¿Por que se dio la vuelta al alza WS? - Apertura Cárpatos",
    "url": "https://www.youtube.com/watch?v=EtjN0ABL_ig",
    "publicado": "2026-11-26T08:34:56+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
+   "intentos": 1,
    "en_cola_desde": "2026-11-26T16:59:35.163789+00:00"
-  },
-  {
-   "video_id": "BDt9ZMxJUyQ",
-   "titulo": "Gobiernos rescatan bolsas - Las 4 claves de la semana Cárpatos",
-   "url": "https://www.youtube.com/watch?v=BDt9ZMxJUyQ",
-   "publicado": "2026-11-28T11:26:41+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 2,
-   "en_cola_desde": "2026-11-28T17:36:47.810649+00:00"
   }
  ],
  "fallidos": {
