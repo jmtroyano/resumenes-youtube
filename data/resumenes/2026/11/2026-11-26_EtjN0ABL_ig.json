@@ -1,0 +1,136 @@
+{
+  "video_id": "EtjN0ABL_ig",
+  "url": "https://www.youtube.com/watch?v=EtjN0ABL_ig",
+  "titulo": "¿Por que se dio la vuelta al alza WS? - Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-11-26T08:34:56+00:00",
+  "fecha_resumen": "2026-11-30T00:35:57.416253+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la fuerte remontada intradía de Wall Street previa a la festividad de Acción de Gracias, explicando que el rebote no respondió a noticias milagrosas sino a un agotamiento de vendedores en un entorno de bajísima liquidez. Goldman Sachs atribuye el giro a la intervención de ETFs, ausencia de institucionales y la reducida exposición previa de hedge funds a la IA. El cierre de mes contará con el soporte de flujos compradores por rebalanceo de pensiones estimados en 15.500 millones de dólares, mientras analistas como BTIG y UBS mantienen visiones opuestas sobre la continuidad de las caídas.",
+    "ideas_clave": [
+      "La recuperación de Wall Street (rebote del 3% desde mínimos en el S&P 500) se produjo sin un detonante claro, por agotamiento vendedor y escasa liquidez en el libro de órdenes según Goldman Sachs.",
+      "La actividad institucional en la mesa de Goldman fue de apenas 2 sobre 10 debido al puente de Acción de Gracias, dejando el mercado en manos de inversores minoristas y flujos de ETFs (37% del volumen negociado).",
+      "Los hedge funds mantienen una exposición neta a la inteligencia artificial de solo el 21% (mínimos de varios años), por lo que bastó el cese de ventas para propiciar un fuerte rebote.",
+      "El rebalanceo de fin de mes aportará compras estimadas por Goldman Sachs en 15.500 millones de dólares en renta variable estadounidense por parte de fondos de pensiones.",
+      "Jonathan Krinsky (BTIG) prevé que continúe la corrección del S&P 500 hacia el rango 6.400-6.500 puntos tras la volatilidad semanal en el Nasdaq.",
+      "Keith Parker (UBS) activa su primera señal táctica de alerta temprana de compra desde la primavera, defendiendo comprar caídas dado el abaratamiento del PER tecnológico a 12x.",
+      "Apple se consolida como activo de cobertura o refugio frente a las caídas del sector de inteligencia artificial por su menor dependencia de los hiperescaladores.",
+      "Niveles técnicos clave para el S&P 500: fuerte resistencia en 7.250-7.300 puntos y media de 200 sesiones, con gran soporte en los 7.000 puntos por concentración de gamma."
+    ],
+    "tesis_principal": "El violento rebote de Wall Street respondió principalmente a factores técnicos de microestructura (falta de liquidez, parón de ventas y flujos de ETFs) en vísperas de festivo, y no a una resolución definitiva de las tensiones del mercado ni del sector tecnológico.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Liquidez y crédito",
+      "Fondos indexados y ETFs",
+      "Análisis técnico",
+      "Aranceles y comercio"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Dow Jones",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "Ibex 35",
+      "Apple",
+      "Nvidia",
+      "CoreWeave",
+      "Anthropic",
+      "Dólar (Bloomberg Dollar Index)"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Existe gran disparidad entre analistas y el rebote carece de volumen institucional en una fase muy volátil e inestable."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Persisten dudas sobre costes y financiación en empresas como CoreWeave, aunque el posicionamiento de los fondos es muy bajo."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "La liquidez del libro de órdenes estuvo en mínimos, amplificando violentamente los movimientos en ambas direcciones."
+      },
+      {
+        "tema": "Fondos indexados y ETFs",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Se proyectan fuertes flujos de compra por rebalanceo de pensiones de fin de mes de 15.500 millones de dólares."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "El oscilador McClellan ofrece una incipiente señal de compra (+4,92) pero el S&P 500 afronta fuertes resistencias en 7.250-7.300 puntos."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Jonathan Krinsky de BTIG anticipa que lo más probable es que continúe la caída del S&P 500 hacia los 6.400-6.500 puntos en los próximos 30 días.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "30 días",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Keith Parker de UBS predice que es momento de comprar caídas ante la activación de una señal táctica positiva temprana y valoraciones atractivas en computación de IA.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Goldman Sachs proyecta compras obligadas por rebalanceo de fin de mes de 15.500 millones de dólares en acciones estadounidenses para fondos de pensiones.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Jonathan Krinsky estima que el camino de menor resistencia para el índice del dólar sigue siendo al alza tras superar su resistencia de 18 meses.",
+        "activo_o_variable": "Dólar y divisas",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El S&P 500 rebotó un 3% desde mínimos intradía para cerrar con un leve descenso del 0,25%, mientras el Nasdaq recortó desde más de un -4% hasta el -0,64%.",
+      "La amplitud de mercado en el NYSE arrojó 1.948 valores al alza frente a 774 a la baja, situando el oscilador McClellan en +4,92.",
+      "La actividad institucional en la mesa de Goldman Sachs registró un nivel de 2 sobre 10, reflejando la ausencia de manos fuertes.",
+      "Los bonos de CoreWeave con vencimiento en 2032 cotizaban con un rendimiento del 16,89% frente a un cupón de emisión del 9,62%.",
+      "Los fondos de pensiones de EE. UU. deben ejecutar compras por 15.500 millones de dólares para el reajuste mensual (percentil 67 de los últimos 3 años y 84 desde 2000).",
+      "La exposición neta de hedge funds a la IA se redujo al 21%, el nivel más bajo desde septiembre de 2025.",
+      "Al cierre se ejecutaron órdenes MOC compradoras por valor de 7.600 millones de dólares."
+    ],
+    "riesgos_mencionados": [
+      "Inestabilidad y dudas en la refinanciación de deuda vinculada a IA (colocación inminente de 4.500 millones de CoreWeave).",
+      "Peligro de 'flash crashes' o bandazos violentos provocados por la extrema escasez de liquidez en las órdenes de mercado.",
+      "Revisión en perspectiva negativa del rating crediticio (AA) de Nvidia por parte de Standard & Poor's tras polémicas internas.",
+      "Posible impacto negativo en el consumo si se desvanece el efecto riqueza de cara a la campaña del Black Friday tras las recientes correcciones bursátiles."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Jonathan Krinsky (BTIG)",
+      "Keith Parker (UBS)"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

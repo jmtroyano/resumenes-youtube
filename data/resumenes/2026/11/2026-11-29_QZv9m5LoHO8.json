@@ -1,0 +1,116 @@
+{
+  "video_id": "QZv9m5LoHO8",
+  "url": "https://www.youtube.com/watch?v=QZv9m5LoHO8",
+  "titulo": "Previsiones IA ¿Utopía? - Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-11-29T09:04:00+00:00",
+  "fecha_resumen": "2026-11-30T00:32:08.586128+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza las previsiones financieras exigidas al sector de la inteligencia artificial, calificándolas de desmesuradas frente al enorme CAPEX invertido. Compara el momento actual con la burbuja puntocom de 2000, recordando cómo las previsiones de firmas como Cisco o la demanda de fibra óptica tardaron años en cumplirse mientras los precios y acciones colapsaban. Muestra datos macroeconómicos que evidencian que los ingresos proyectados para la IA exigirían facturar más que industrias globales enteras o el PIB de potencias mundiales. Concluye advirtiendo, mediante un informe de Mizuho, del riesgo de severas correcciones en el S&P 500 si el ritmo de inversión en centros de datos e IA se frena.",
+    "ideas_clave": [
+      "Paralelismo con la burbuja puntocom: En el año 2000 las previsiones de publicidad online, despliegue de fibra y ventas de Cisco tardaron entre 4 y 12 años más de lo prometido en cumplirse, provocando que Cisco tardara 25 años y el Nasdaq 15 años en recuperar máximos.",
+      "Desproporción en la cadena de valor: Por cada dólar que ingresan laboratorios de IA como OpenAI o Anthropic, Nvidia ingresa más de 4 dólares solo en chips, replicando el patrón histórico de 'picos y palas'.",
+      "Metas de facturación inalcanzables: Para cumplir las proyecciones de 2 a 3 billones de dólares anuales en 2028-2030, los ingresos de la IA deberían crecer entre un 78% y un 150% anual sin un solo tropiezo.",
+      "Comparación macroeconómica abrumadora: Se exige a la IA facturar más que todo el mercado global del software (1,47 billones $), el turismo mundial (2 billones $) o el gasto militar conjunto del planeta (2,9 billones $), alcanzando niveles comparables al PIB de Alemania o Japón en 2031 (6 billones $).",
+      "El agujero financiero según Gartner: Para 2030 se requieren 8,5 billones de dólares en ingresos acumulados para pagar los centros de datos, pero Gartner solo proyecta 3,6 billones, dejando un déficit de 4,9 billones y provocando el cierre de más del 80% de las 'neoclouds'.",
+      "Utopía en suscripciones de usuarios: Para que OpenAI y competidores facturasen 2 billones $ con suscripciones estándar de 20 $/mes, se necesitarían 8.300 millones de suscriptores de pago, una cifra superior a la población mundial entera.",
+      "Riesgo de participaciones cruzadas y circularidad: El estudio de Mizuho alerta de que si el CAPEX se estanca o cae, las minusvalías contables por desvalorización de empresas no cotizadas de IA arrastrarían al S&P 500 desde los 7.781 proyectados en el caso base hasta niveles de 6.255 o incluso 5.071 puntos."
+    ],
+    "tesis_principal": "Aunque la inteligencia artificial es una revolución tecnológica real y transformadora, las expectativas de monetización a corto y medio plazo para justificar el descomunal CAPEX son irreales, lo que generará cuantiosas pérdidas a los inversores que financian la infraestructura hoy.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Valoración de mercado y burbujas",
+      "Bolsa EE. UU.",
+      "Resultados empresariales",
+      "Semiconductores"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq",
+      "Nvidia",
+      "Microsoft",
+      "Amazon",
+      "Cisco",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.6,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Las exigencias de ingresos para sostener el CAPEX en IA son irreales y generarán un agujero financiero multimillonario en los centros de datos."
+      },
+      {
+        "tema": "Valoración de mercado y burbujas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Las valoraciones descuentan un crecimiento perfecto sin margen de error, con fuerte riesgo de pinchazo por circularidad contable."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Un recorte o estancamiento del gasto en IA por parte de las grandes tecnológicas castigaría con fuerza las valoraciones del S&P 500."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Actualmente los fabricantes de chips como Nvidia absorben la gran mayoría de los ingresos, pero afrontan riesgo de sobreoferta similar a la fibra óptica en 2001."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La IA triunfará tecnológicamente pero sus inversores actuales van a sufrir graves pérdidas monetarias al no llegar los ingresos a tiempo.",
+        "activo_o_variable": "Sector tecnológico / Inversión en IA",
+        "direccion": "baja",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Más del 80% de las empresas 'neoclouds' dejarán de operar de forma independiente antes de 2030 al no poder sostener los costes de los centros de datos.",
+        "activo_o_variable": "Empresas 'neoclouds'",
+        "direccion": "baja",
+        "horizonte": "2030",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si el CAPEX de IA se estanca o se reduce y desaparecen las plusvalías latentes cruzadas, el S&P 500 sufriría caídas de valoración significativas hacia 6.255 o 5.663 puntos.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "En la burbuja del 2000, la publicidad online en EE. UU. ingresó 9.626 millones $ en 2004 frente a los 22.000 millones esperados; el objetivo tardó 8 años en alcanzarse en lugar de 4.",
+      "El coste mensual de un circuito de fibra óptica STM-1 pasó de 208.000 $ en 1999 a 4.400 $ en 2003, un derrumbe del 97,9%.",
+      "Cisco preveía en el 2000 un crecimiento de ventas de entre 50% y 60%, pero en 2001 solo creció 18%, perdió 1.014 millones $ y tardó 5 años en alcanzar su meta de facturación.",
+      "Por cada 1 $ de coste en centros de datos, se necesitan casi 3 $ de facturación al cliente final para cubrir amortización, márgenes del data center, creador del modelo y aplicación.",
+      "Nvidia factura anualmente unos 430 millones $ en chips para centros de datos frente a unos 105 millones $ de ingresos anualizados conjuntos de OpenAI y Anthropic.",
+      "Para justificar el CAPEX en 2028 se proyecta una exigencia de facturación de 1,5 a 2 billones $ (Apollo), 3 billones $ en 2030 (The Economist) y 6 billones $ en 2031 (Bain).",
+      "Gartner calcula que los propietarios de centros de datos necesitarán 8,5 billones $ acumulados a 2030, pero prevé ingresos de solo 3,6 billones $, dejando un agujero de 4,9 billones $ y 3,5 billones $ en activos en pérdidas.",
+      "El S&P 500, según el banco Mizuho, caería desde 7.781 puntos hasta 6.847 si simplemente se esfuman las plusvalías no realizadas de participaciones en IA, y hasta 6.255 si el CAPEX queda plano."
+    ],
+    "riesgos_mencionados": [
+      "Colapso de rentabilidad del CAPEX por expectativas de ingresos inasumibles.",
+      "Riesgo de circularidad financiera entre grandes tecnológicas con participaciones cruzadas en startups de IA no cotizadas.",
+      "Sobrecapacidad e hiperdeflación de precios en infraestructuras y centros de datos, similar al exceso de cable de fibra óptica en 2001.",
+      "Quiebra o absorción forzosa de más del 80% de proveedores independientes de infraestructura 'neocloud'."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

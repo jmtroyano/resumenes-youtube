@@ -1,0 +1,156 @@
+{
+  "video_id": "Z6gkB9uyQyI",
+  "url": "https://www.youtube.com/watch?v=Z6gkB9uyQyI",
+  "titulo": "Esta DECISIÓN de la Fed Puede HUNDIR los Mercados",
+  "canal": "Los Locos de Wall Street",
+  "handle": "@locosdewallstreet",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-11-29T11:00:32+00:00",
+  "fecha_resumen": "2026-11-30T00:28:10.678353+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Antonio Hidalgo repasa la semana en los mercados financieros, marcada por un rebote generalizado pero con el S&P 500 manteniéndose por debajo de su media móvil de 200 días y en niveles de gamma negativa. Analiza los datos macroeconómicos de EE. UU. (PIB al 4,3% e inflación persistente) que elevan las probabilidades de un endurecimiento o tipos más altos por parte de la Fed. Además, profundiza en el informe trimestral de Leopold Aschenbrenner sobre inteligencia artificial, detallando sus tesis alcistas en Anthropic, semiconductores de memoria y neoclouds, frente a su visión bajista sobre gigantes del software tradicional y el hardware a largo plazo.",
+    "ideas_clave": [
+      "La bolsa estadounidense experimentó una semana de fuerte rebote (S&P 500 +2,06%, Nasdaq +2,26%), aunque los índices continúan por debajo de la media móvil de 200 sesiones y en régimen de gamma negativa hasta los vencimientos de diciembre.",
+      "El sentimiento inversor sigue anclado en 'miedo extremo' (ratio put/call en torno a 0,85 y lectura de 25), lo que históricamente ha abierto oportunidades tácticas de rebote.",
+      "Los datos económicos en EE. UU., con un crecimiento del PIB del tercer trimestre revisado al alza al 4,3% y una inflación PCE del 3,8% interanual, dan argumentos a los halcones y descuentan casi con certeza una subida de 25 puntos básicos según Polymarket.",
+      "El informe de Leopold Aschenbrenner (SALP) sostiene que el gasto en capex de IA de los hiperescaladores no se frenará y podría alcanzar los 780.000 millones de dólares para 2026-2027.",
+      "Aschenbrenner proyecta que OpenAI y Anthropic podrían superar conjuntamente un run-rate de 1 billón de dólares en ingresos anualizados para finales de 2027.",
+      "Se identifican como grandes oportunidades asimétricas los fabricantes de memoria (SK Hynix, Samsung, Kioxia) cotizando cerca de 1x beneficios de 2027, y las neoclouds (CoreWeave, Nebius, Iren).",
+      "Por el contrario, Aschenbrenner prevé que la propia IA destruirá las ventajas competitivas de las compañías de software tradicional (Salesforce, Adobe, ServiceNow) y convertirá a Nvidia en una commodity a largo plazo."
+    ],
+    "tesis_principal": "Aunque los mercados rebotan tras semanas de caídas, la persistente fortaleza macroeconómica estadounidense y la incertidumbre en torno a la rentabilidad del masivo capex en IA exigen cautela, favoreciendo estrategias con opciones y apuestas selectivas en infraestructura crítica (memoria y neoclouds) frente al software tradicional.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Fed y tipos de interés EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Crecimiento y recesión",
+      "Inflación",
+      "Materias primas",
+      "Oro y metales",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq Composite",
+      "VIX",
+      "Nvidia",
+      "Anthropic",
+      "OpenAI",
+      "SK Hynix",
+      "Samsung",
+      "Kioxia",
+      "SanDisk",
+      "CoreWeave",
+      "Nebius",
+      "Iren",
+      "Microsoft",
+      "Amazon",
+      "Alphabet (Google)",
+      "Meta",
+      "Salesforce",
+      "Adobe",
+      "Tesla",
+      "Petróleo (WTI)",
+      "Oro",
+      "Plata",
+      "Cobre"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Semana de subidas pero el S&P 500 sigue por debajo de su media móvil de 200 días y en estructura de gamma negativa con alta volatilidad."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "La fortaleza económica (PIB al 4,3%) y la inflación persistente fuerzan a la Fed a mantener una postura dura o elevar tipos de interés."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "alcista",
+        "puntuacion": 0.45,
+        "justificacion": "El crecimiento de la demanda de computación e ingresos de modelos frontera se mantiene exponencial, aunque el software clásico corre riesgo de disrupción."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Muy positivo para memorias (SK Hynix, Samsung) por valoraciones extremas, pero con dudas a largo plazo sobre los márgenes de fabricantes de GPU como Nvidia."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Fuerte rebote del oro sobre los 3.500 dólares y de metales industriales tras los estímulos y rescate anunciados por China."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La Reserva Federal incrementará los tipos de interés en 25 puntos básicos en su reunión de diciembre con un 94% de probabilidad según el mercado.",
+        "activo_o_variable": "Tipos de interés de la Fed",
+        "direccion": "sube",
+        "horizonte": "diciembre 2026",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Goldman Sachs sitúa el rango del S&P 500 en torno a 5.800 puntos si las valoraciones se normalizan y hasta 8.100 si regresa la confianza.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "lateral",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "OpenAI y Anthropic superarán conjuntamente un run-rate de 1 billón de dólares (1T americano) en ingresos anualizados para finales de 2027.",
+        "activo_o_variable": "Ingresos anualizados de OpenAI y Anthropic",
+        "direccion": "sube",
+        "horizonte": "finales de 2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "En 2027 la robótica experimentará un momento disruptivo similar al lanzamiento de ChatGPT.",
+        "activo_o_variable": "Desarrollo del sector de la robótica",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "El precio de la acción de Anthropic podría dirigirse a los 80 dólares a corto plazo según el nivel de Max Pain de opciones.",
+        "activo_o_variable": "Acción de Anthropic",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "baja"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El S&P 500 subió un 2,06% y el Nasdaq un 2,26% en la semana, pero el S&P se mantiene por debajo de su media de 200 sesiones.",
+      "El ratio Put/Call bajó de casi 1,00 a cerca de 0,85, mientras el indicador de miedo y codicia se sitúa en 25 (miedo extremo).",
+      "El PIB de EE. UU. en el tercer trimestre creció un 4,3% frente al 3,5% estimado en su segunda lectura.",
+      "La inflación PCE mensual fue del 0,3% y la anualizada del 3,8%, superando previsiones en su componente subyacente.",
+      "Nvidia rebotó un 31% en una sola sesión el lunes tras el regreso de Jensen Huang, sumando 952.000 millones de dólares en valor de mercado, aunque acumula una caída del 30% a un mes.",
+      "El fondo de Leopold Aschenbrenner cayó un 65% en el tercer trimestre de 2026, pero acumula un +88,5% anualizado hasta septiembre operando actualmente sin apalancamiento.",
+      "Empresas de memoria como SK Hynix y Samsung cotizan a múltiplos cercanos a 1x beneficios estimados de 2027, con capacidad teórica de recomprar hasta el 75% de sus acciones con su flujo de caja libre proyectado."
+    ],
+    "riesgos_mencionados": [
+      "Persistencia de gamma negativa en los índices que amplifica movimientos bruscos a la baja provocados por ventas forzadas de creadores de mercado y fondos CTA.",
+      "Riesgo de que el masivo gasto de capital (capex) en infraestructura de IA no genere el retorno sobre la inversión esperado por Wall Street.",
+      "Impacto de nuevos aranceles comerciales anunciados por Donald Trump (hasta 20% a China y gravámenes a la UE y Japón).",
+      "Riesgos geopolíticos en Oriente Medio (conflicto EE. UU.-Irán y ataques de los hutíes que puedan tensionar el petróleo).",
+      "Disrupción y obsolescencia que la superinteligencia artificial provocará en el modelo de negocio del software SaaS y de servicios de TI tradicionales."
+    ],
+    "participantes": [
+      "Antonio Hidalgo (Antonio LWS)"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
