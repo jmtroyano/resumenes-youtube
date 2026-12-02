@@ -703,16 +703,6 @@
    "en_cola_desde": "2026-11-30T00:23:31.885648+00:00"
   },
   {
-   "video_id": "Gz4_UrUYoqc",
-   "titulo": "El VALUE INVESTING Entra en CRIPTO y Ya Hay NEGOCIOS con CAJA Real | Jesús Pérez",
-   "url": "https://www.youtube.com/watch?v=Gz4_UrUYoqc",
-   "publicado": "2026-11-30T13:00:54+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 2,
-   "en_cola_desde": "2026-11-30T13:51:39.297404+00:00"
-  },
-  {
    "video_id": "_mBcI-uKKz4",
    "titulo": "Rebalanceos compradores hoy - Media sesión Cárpatos",
    "url": "https://www.youtube.com/watch?v=_mBcI-uKKz4",
@@ -751,6 +741,56 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 1,
    "en_cola_desde": "2026-12-01T05:50:58.514999+00:00"
+  },
+  {
+   "video_id": "KYIG7HExAUE",
+   "titulo": "El Mercado CRIPTO Está Lleno de Oportunidades que los Inversores Ignoran",
+   "url": "https://www.youtube.com/watch?v=KYIG7HExAUE",
+   "publicado": "2026-12-01T19:00:32+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
+  },
+  {
+   "video_id": "Zv7Nyp7khD0",
+   "titulo": "Bonos: vuelve la tensión - Cierre Cárpatos",
+   "url": "https://www.youtube.com/watch?v=Zv7Nyp7khD0",
+   "publicado": "2026-12-01T16:44:50+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
+  },
+  {
+   "video_id": "GjS0guXiQzo",
+   "titulo": "Nvidia, Trump insiste en comprar - Media sesión Cárpatos",
+   "url": "https://www.youtube.com/watch?v=GjS0guXiQzo",
+   "publicado": "2026-12-01T13:36:22+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
+  },
+  {
+   "video_id": "0OqncSYtEs8",
+   "titulo": "La liquidez avisa de problemas - Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=0OqncSYtEs8",
+   "publicado": "2026-12-01T08:17:07+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
+  },
+  {
+   "video_id": "Q8Du7qrZrnU",
+   "titulo": "Creyeron que el PELIGRO había Pasado... José Luis Cava",
+   "url": "https://www.youtube.com/watch?v=Q8Du7qrZrnU",
+   "publicado": "2026-12-01T12:58:58+00:00",
+   "canal": "José Luis Cava (Bolsacava)",
+   "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
   }
  ],
  "fallidos": {
@@ -811,7 +851,8 @@
   "FH1xHnOsNqY": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
   "QoNYDgP5Ijg": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
   "OQ4PUNBaRy4": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-  "bK-zqnF53H8": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  "bK-zqnF53H8": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
+  "Gz4_UrUYoqc": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
  },
  "aviso_config": null
 }
