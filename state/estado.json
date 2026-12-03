@@ -619,7 +619,8 @@
   "GYjx3sYdo_I": "2026-11-29T07:52:08.024355+00:00",
   "Z6gkB9uyQyI": "2026-11-30T00:28:13.694501+00:00",
   "QZv9m5LoHO8": "2026-11-30T00:32:11.601621+00:00",
-  "EtjN0ABL_ig": "2026-11-30T00:36:00.428508+00:00"
+  "EtjN0ABL_ig": "2026-11-30T00:36:00.428508+00:00",
+  "e9_vjyor-ro": "2026-12-03T02:34:26.655847+00:00"
  },
  "cola": [
   {
@@ -791,6 +792,56 @@
    "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
    "intentos": 1,
    "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
+  },
+  {
+   "video_id": "QVWK2-HbWbI",
+   "titulo": "Michael Burry Se Pone en Corto en Estas Acciones",
+   "url": "https://www.youtube.com/watch?v=QVWK2-HbWbI",
+   "publicado": "2026-12-02T18:29:57+00:00",
+   "canal": "Los Locos de Wall Street",
+   "clave_canal": "UCCVIYA5kpLvEToE8Gj8Fszw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
+  },
+  {
+   "video_id": "Pmx5DfTEtuY",
+   "titulo": "Cómo Analizar e Invertir en los Negocios de las Finanzas Descentralizadas",
+   "url": "https://www.youtube.com/watch?v=Pmx5DfTEtuY",
+   "publicado": "2026-12-02T19:00:08+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
+  },
+  {
+   "video_id": "eQ3T7Wa6NpY",
+   "titulo": "¿Podríamos estar en 2018? - Cierre Cárpatos",
+   "url": "https://www.youtube.com/watch?v=eQ3T7Wa6NpY",
+   "publicado": "2026-12-02T16:13:43+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
+  },
+  {
+   "video_id": "k_JUpVqAaIU",
+   "titulo": "Mientras aguante el 7250 seguirá la subida - Media sesión Cárpatos",
+   "url": "https://www.youtube.com/watch?v=k_JUpVqAaIU",
+   "publicado": "2026-12-02T14:07:42+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
+  },
+  {
+   "video_id": "3ZmTK8UIlLA",
+   "titulo": "Nvidia preocupa de nuevo - Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=3ZmTK8UIlLA",
+   "publicado": "2026-12-02T08:15:26+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
   }
  ],
  "fallidos": {
