@@ -1,0 +1,112 @@
+{
+  "video_id": "buFBKg-bHSc",
+  "url": "https://www.youtube.com/watch?v=buFBKg-bHSc",
+  "titulo": "Las cuentas de los laboratoios de IA no salen - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-04T12:19:24+00:00",
+  "fecha_resumen": "2026-12-04T15:01:51.849307+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos expone cómo los datos de gasto en IA no acompañan al fuerte incremento en el volumen de procesamiento de tokens, evidenciando dificultades para rentabilizar los modelos de negocio de laboratorios como OpenAI o Anthropic. A esto se suma la debilidad en el sector del software, presionado por la IA y por el desvío de presupuestos hacia ciberseguridad. Por último, señala las caídas de Nvidia ante especulaciones políticas en Washington y la cautela de las bolsas antes del informe oficial de empleo en EE. UU.",
+    "ideas_clave": [
+      "Un gráfico de BCA Research evidencia que el volumen de tokens procesados por OpenAI y Anthropic crece verticalmente, pero el gasto monetario real se ha estancado desde julio.",
+      "La competencia creciente, especialmente procedente de China, está abaratando drásticamente el coste de los tokens y complica cumplir las previsiones de ingresos de la IA.",
+      "El sector software sufre una doble presión: la automatización directa de tareas por la IA y el desvío forzoso de presupuestos corporativos hacia ciberseguridad para mitigar hackeos.",
+      "Nvidia registra caídas superiores al 3% tras filtraciones de Axios sobre posibles movimientos de congresistas republicanos contra Donald Trump por presunto trato de favor a Jensen Huang comprometiendo la seguridad nacional.",
+      "Compañías ligadas al ecosistema de Nvidia como CoreWeave y Oracle sufren retrocesos del 7% y 6% respectivamente.",
+      "Bitcoin muestra debilidad y cotiza al borde de perder la cota psicológica de los 50.000 dólares.",
+      "La OCDE revisa al alza en tres décimas su previsión de crecimiento económico global, mientras los mercados aguardan un dato de empleo estadounidense moderado."
+    ],
+    "tesis_principal": "La desconexión entre el aumento del uso técnico de la inteligencia artificial y el estancamiento de sus ingresos monetarios, combinada con el ruido político en torno a Nvidia y la presión presupuestaria en software, lastra el sentimiento de mercado a la espera de las cifras de empleo.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Bolsa EE. UU.",
+      "Empleo",
+      "Criptomonedas",
+      "Crecimiento y recesión"
+    ],
+    "activos_mencionados": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Nvidia",
+      "CoreWeave",
+      "Oracle",
+      "Bitcoin",
+      "Nasdaq 100",
+      "DAX 40"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.45,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Las cuentas de ingresos de los grandes laboratorios no cuadran con el uso debido al desplome de los precios de los tokens."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Nvidia y firmas asociadas caen con fuerza afectadas por sospechas de favorecimiento político y seguridad nacional."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.35,
+        "justificacion": "Los índices corrigen lastrados por el sector tecnológico y la cautela previa al informe de empleo."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Bitcoin sufre ventas significativas y se mantiene con dificultad por encima de los 50.000 dólares."
+      },
+      {
+        "tema": "Crecimiento y recesión",
+        "sentimiento": "alcista",
+        "puntuacion": 0.3,
+        "justificacion": "La OCDE ha elevado tres décimas su previsión de crecimiento económico mundial."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Vienen malos tiempos para el sector software de nuevo, según apuntan operadores de Goldman Sachs.",
+        "activo_o_variable": "Sector software",
+        "direccion": "baja",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Va a pasar una buena temporada hasta que Jensen Huang y Nvidia se sacudan los problemas de encima.",
+        "activo_o_variable": "Nvidia",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Gráficos de Ramp AI y BCA Research muestran estancamiento del 'token spend' en Anthropic desde julio y OpenAI plano pese a la subida exponencial del 'token volume'.",
+      "Nvidia baja un 3,36%, CoreWeave cae un 7% y Oracle un 6% en la sesión tras los informes de Axios.",
+      "Bitcoin cae más de un 3% cotizando cerca del soporte de los 50.000 dólares (mínimo en 50.023).",
+      "La OCDE revisa al alza tres décimas la estimación de crecimiento para la economía mundial."
+    ],
+    "riesgos_mencionados": [
+      "Guerra de precios en inteligencia artificial impulsada por modelos chinos que canibaliza el margen y los ingresos proyectados.",
+      "Aumento de ataques cibernéticos facilitados por la IA que obliga a drenar fondos del software corporativo hacia ciberseguridad.",
+      "Riesgo político y posibles investigaciones legislativas en EE. UU. sobre vínculos entre el gobierno y Nvidia."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

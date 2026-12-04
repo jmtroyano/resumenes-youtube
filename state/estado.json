@@ -623,7 +623,9 @@
   "e9_vjyor-ro": "2026-12-03T02:34:26.655847+00:00",
   "TWBDLslHmtc": "2026-12-04T04:28:25.827097+00:00",
   "oEJKRdZ30Ls": "2026-12-04T04:29:36.506101+00:00",
-  "7no-zfqJEP0": "2026-12-04T04:30:44.059334+00:00"
+  "7no-zfqJEP0": "2026-12-04T04:30:44.059334+00:00",
+  "buFBKg-bHSc": "2026-12-04T15:01:53.273717+00:00",
+  "Nyh0A-Sj-ro": "2026-12-04T15:06:00.905315+00:00"
  },
  "cola": [
   {
@@ -803,7 +805,7 @@
    "publicado": "2026-12-02T18:29:57+00:00",
    "canal": "Los Locos de Wall Street",
    "clave_canal": "UCCVIYA5kpLvEToE8Gj8Fszw",
-   "intentos": 1,
+   "intentos": 2,
    "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
   },
   {
@@ -813,7 +815,7 @@
    "publicado": "2026-12-02T19:00:08+00:00",
    "canal": "Inversión Racional",
    "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 1,
+   "intentos": 2,
    "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
   },
   {
@@ -875,6 +877,16 @@
    "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
    "intentos": 1,
    "en_cola_desde": "2026-12-04T04:26:35.034361+00:00"
+  },
+  {
+   "video_id": "5dFKGf4WCvs",
+   "titulo": "Open AI y bitcoin causan bajadas en bolsa - Apertura  Cárpatos",
+   "url": "https://www.youtube.com/watch?v=5dFKGf4WCvs",
+   "publicado": "2026-12-04T08:17:14+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-04T14:57:19.083743+00:00"
   }
  ],
  "fallidos": {

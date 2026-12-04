@@ -1,0 +1,102 @@
+{
+  "video_id": "Nyh0A-Sj-ro",
+  "url": "https://www.youtube.com/watch?v=Nyh0A-Sj-ro",
+  "titulo": "Bitcoin: Cuando la SANGRE Corre por las Calles…. José Luis Cava",
+  "canal": "José Luis Cava (Bolsacava)",
+  "handle": "@JoseLuisCavatv",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "análisis técnico",
+  "fecha_publicacion": "2026-12-04T11:40:32+00:00",
+  "fecha_resumen": "2026-12-04T15:05:59.466304+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cava analiza la fuerte corrección de Bitcoin y desestima la narrativa sobre riesgos de computación cuántica como la causa real. Sostiene que Bitcoin actúa como termómetro de la liquidez global y que el desplome refleja tensiones temporales en los mercados monetarios de EE. UU. Estas presiones de liquidez y la búsqueda de niveles técnicos clave cerca de 49.000 dólares podrían anticipar inyecciones de liquidez por parte de la Reserva Federal antes de lo previsto.",
+    "ideas_clave": [
+      "Cava descarta la narrativa del riesgo cuántico promovida contra Bitcoin, considerándola una excusa informativa para justificar una caída técnica.",
+      "Bitcoin es interpretado como un indicador adelantado de la marcha de la liquidez a nivel global; su caída refleja problemas de contracción de liquidez.",
+      "En el mercado monetario estadounidense se han observado tensiones temporales (diferencial SOFR vs. IORB) debido a pagos masivos de deuda pública por parte de fondos e instituciones.",
+      "El ETF de bonos de alto rendimiento a corto plazo (0-5 años) muestra una ruptura en falso a la baja en la zona de 40,46, lo que descarta una crisis crediticia sistémica inminente.",
+      "La prima exigida en la curva de tipos (diferencial 10 años menos 5 años) mantiene pendiente negativa, señal de que los inversores no están exigiendo una gran prima por invertir a largo plazo.",
+      "El precio de Bitcoin barrió la liquidez por encima de 80.000 dólares y recientemente cayó a buscar la liquidez bajo los mínimos de agosto de 2024 en torno a 49.000 dólares.",
+      "Si Bitcoin forma una figura de agotamiento y suelo en los 49.000 dólares, confirmaría un proceso de capitulación y descontaría una inyección anticipada de liquidez por parte de la Fed."
+    ],
+    "tesis_principal": "La caída de Bitcoin es un movimiento técnico de barrida de liquidez provocado por tensiones de liquidez global, cuya gravedad obligará a la Reserva Federal a anticipar inyecciones monetarias, sentando las bases para un suelo en el mercado.",
+    "temas": [
+      "Criptomonedas",
+      "Fed y tipos de interés EE. UU.",
+      "Liquidez y crédito",
+      "Bonos y renta fija",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "Bitcoin",
+      "SOFR",
+      "IORB",
+      "iShares 0-5 Year High Yield Corporate Bond ETF",
+      "Bono EE. UU. 10 años",
+      "Bono EE. UU. 5 años"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.15,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Observa una fuerte caída hacia los 49.000 dólares por barrida de liquidez, pero busca señales de capitulación y agotamiento vendedor para un potencial suelo."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Constata tensiones palpables en el mercado monetario y contracción de liquidez a nivel internacional."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Prevé que la Fed se verá forzada a adelantar inyecciones de liquidez en el sistema antes de lo proyectado."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El ETF de crédito corporativo high yield no se ha desplomado y la curva 10-5 años no muestra alarma por prima a largo plazo."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La Reserva Federal anticipará las inyecciones de liquidez antes de lo previsto debido a las tensiones en el sistema monetario.",
+        "activo_o_variable": "Inyecciones de liquidez de la Reserva Federal",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Bitcoin podría estar cerca de la capitulación final y formar un suelo si se estabiliza y dibuja una figura de agotamiento en la zona de 49.000 dólares.",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Gráfico del diferencial SOFR - IORB mostrando repunte de tensión en el mercado monetario tras el vencimiento de deuda pública el 30 de noviembre.",
+      "El ETF de deuda corporativa High Yield 0-5 años rebotó tras un escape en falso en el soporte de 40,46.",
+      "El diferencial entre el rendimiento de la deuda pública de EE. UU. a 10 y a 5 años presenta pendiente a la baja, situándose en torno al 0,156%.",
+      "Bitcoin cayó cerca de un 12% en una sesión, alcanzando la zona de soporte clave de los 49.000 dólares, nivel correspondiente a los mínimos de agosto de 2024."
+    ],
+    "riesgos_mencionados": [
+      "Contracción de liquidez global que afecte a activos de riesgo e hiperescaladores de IA.",
+      "Tensiones de liquidez en los bancos comerciales de EE. UU. para absorber emisiones de deuda pública.",
+      "Falta de confirmación de suelo en Bitcoin si perfora con fuerza y sin agotamiento los 49.000 dólares."
+    ],
+    "participantes": [
+      "José Luis Cava"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
