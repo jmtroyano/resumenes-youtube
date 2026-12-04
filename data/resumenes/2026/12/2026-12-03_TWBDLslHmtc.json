@@ -1,0 +1,93 @@
+{
+  "video_id": "TWBDLslHmtc",
+  "url": "https://www.youtube.com/watch?v=TWBDLslHmtc",
+  "titulo": "Warren Buffet: “La Mejor Forma de Invertir Durante la Inflación”",
+  "canal": "Los Locos de Wall Street",
+  "handle": "@locosdewallstreet",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-03T19:00:24+00:00",
+  "fecha_resumen": "2026-12-04T04:28:24.261512+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El vídeo analiza las claves de Warren Buffett para identificar empresas capaces de prosperar y proteger el capital en entornos inflacionarios. A través del caso histórico de See's Candies, se expone por qué los negocios con poder de fijación de precios y bajos requerimientos de capital son superiores a aquellos que exigen reinversión constante solo para mantenerse a flote. Asimismo, se advierte contra la trampa de mirar únicamente el PER o pagar múltiplos desorbitados por compañías de calidad, como ocurrió históricamente con las Nifty Fifty.",
+    "ideas_clave": [
+      "La inflación erosiona la rentabilidad real de los negocios que confunden crecimiento nominal de ingresos con generación real de riqueza.",
+      "El concepto de 'cigar butt' o empresas aparentemente baratas falla en inflación si el negocio exige reinversiones continuas de capital para mantener su posición competitiva.",
+      "See's Candies fue adquirida en 1972 por 25 millones de dólares cuando ganaba 2 millones con 8 millones en activos tangibles; para 2007 facturaba 383 millones y había generado 1.350 millones de beneficio antes de impuestos requiriendo solo 32 millones de capital adicional.",
+      "Un negocio con un PER más bajo (por ejemplo, 9x) puede resultar mucho más caro a largo plazo que uno a PER 12,5x si necesita reinvertir grandes cantidades de capital para reponer inventarios e instalaciones con precios inflados.",
+      "Comprar calidad o marcas extraordinarias no elimina el riesgo de pagar en exceso, tal como demostró la burbuja de las Nifty Fifty en los años 70 y la posterior compresión de múltiplos.",
+      "Para protegerse de la inflación existen dos vías principales: productores de materias primas/energía ligados al ciclo o empresas con activos ligeros, ventajas intangibles y poder de fijación de precios (como redes de pagos o software sin intensos gastos en servidores)."
+    ],
+    "tesis_principal": "La mejor protección contra la inflación no consiste en buscar gangas estadísticas o pagar cualquier precio por calidad, sino en invertir a valoraciones razonables en negocios con fuerte poder de fijación de precios que requieran poco capital tangible adicional para sostener y hacer crecer sus beneficios.",
+    "temas": [
+      "Inflación",
+      "Value investing",
+      "Valoración de mercado y burbujas",
+      "Bolsa EE. UU.",
+      "Energía y petróleo",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "Berkshire Hathaway",
+      "See's Candies",
+      "Occidental Petroleum",
+      "Visa",
+      "Mastercard",
+      "The Coca-Cola Company",
+      "S&P 500",
+      "Oro"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Inflación",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Se destaca el efecto destructivo de la inflación sobre el poder adquisitivo y sobre los márgenes de negocios con altos costes de reinversión."
+      },
+      {
+        "tema": "Value investing",
+        "sentimiento": "alcista",
+        "puntuacion": 0.8,
+        "justificacion": "Se defiende la filosofía de Buffett y Munger de buscar franquicias con foso defensivo y bajo requerimiento de capital tangible a precios sensatos."
+      },
+      {
+        "tema": "Valoración de mercado y burbujas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Se advierte del peligro de sobrepagar por empresas de calidad asumiendo crecimientos perfectos que comprimen el margen de seguridad."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se matiza la necesidad de diferenciar modelos ligeros de software de la costosa infraestructura en centros de datos requerida por la IA."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "Entre diciembre de 1969 y diciembre de 1979 el IPC de EE. UU. pasó de 37,7 a 76,7, encareciendo una cesta de 100 dólares a más de 203 dólares.",
+      "Entre 1970 y 1979 la acción de Berkshire Hathaway multiplicó su valor por 7,45 veces frente a 1,75 veces del S&P 500 con dividendos reinvertidos, a pesar de caer un 48,7% en 1974.",
+      "See's Candies pasó de vender 16 millones de libras a 31 millones entre 1972 y 2007, pero su facturación subió de 30 a 383 millones al elevar el ingreso por libra de menos de 2 a más de 12 dólares.",
+      "En 2022 el sector de energía del S&P 500 subió un 65,7% mientras el índice general cayó un 18,1%."
+    ],
+    "riesgos_mencionados": [
+      "Pérdida de poder adquisitivo real aun cuando los ingresos o beneficios nominales aumenten.",
+      "Trampa de valor al adquirir empresas intensivas en capital que devoran la caja en capex de mantenimiento e inventarios.",
+      "Destrucción de la demanda de clientes si la compañía sobreestima su poder de fijación de precios.",
+      "Riesgo de valoración por compresión de múltiplos al comprar empresas excelentes a múltiplos desorbitados."
+    ],
+    "participantes": [
+      "Antonio (Los Locos de Wall Street)",
+      "Warren Buffett",
+      "Charlie Munger",
+      "Becky Quick"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

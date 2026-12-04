@@ -1,0 +1,159 @@
+{
+  "video_id": "7no-zfqJEP0",
+  "url": "https://www.youtube.com/watch?v=7no-zfqJEP0",
+  "titulo": "¿Peligra seguridad bitcoin? -  Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-03T17:28:26+00:00",
+  "fecha_resumen": "2026-12-04T04:30:41.030378+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza el desplome de Bitcoin hasta el soporte psicológico de los 50.000 dólares tras renovadas preocupaciones sobre criptografía cuántica e inteligencia artificial. En las bolsas estadounidenses se observa tranquilidad general, con un Nasdaq impulsado por semiconductores en lo que técnicamente se califica como un simple rebote. En el plano macroeconómico destaca la fortaleza del ISM servicios frente a una sorpresiva contracción de su componente de empleo y la caída del paro semanal a mínimos de 1969. Por su parte, Albert Edwards advierte de que el mercado infravalora las subidas de tipos de la Fed y señala valoraciones bursátiles comparables a la burbuja del año 2000.",
+    "ideas_clave": [
+      "Bitcoin tocó el soporte psicológico de 50.000 dólares (mínimo en 49.254) tras declaraciones y advertencias de tecnológicas como Anthropic, Cloudflare y Elon Musk sobre la necesidad de actualizar la criptografía ante la IA y la computación cuántica.",
+      "El sector de semiconductores lidera el Nasdaq 100 pese a las declaraciones de Jensen Huang en el Senado sobre chips enviados a China, aunque Cárpatos subraya que la subida del sector es solo un rebote técnico que no supera retrocesos clave de Fibonacci.",
+      "El ISM servicios de EE. UU. sorprendió al alza en 55,8 puntos (frente a 54,5 esperado), pero su subíndice de empleo cayó inesperadamente a zona de contracción en 48,9 puntos (desde 51,4).",
+      "Las peticiones semanales de subsidio por desempleo en EE. UU. cayeron a 181.000, alcanzando su nivel más bajo desde 1969.",
+      "Albert Edwards (Société Générale) argumenta que la bolsa estadounidense presenta valoraciones relativas frente a bonos en niveles extremos similares a los de la burbuja tecnológica del año 2000.",
+      "Edwards advierte además de que con un PIB nominal creciendo por encima del 6%, el mercado se equivoca al descontar únicamente dos subidas de tipos de 25 puntos básicos por parte de la Fed.",
+      "El euro continúa con fuerte debilidad perforando soportes y cotizando en el entorno de 1,082 dólares, con el siguiente soporte técnico relevante en gráfico semanal situado en 1,06."
+    ],
+    "tesis_principal": "El mercado experimenta una fuerte divergencia con desplomes en criptodivisas por temores a la computación cuántica y caídas en bancos regionales, mientras la bolsa estadounidense se mantiene sostenida por un rebote técnico de los semiconductores en un entorno macroeconómico de robustez en servicios pero con señales contradictorias en el empleo.",
+    "temas": [
+      "Criptomonedas",
+      "Bolsa EE. UU.",
+      "Semiconductores",
+      "Bonos y renta fija",
+      "Fed y tipos de interés EE. UU.",
+      "Empleo",
+      "Crecimiento y recesión",
+      "Dólar y divisas",
+      "Oro y metales",
+      "Energía y petróleo",
+      "Valoración de mercado y burbujas",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "Bitcoin",
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "Ibex 35",
+      "SMH ETF",
+      "Nvidia",
+      "Tesla",
+      "Meta",
+      "Apple",
+      "Bono EE. UU. a 10 años",
+      "Bund alemán",
+      "Petróleo",
+      "Oro",
+      "EUR/USD",
+      "USD/JPY"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "Pérdida de la media de 200 semanal en Bitcoin y fuertes ventas por dudas sobre la vulnerabilidad criptográfica frente a la IA."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Índices planos o con ligeras alzas lideradas por el Nasdaq, pero enfrentando fuertes resistencias técnicas y medias móviles clave."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": 0.15,
+        "justificacion": "Rebote notable en la sesión pero aún considerado un mero rebote técnico que no ha alcanzado niveles correctivos de Fibonacci relevantes."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Caídas en los precios de los bonos y rentabilidades al alza (10 años en torno al 5,07%) por la fortaleza macroeconómica."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.45,
+        "justificacion": "Albert Edwards advierte de que el mercado descuenta muy pocas subidas de tipos dado el crecimiento del PIB nominal superior al 6%."
+      },
+      {
+        "tema": "Empleo",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Divergencia entre mínimos históricos en solicitudes de paro (181.000) y contracción severa en el componente de empleo del ISM (48,9)."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Fuerte debilidad del par EUR/USD que rompe soportes diarios y apunta a niveles de 1,06 en gráfico semanal."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Fuerte repunte del oro superando los 3.740 dólares con subidas superiores al 2,8%."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "El crudo desciende a pesar del aumento de tensiones geopolíticas entre Estados Unidos e Irán."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el EUR/USD continúa su caída, el siguiente gran soporte técnico de relevancia se ubica en 1,06 dólares",
+        "activo_o_variable": "EUR/USD",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Si el futuro del S&P 500 no logra superar la zona de 7.484 (media de 200 y banda Mogalef), prevalece la precaución técnica",
+        "activo_o_variable": "S&P 500",
+        "direccion": "lateral",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Bitcoin tocó un mínimo intradía en 49.254 dólares, perdiendo la media móvil de 200 sesiones semanal por primera vez en casi cuatro años.",
+      "Peticiones semanales de subsidio por desempleo en EE. UU. marcaron 181.000, la cifra más baja registrada desde el año 1969.",
+      "El índice ISM de servicios de EE. UU. subió a 55,8 puntos frente a los 54,5 esperados, impulsado por nuevos pedidos.",
+      "El componente de empleo del ISM de servicios se contrajo drásticamente al pasar de 51,4 a 48,9 puntos.",
+      "El subíndice de precios pagados del ISM se relajó de 73 a 68,5 puntos.",
+      "Albert Edwards destaca que los futuros solo descuentan 50 puntos básicos adicionales de subida de tipos de la Fed, insuficiente ante un PIB nominal que avanza al 6%.",
+      "El ratio entre el rendimiento del bono a 10 años y la rentabilidad por dividendo o beneficios del S&P 500 se encuentra en máximos no vistos desde el año 2000."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo tecnológico y de ciberseguridad sobre la criptografía de Bitcoin ante los avances en IA y computación cuántica.",
+      "Debilidad no aclarada y desplomes en el sector de la banca regional estadounidense.",
+      "Contrabando o filtración de chips avanzados de semiconductores hacia China a pesar de restricciones regulatorias.",
+      "Sobrevaloración extrema de la bolsa frente a la deuda pública en caso de que la Reserva Federal deba endurecer su política monetaria más de lo previsto."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Albert Edwards",
+      "Jensen Huang",
+      "Elon Musk",
+      "Matthew Prince"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
