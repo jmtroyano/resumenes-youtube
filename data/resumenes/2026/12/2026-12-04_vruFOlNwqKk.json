@@ -1,0 +1,139 @@
+{
+  "video_id": "vruFOlNwqKk",
+  "url": "https://www.youtube.com/watch?v=vruFOlNwqKk",
+  "titulo": "Dato de empleo sorpresa - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-04T17:45:00+00:00",
+  "fecha_resumen": "2026-12-05T07:59:40.657470+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "La sesión bursátil estuvo marcada por un dato de empleo estadounidense pésimo que sorprendió al registrar una caída de 6.000 puestos frente a los 90.000 esperados. Esta debilidad del mercado laboral actuó como amortiguador en las bolsas al reducir la probabilidad de nuevas subidas de tipos y propiciar un repunte de los bonos soberanos. No obstante, el sector tecnológico sufrió un severo castigo encabezado por Nvidia (-7%), lastrado por dudas sobre los ingresos de la inteligencia artificial, comparecencias políticas y tensiones de liquidez en el sistema interbancario estadounidense.",
+    "ideas_clave": [
+      "Las nóminas no agrícolas de EE. UU. decepcionaron con una destrucción de 6.000 empleos frente a los +90.000 esperados, una desviación de 4 sigmas acompañada de fuertes revisiones a la baja en meses previos.",
+      "La tasa de paro bajó al 4,0%, pero fue un dato distorsionado por la reducción de la población activa en 178.000 personas y la caída de la tasa de participación al 61,8%.",
+      "La caída del empleo favoreció fuertemente a la renta fija: el rendimiento del bono estadounidense a 10 años bajó cerca de 8 puntos básicos hasta el 5,0%, actuando además como activo refugio.",
+      "Nvidia se desplomó más de un 7% hasta rozar el soporte clave de su media de 200 semanas en 125 dólares, afectada por la dura comparecencia de Jensen Huang, rumores sobre retrasos en el formulario 10-Q y dudas sobre ventas a China vía intermediarios.",
+      "Empresas tractoras de IA como OpenAI y Anthropic muestran estancamiento en el crecimiento de ingresos respecto a sus ambiciosos objetivos, arrastrando a todo el sector de semiconductores (ETF SMH -6%).",
+      "Los Credit Default Swaps (CDS) de Oracle alcanzaron los 385 puntos básicos, reflejando tensiones de crédito en el sector tecnológico.",
+      "Bank of America y Cárpatos advierten que para dar por superada la corrección del S&P 500 se necesitan al menos dos cierres diarios por encima de la media de 50 sesiones que sirvan de soporte.",
+      "Bitcoin retrocedió casi un 4% hacia la cota de los 50.000 dólares en medio de dudas sobre vulnerabilidades frente a ataques generados por inteligencia artificial."
+    ],
+    "tesis_principal": "El severo deterioro del dato de empleo en EE. UU. frena la presión restrictiva de la Reserva Federal y apoya a los bonos, pero no basta para evitar una fuerte corrección en la tecnología impulsada por el pinchazo en las expectativas de ingresos de la IA y el desplome de Nvidia.",
+    "temas": [
+      "Empleo",
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Bonos y renta fija",
+      "Fed y tipos de interés EE. UU.",
+      "Liquidez y crédito",
+      "Análisis técnico",
+      "Criptomonedas"
+    ],
+    "activos_mencionados": [
+      "Nasdaq 100",
+      "S&P 500",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Russell 2000",
+      "Nvidia",
+      "ETF SMH",
+      "Bitcoin",
+      "Bono estadounidense a 10 años",
+      "Bono estadounidense a 30 años",
+      "Bund alemán",
+      "Oracle",
+      "Apple",
+      "Meta",
+      "Tesla",
+      "Microsoft",
+      "Amazon",
+      "Oro",
+      "Petróleo",
+      "VIX"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.6,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Empleo",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "El dato de nóminas no agrícolas fue pésimo con una contracción de 6.000 puestos y la caída de la tasa de paro obedeció únicamente al abandono de demandantes del mercado laboral."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Se acumulan problemas por rebaja de expectativas de ingresos en OpenAI y Anthropic, desplome de Nvidia y encarecimiento de los seguros de impago de Oracle."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "El ETF SMH cayó cerca de un 6% tras confirmarse que los rebotes previos eran falsos ante la pérdida de tracción de los laboratorios de IA."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "alcista",
+        "puntuacion": 0.65,
+        "justificacion": "Los precios de la deuda soberana subieron con fuerza y los rendimientos cayeron al descontarse menor agresividad por parte de la Fed."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.55,
+        "justificacion": "Los índices principales registraron caídas lideradas por el Nasdaq (-2%) y el S&P 500 se mantiene por debajo de sus medias móviles clave."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Bitcoin continúa bajo presión vendedora cayendo casi un 4% y amenazando con perforar los 50.000 dólares."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el S&P 500 contado pierde el soporte de 7.250 puntos, se activará una alarma roja de ventas aceleradas.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "La Reserva Federal podría tener que reanudar las compras de letras del Tesoro para evitar tensiones mayores de liquidez en el sistema bancario.",
+        "activo_o_variable": "Balance y compras de letras de la Fed",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Nóminas no agrícolas en -6.000 frente a una previsión de +90.000; el dato de septiembre fue recortado drásticamente de 60.000 a 3.000.",
+      "La tasa de desempleo bajó al 4% desde el 4,1% esperado, pero 178.000 personas salieron de la población activa.",
+      "El rendimiento del bono a 10 años de EE. UU. cayó casi 8 puntos básicos hasta situarse en el 5,00%.",
+      "Nvidia cayó un 7,3% y se aproxima al soporte crítico de la media de 200 semanas en el entorno de 125 dólares.",
+      "OpenAI proyecta ingresos de 50.000 millones frente a los 70.000 millones esperados, mostrando compresión de márgenes por abaratamiento de tokens.",
+      "Los CDS de Oracle se dispararon a 385 puntos básicos, lo que supone pagar 385.000 dólares anuales para asegurar 10 millones en bonos a 5 años.",
+      "La confianza del consumidor de la Universidad de Michigan mejoró a 55,7 frente a 53,2 previo, con expectativas de inflación a un año descendiendo del 3,7% al 3,5%."
+    ],
+    "riesgos_mencionados": [
+      "Pérdida del soporte técnico de 7.250 en el S&P 500 que desencadene ventas masivas.",
+      "Tensiones de liquidez en las 'tuberías' del mercado interbancario y repos en EE. UU.",
+      "Complicaciones regulatorias y riesgo de imputación política vinculada a la dirección de Nvidia y acuerdos comerciales en Asia.",
+      "Fracaso en la monetización de inversiones de los gigantes tecnológicos en inteligencia artificial.",
+      "Ataques y vulnerabilidades informáticas en sistemas cripto derivados del avance de la IA."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

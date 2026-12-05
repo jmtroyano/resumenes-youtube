@@ -625,7 +625,11 @@
   "oEJKRdZ30Ls": "2026-12-04T04:29:36.506101+00:00",
   "7no-zfqJEP0": "2026-12-04T04:30:44.059334+00:00",
   "buFBKg-bHSc": "2026-12-04T15:01:53.273717+00:00",
-  "Nyh0A-Sj-ro": "2026-12-04T15:06:00.905315+00:00"
+  "Nyh0A-Sj-ro": "2026-12-04T15:06:00.905315+00:00",
+  "sYWBqGRm5A8": "2026-12-05T07:57:50.981699+00:00",
+  "vruFOlNwqKk": "2026-12-05T07:59:42.119114+00:00",
+  "EupAFEXwvNs": "2026-12-05T08:01:40.218728+00:00",
+  "Pmx5DfTEtuY": "2026-12-05T08:04:10.872894+00:00"
  },
  "cola": [
   {
@@ -799,16 +803,6 @@
    "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
   },
   {
-   "video_id": "Pmx5DfTEtuY",
-   "titulo": "Cómo Analizar e Invertir en los Negocios de las Finanzas Descentralizadas",
-   "url": "https://www.youtube.com/watch?v=Pmx5DfTEtuY",
-   "publicado": "2026-12-02T19:00:08+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
-  },
-  {
    "video_id": "eQ3T7Wa6NpY",
    "titulo": "¿Podríamos estar en 2018? - Cierre Cárpatos",
    "url": "https://www.youtube.com/watch?v=eQ3T7Wa6NpY",
@@ -859,16 +853,6 @@
    "en_cola_desde": "2026-12-04T04:26:35.034361+00:00"
   },
   {
-   "video_id": "EupAFEXwvNs",
-   "titulo": "Trump nos Avisará Cuándo Invertir. José Luis Cava",
-   "url": "https://www.youtube.com/watch?v=EupAFEXwvNs",
-   "publicado": "2026-12-03T10:53:13+00:00",
-   "canal": "José Luis Cava (Bolsacava)",
-   "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-04T04:26:35.034361+00:00"
-  },
-  {
    "video_id": "5dFKGf4WCvs",
    "titulo": "Open AI y bitcoin causan bajadas en bolsa - Apertura  Cárpatos",
    "url": "https://www.youtube.com/watch?v=5dFKGf4WCvs",
@@ -877,26 +861,6 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-04T14:57:19.083743+00:00"
-  },
-  {
-   "video_id": "sYWBqGRm5A8",
-   "titulo": "¿Por qué este Ciclo de BITCOIN y las CRIPTOMONEDAS es tan Diferente?",
-   "url": "https://www.youtube.com/watch?v=sYWBqGRm5A8",
-   "publicado": "2026-12-04T19:00:31+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-04T22:33:11.917560+00:00"
-  },
-  {
-   "video_id": "vruFOlNwqKk",
-   "titulo": "Dato de empleo sorpresa - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=vruFOlNwqKk",
-   "publicado": "2026-12-04T17:45:00+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-04T22:33:11.917560+00:00"
   }
  ],
  "fallidos": {

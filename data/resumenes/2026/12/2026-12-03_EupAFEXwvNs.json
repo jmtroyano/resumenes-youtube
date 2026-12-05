@@ -1,0 +1,109 @@
+{
+  "video_id": "EupAFEXwvNs",
+  "url": "https://www.youtube.com/watch?v=EupAFEXwvNs",
+  "titulo": "Trump nos Avisará Cuándo Invertir. José Luis Cava",
+  "canal": "José Luis Cava (Bolsacava)",
+  "handle": "@JoseLuisCavatv",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "análisis técnico",
+  "fecha_publicacion": "2026-12-03T10:53:13+00:00",
+  "fecha_resumen": "2026-12-05T08:01:38.843460+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cava reitera que la tendencia de corto plazo en las bolsas es bajista debido a la falta de liquidez y anticipa que el suelo de mercado llegará cuando se inyecte liquidez o cuando Donald Trump envíe señales de compra. Mientras tanto, propone posicionarse en renta fija a dos años y en sectores defensivos o con flujos de caja sólidos que utilicen inteligencia artificial para ahorrar costes sin incurrir en grandes inversiones. Mediante análisis de fuerza relativa, concluye que el sector biotecnológico (IBB / réplica europea BTEC) supera a consumo básico y farmacia tradicional, estableciendo una estrategia técnica de compra en soportes con control estricto de stop.",
+    "ideas_clave": [
+      "La tendencia general de las bolsas a corto plazo continúa siendo bajista por falta de liquidez, pudiendo extenderse las caídas hasta el primer o segundo trimestre.",
+      "El suelo de mercado se formará cuando las autoridades inyecten liquidez en el sistema, previendo que Trump anticipará el momento de compra públicamente.",
+      "En renta fija, mantiene la recomendación de posicionarse en deuda pública estadounidense con vencimiento medio a 2 años.",
+      "Para renta variable, prioriza empresas con flujo de caja positivo y consolidado que sean usuarias de IA para abaratar costes sin requerir grandes inversiones en infraestructura.",
+      "El análisis de fuerza relativa muestra que el ETF de biotecnología IBB supera tanto al consumo básico (XLP) como a farmacia (XLV) y biotecnología de menor capitalización (XBI).",
+      "Para inversores europeos, propone la réplica UCITS del IBB con ticker BTEC, destacando participaciones clave como Vertex (VRTX), Gilead (GILD) y Amgen (AMGN).",
+      "A nivel técnico, propone comprar IBB tras un retroceso o escape falso a la baja hacia la zona de soporte de 201,5 puntos, aplicando siempre stops de pérdidas según el método de Jesse Livermore."
+    ],
+    "tesis_principal": "En un entorno de mercado bajista condicionado por la falta de liquidez, la mejor estrategia es refugiarse en renta fija a corto plazo y buscar oportunidades tácticas en sectores con fuerte tendencia alcista y flujo de caja sólido, siendo el sector biotecnológico (IBB/BTEC) el más fuerte mediante compras en soportes clave con gestión estricta de riesgo.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Fondos indexados y ETFs",
+      "Análisis técnico",
+      "Liquidez y crédito",
+      "Bonos y renta fija",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "XLU",
+      "XLV",
+      "XLP",
+      "IBB",
+      "XBI",
+      "BTEC",
+      "VRTX",
+      "GILD",
+      "AMGN"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.4,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Apunta que la tendencia a corto plazo en las bolsas es a la baja debido a la escasez de liquidez en el sistema."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Las bolsas caen porque falta liquidez y solo rebotarán cuando se vuelva a inyectar liquidez."
+      },
+      {
+        "tema": "Fondos indexados y ETFs",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Destaca la fortaleza técnica y relativa del ETF de biotecnología IBB (y su versión europea BTEC) frente a otros sectores."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Recomienda continuar invertido en deuda pública norteamericana a 2 años como refugio."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La tendencia de las bolsas a corto plazo es bajista y las caídas pueden prolongarse hasta el primer o segundo trimestre del año.",
+        "activo_o_variable": "Bolsas de valores",
+        "direccion": "baja",
+        "horizonte": "primer a segundo trimestre",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Las bolsas harán suelo cuando se inyecte liquidez en el sistema y Donald Trump señalará cuándo comprar.",
+        "activo_o_variable": "Bolsas de valores",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "En renta fija mantiene posicionamiento en ETFs de deuda pública estadounidense con vencimiento a 2 años.",
+      "El sector salud y biotecnología presenta flujo de caja libre positivo y puede emplear la IA para reducir costes y acelerar lanzamientos de fármacos sin incurrir en gasto masivo de infraestructura.",
+      "IBB muestra un comportamiento relativo superior a XLP (consumo básico), XLV (farmacéuticas) y XBI (biotecnología general).",
+      "Las tres mayores ponderaciones del ETF de biotecnología (VRTX, GILD y AMGN) representan aproximadamente el 25% del fondo.",
+      "El ETF europeo BTEC cobra una comisión de gestión del 0,35%, cotiza en dólares y es de acumulación (reinvierte dividendos).",
+      "IBB se encuentra en un rango lateral con resistencia en 216-218 y un nivel de soporte relevante en 201,5 puntos con perfil de volumen decreciente hacia la parte alta."
+    ],
+    "riesgos_mencionados": [
+      "Correcciones profundas en valores que acumulan fuertes ganancias latentes.",
+      "Falta de liquidez general en el sistema financiero que presione a la baja los índices.",
+      "Riesgo individual en empresas biotecnológicas por noticias sobre patentes no concedidas.",
+      "Falta de disciplina emocional y no ejecución estricta del stop-loss provocando grandes pérdidas patrimoniales."
+    ],
+    "participantes": [
+      "José Luis Cava"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
