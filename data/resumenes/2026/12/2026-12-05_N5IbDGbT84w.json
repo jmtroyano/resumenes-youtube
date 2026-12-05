@@ -1,0 +1,134 @@
+{
+  "video_id": "N5IbDGbT84w",
+  "url": "https://www.youtube.com/watch?v=N5IbDGbT84w",
+  "titulo": "¿Y si la liquidez es el problema de fondo?  - Las 4 claves de la semana Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-05T12:13:15+00:00",
+  "fecha_resumen": "2026-12-05T18:07:18.764068+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza las crecientes señales de agotamiento en los mercados financieros, destacando que la retirada de liquidez global y los altos tipos de interés reales son el auténtico catalizador que está pinchando la burbuja de la inteligencia artificial. La fuerte corrección de Nvidia y el colapso semanal del Bitcoin superior al 24% reflejan un incremento notable del pánico y el riesgo de crédito. Además, el análisis técnico del S&P 500 advierte de la pérdida de medias móviles clave y el riesgo de aceleración bajista por gamma corta si se perfora el soporte de los 7.250 puntos.",
+    "ideas_clave": [
+      "La burbuja de infraestructuras de inteligencia artificial muestra síntomas claros de pinchazo, con Nvidia cayendo casi un 49% desde máximos y retrasando la presentación de su modelo 10-Q a la SEC.",
+      "El ratio de Capex frente a ingresos reales en la IA es insostenible: Apollo calcula que para rentabilizar el gasto actual se necesitarán 2 billones de dólares en ingresos anualizados para 2028, meta casi imposible con los números de OpenAI y Anthropic.",
+      "Bitcoin sufrió un desplome del 24,35% en la semana, perdiendo la media de 200 semanal y el soporte de 58.000 dólares tras rumores de avances cuánticos en descifrado criptográfico.",
+      "La retirada de liquidez excedente del G10 anticipa caídas bursátiles con un desfase de 3 a 9 meses, coincidiendo con un encarecimiento brutal de los CDS de empresas ligadas a la IA como Oracle y CoreWeave.",
+      "El S&P 500 falló en el pullback a su media de 200 sesiones; el nivel crítico a vigilar está en los 7.250 puntos, donde vencen 30.000 contratos de puts (23.000 millones nocionales) que desatarían un récord de gamma corta.",
+      "Como contrapunto positivo, el indicador de compras de directivos ('insiders') ha marcado máximos de 18 meses, un patrón que en los últimos 20 años siempre ha anticipado rentabilidades positivas a 12 meses vista con una media del +23,6%."
+    ],
+    "tesis_principal": "El endurecimiento de la liquidez global y unos tipos de interés reales en torno al 3% están pinchando la insostenible burbuja de inversión en inteligencia artificial, abriendo la puerta a una corrección bursátil más profunda si no se confirma un aterrizaje suave y la Fed detiene las subidas de tipos.",
+    "temas": [
+      "Liquidez y crédito",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Bolsa EE. UU.",
+      "Criptomonedas",
+      "Bonos y renta fija",
+      "Fed y tipos de interés EE. UU.",
+      "Valoración de mercado y burbujas",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Nvidia",
+      "Bitcoin",
+      "Oracle",
+      "CoreWeave",
+      "OpenAI",
+      "Anthropic",
+      "Bonos del Tesoro EE. UU."
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "La liquidez excedente del G10 se drena con rapidez y los diferenciales de crédito/CDS en el sector tecnológico se disparan."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "El Capex exigido no se corresponde con la monetización real de las aplicaciones y OpenAI se ha estancado en ingresos."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "Bitcoin ha perforado soportes estructurales de largo plazo y sufre salidas masivas de fondos por el pánico a la computación cuántica."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "El S&P 500 fracasa en recuperar medias clave, el CAPE está en niveles excesivos de 32 veces y acecha una avalancha de gamma corta en 7.250."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Los tipos reales al 3% actúan como freno para los activos de riesgo, aunque el Tesoro trata de gestionar la liquidez mediante recompras."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el S&P 500 pierde el soporte de 7.250 puntos (o el filtro de 7.200), se desatará un récord de gamma corta por cobertura de market makers que acelerará las caídas hacia los 7.000 o 6.800 puntos.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Si Nvidia pierde el soporte clave de la media de 200 semanas en 125 dólares, su cotización se dirigirá hacia la zona de 94-100 dólares.",
+        "activo_o_variable": "Nvidia",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Más del 80% de las 'neoclouds' dejarán de operar de forma independiente antes de 2030 debido al agujero de 4,9 billones de dólares entre el Capex invertido y los ingresos reales.",
+        "activo_o_variable": "Empresas 'neocloud' ligadas a IA",
+        "direccion": "baja",
+        "horizonte": "2030",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Con un CAPE de Shiller en 32 veces, la rentabilidad real esperada para la renta variable estadounidense a 10 años vista se sitúa prácticamente en el 0% anualizado.",
+        "activo_o_variable": "Bolsa de EE. UU.",
+        "direccion": "lateral",
+        "horizonte": "10 años",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Nvidia acumula una caída del 48,84% desde sus máximos de octubre, situándose justo sobre su media de 200 semanas en los 125 dólares.",
+      "OpenAI mantiene estancados sus ingresos anualizados en torno a los 50.000 millones de dólares desde septiembre, lejos de los 70.000 millones proyectados.",
+      "Para justificar el Capex de IA de 2 billones de dólares en 2028, harían falta 8.300 millones de usuarios pagando 20 dólares al mes en ChatGPT (toda la población del planeta), frente a los 50 millones de suscriptores de pago actuales.",
+      "El CDS a 5 años de Oracle ha escalado a 400 puntos básicos, lo que implica un coste de aseguramiento de 2 millones de dólares por cada 10 millones en bonos.",
+      "En la facilidad de recompra del Tesoro de EE. UU. se demandó vender 75.800 millones de dólares frente a los 6.000 millones que ofrecía recomprar, mostrando grave iliquidez en bonos viejos.",
+      "El CAPE de Shiller se sitúa en 32 veces, un nivel sólo superado en la burbuja puntocom del año 2000.",
+      "En las últimas 8 ocasiones desde 2007 en que el ratio de compras de insiders marcó picos como el actual, el S&P 500 subió el 100% de las veces a 12 meses vista con una media del +23,6%."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de liquidez severo en el sistema financiero global por drenaje monetario del G10.",
+      "Pinchazo abrupto de la financiación circular en el ecosistema de inteligencia artificial.",
+      "Riesgo de aceleración bajista por gamma corta en el S&P 500 al vencer opciones masivas a final de año.",
+      "Amenaza de obsolescencia en la criptografía tradicional y Bitcoin por desarrollos de computación cuántica.",
+      "Riesgo de crédito en deuda corporativa de alto rendimiento y bonos vinculados a centros de datos.",
+      "Eventual dimisión o destitución del CEO de Nvidia, Jensen Huang, impulsada por presiones políticas y regulatorias."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
