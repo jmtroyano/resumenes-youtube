@@ -1,0 +1,123 @@
+{
+  "video_id": "eQ3T7Wa6NpY",
+  "url": "https://www.youtube.com/watch?v=eQ3T7Wa6NpY",
+  "titulo": "¿Podríamos estar en 2018? - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-02T16:13:43+00:00",
+  "fecha_resumen": "2026-12-06T07:44:30.585778+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos repasa el cierre de sesión destacando la rotación de flujos fuera del sector tecnológico hacia activos defensivos, impulsada por las caídas de Nvidia y presiones regulatorias. Advierte sobre la posibilidad de que el mercado esté repitiendo el patrón bajista de finales de 2018 según informes de Jefferies y UBS. A su vez, analiza el indicador de amplitud de BTIG y una gran posición de gamma corta en opciones put del S&P 500 en el nivel de 7.250.",
+    "ideas_clave": [
+      "Rotación sectorial activa: salida de capital de megacaps tecnológicas como Nvidia hacia sectores tradicionales y defensivos (salud, financieras, energía, utilities e industriales).",
+      "Analogía con 2018 según Jefferies: el rebote actual podría ser una trampa alcista antes de una nueva caída hacia finales de año, en contra del consenso estacional optimista.",
+      "Jonathan Krinsky (BTIG) señala que el 42,8% de valores sobre la media de 50 sesiones no es consistente con un suelo de mercado definitivo, el cual históricamente ocurre por debajo del 17%.",
+      "UBS advierte que la estructura de caída (-12%) y rebote (+7%) actual encaja con mercados bajistas históricos (2000, 2008, 2022) antes de tramos de caídas mayores.",
+      "Existe una concentración masiva de 30.000 puts del S&P 500 en strike 7.250 para el vencimiento de fin de año, lo que generaría fuerte aceleración bajista por gamma corta de market makers si se perfora.",
+      "El informe de empleo ADP reportó 76.000 puestos privados creados (frente a 80.000 esperados), mostrando resiliencia pero manteniendo la tensión sobre los tipos de la Fed.",
+      "El petróleo WTI cotiza en 87,56 dólares con la prima de riesgo geopolítico reducida a 3,5 dólares (spread CL1-CL4), aunque persisten tensiones entre Israel e Irán."
+    ],
+    "tesis_principal": "El rebote actual del mercado podría ser transitorio y engañoso; mientras los soportes aguanten no hay confirmación bajista, pero métricas de amplitud y analogías históricas como la de 2018 exigen cautela ante el riesgo de una capitulación hacia el soporte clave de 7.250 puntos.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Análisis técnico",
+      "Energía y petróleo",
+      "Bonos y renta fija",
+      "Empleo",
+      "Geopolítica"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq",
+      "RSP (S&P 500 Equal Weight)",
+      "Nvidia",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Petróleo WTI",
+      "Oro",
+      "Bitcoin",
+      "USD/JPY",
+      "EUR/USD",
+      "Bono EE. UU. 10 años",
+      "Bund alemán",
+      "Tesla",
+      "Alphabet",
+      "Meta",
+      "Microsoft",
+      "Alibaba",
+      "Tencent",
+      "ByteDance"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.35,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Las analogías con el desplome de 2018 y la falta de capitulación según indicadores de amplitud alertan sobre una potencial corrección mayor."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Nvidia sufre presión política, investigaciones por contrabando de chips y diversificación de clientes chinos hacia otros proveedores."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "neutral",
+        "puntuacion": 0.05,
+        "justificacion": "La prima geopolítica ha caído sustancialmente pero las tensiones en Oriente Medio mantienen latente el riesgo de rebrote de precios."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "Tensión en rentabilidades con el 10 años en el 5,06% y bancos como Citi pronosticando más endurecimiento de tipos."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el S&P 500 cae hacia el strike de 7.250, los creadores de mercado tendrán que vender amplificando el movimiento a la baja por récord de gamma corta.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "diciembre",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Citi estima que habrá dos subidas de tipos de interés adicionales en diciembre y enero.",
+        "activo_o_variable": "Tipos de interés Fed",
+        "direccion": "sube",
+        "horizonte": "enero",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El ETF equiponderado RSP sube 0,49% tras apoyarse con precisión en su media de 200 sesiones.",
+      "El 42,8% de valores del S&P 500 se encuentra por encima de la media de 50 sesiones, nivel demasiado elevado para confirmar un suelo de mercado real según BTIG.",
+      "El primer rebote tras la corrección del 12% es actualmente del 7%, similar a rebotes trampa del 11%-12% en crisis anteriores (2000, 2008, 2022).",
+      "Existen 30.000 contratos de opciones put en el strike 7.250 con vencimiento el 31 de diciembre, equivalentes a 23.000 millones de dólares de nocional.",
+      "El spread entre el primer y cuarto futuro del WTI (CL1-CL4) ha bajado a 3,5 dólares por barril, frente a los 28,9 dólares vistos en el pico de tensión.",
+      "El empleo ADP marcó 76.000 nuevos puestos privados frente a los 80.000 proyectados por el consenso."
+    ],
+    "riesgos_mencionados": [
+      "Aceleración de ventas por cobertura de gamma corta si el S&P 500 perfora el nivel de 7.250.",
+      "Escalada bélica unilateral de Israel contra Irán que reactive la prima de guerra en el petróleo.",
+      "Pérdida de ingresos de Nvidia por restricciones gubernamentales en EE. UU. y reemplazo de componentes por gigantes tecnológicos chinos.",
+      "Sorpresa bajista en las bolsas antes de fin de año contradiciendo las pautas estacionales alcistas."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "video_id": "xVeWw-QC34Q",
+  "url": "https://www.youtube.com/watch?v=xVeWw-QC34Q",
+  "titulo": "Tensiones de liquidez aunque bolsa tranquila -  Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-03T08:13:41+00:00",
+  "fecha_resumen": "2026-12-06T07:44:01.710703+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la apertura de los mercados destacando las tensiones de liquidez a medio plazo evidenciadas por una demanda récord de recompras ante el Tesoro estadounidense. En renta variable, Wall Street se encuentra en modo fin de año, caracterizado por un volumen muy bajo y gestores centrados en asegurar sus bonus anuales sin asumir grandes riesgos. Por otro lado, Goldman Sachs detecta potencial de compra sistemática en fondos CTA si el mercado se mantiene estable, mientras que el desplome histórico del VIX sugiere prudencia ante la volatilidad.",
+    "ideas_clave": [
+      "Tensiones de liquidez: Los intermediarios financieros ofrecieron un récord histórico de 75.800 millones de dólares en la recompra de bonos del Tesoro de EE. UU. a 10-20 años, superando en 13 veces el cupón máximo de 6.000 millones que el Tesoro planeaba recomprar.",
+      "Bajo volumen y cautela institucional: Wall Street opera en 'modo vacaciones' con un volumen 25% inferior a la media de las últimas 20 sesiones (16.694 millones de acciones vs. 18.615 millones de media diaria anual), con fondos manteniendo baja exposición neta para blindar sus bonus.",
+      "Alerta en tecnología y semiconductores: Aunque CoreWeave cubrió con éxito su emisión de 4.300 millones de dólares con 8.000 millones de demanda gracias al respaldo de Meta, persisten dudas sobre la financiación en IA y JPMorgan estima que China cubrirá el 80% de sus chips con proveedores locales para 2028 en detrimento de Nvidia.",
+      "Desplome histórico del VIX: La volatilidad ha caído un 48,8% en 7 días, situándose como la segunda mayor contracción del VIX desde 1990, lo que lleva a Goldman Sachs a aconsejar la compra de volatilidad al considerarla excesivamente barata.",
+      "Potencial comprador sistemático: Según Goldman Sachs, los fondos CTA y de control de volatilidad se encuentran en percentiles de exposición extremadamente bajos (percentil 0 y 5 respectivamente) y podrían inyectar 80.000 millones la próxima semana y 170.000 millones en un mes si el mercado sube moderadamente.",
+      "Correlación Bitcoin-Dólar: Un estudio de Morgan Stanley muestra que en períodos de 4 años Bitcoin ofrece una rentabilidad media del +54,5% con caídas máximas del -78%, viéndose severamente penalizado cuando el índice dólar sube más de un 3% a 12 meses.",
+      "Niveles técnicos en el S&P 500: El índice sigue batallando con la media de 200 sesiones; perder la zona de 7.356 o el soporte cuantitativo clave de 7.200-7.250 puntos supondría un riesgo importante, con resistencia inmediata en torno a los 7.500 puntos."
+    ],
+    "tesis_principal": "A pesar de la calma aparente en los índices bursátiles por la parálisis de fin de año de los grandes fondos, existen tensiones subyacentes de liquidez y riesgos en el sector tecnológico que aconsejan vigilar soportes clave y no descartar un repunte de volatilidad.",
+    "temas": [
+      "Liquidez y crédito",
+      "Bolsa EE. UU.",
+      "Bonos y renta fija",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Energía y petróleo",
+      "Criptomonedas",
+      "Oro y metales",
+      "Dólar y divisas",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "Dow Jones",
+      "VIX",
+      "Bono EE. UU. 10 años",
+      "Petróleo WTI",
+      "Oro",
+      "Bitcoin",
+      "Dólar (DXY)",
+      "USD/JPY",
+      "Nvidia",
+      "Meta",
+      "CoreWeave",
+      "Salesforce",
+      "Five Below",
+      "Snowflake"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "La demanda récord en la recompra de bonos del Tesoro evidencia que los operadores necesitan deshacerse urgentemente de papel para conseguir liquidez."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "El mercado carece de volumen por el modo fin de año de los gestores, aunque existe combustible compradorlatente en fondos cuantitativos."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Se registran rotaciones de salida en semiconductores, dudas políticas sobre Nvidia y dificultades de financiación en proyectos de IA fuera de las 'big tech'."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Pictet alerta de que el rendimiento del bono a 10 años podría ascender hasta el 5,50% antes de retroceder."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Bank of America señala que la necesidad global de reponer reservas estratégicas añadirá una prima de entre 10 y 20 dólares al barril."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Crédit Agricole marca un objetivo de 4.500 dólares para 2027 y recomienda comprar en caídas por debajo de 3.500 dólares."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Pese a su atractiva rentabilidad histórica a cuatro años, la fortaleza del dólar presiona a la baja a Bitcoin a corto y medio plazo."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El rendimiento del bono estadounidense a 10 años podría alcanzar el 5,50% antes de revertir su tendencia.",
+        "activo_o_variable": "Bono EE. UU. 10 años",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "La reconstrucción de reservas estratégicas de crudo a nivel mundial inyectará una prima alcista de entre 10 y 20 dólares por barril.",
+        "activo_o_variable": "Petróleo WTI",
+        "direccion": "sube",
+        "horizonte": "varios meses",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "El precio del oro alcanzará los 4.500 dólares la onza según la previsión de Crédit Agricole.",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Los fondos CTA y de control de volatilidad comprarán 80.000 millones de dólares en renta variable la próxima semana y 170.000 millones el próximo mes si el mercado sube con moderación.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "sube",
+        "horizonte": "1 mes",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Los compradores chinos de chips sustituirán a Nvidia comprando el 80% de su volumen a proveedores locales.",
+        "activo_o_variable": "Nvidia",
+        "direccion": "baja",
+        "horizonte": "2028",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "75.800 millones de dólares ofrecidos por dealers primarios en la recompra de bonos 10-20 años frente a un máximo de 6.000 millones fijado por el Tesoro.",
+      "El volumen de negociación de Wall Street se situó un 25% por debajo de su media de las últimas 20 sesiones (16.694 millones frente a 18.615 millones de media diaria del año).",
+      "El sector de consumo básico ha batido al S&P 500 en un 25% acumulado entre octubre y noviembre.",
+      "El índice VIX se ha hundido un 48,8% en siete sesiones, la segunda mayor bajada en ese intervalo temporal desde 1990.",
+      "Las opciones descuentan un movimiento esperado de solo +/-0,92% para el resto de la semana en el S&P 500 a la espera del dato de empleo.",
+      "Bitcoin promedia una rentabilidad anualizada real del +54,5% en ventanas de tenencia de 4 años desde 2014, con caídas medias máximas del -78%."
+    ],
+    "riesgos_mencionados": [
+      "Tensiones de liquidez a medio plazo por estrechamiento del mercado monetario y desajustes en deuda soberana.",
+      "Riesgo de intervención oficial en el mercado de divisas sobre el par USD/JPY cerca del nivel de 161.",
+      "Riesgo de rotura del soporte de 7.356 / 7.200-7.250 en el S&P 500 si se pierde la media móvil de 200 sesiones.",
+      "Riesgo de rebote brusco de la volatilidad tras haber alcanzado niveles mínimos difícilmente sostenibles según Goldman Sachs."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

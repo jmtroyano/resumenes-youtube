@@ -1,0 +1,105 @@
+{
+  "video_id": "vMNFPzilBxE",
+  "url": "https://www.youtube.com/watch?v=vMNFPzilBxE",
+  "titulo": "Bitcoin desplome brutal - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-03T15:04:00+00:00",
+  "fecha_resumen": "2026-12-06T07:42:55.320779+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El Bitcoin protagoniza una fuerte corrección en la sesión al desplomarse cerca del 11% y romper su media móvil de 200 periodos en gráfico semanal. La caída se vincula al temor de que los rápidos avances en inteligencia artificial pongan en riesgo la ciberseguridad y la criptografía. En el plano macroeconómico, los datos de desempleo semanal en Estados Unidos marcaron mínimos desde 1969, lo que otorga margen a la Reserva Federal para endurecer los tipos de interés. Por su parte, la mayoría de los grandes valores tecnológicos y el petróleo cotizan a la baja en un entorno de mayor volatilidad.",
+    "ideas_clave": [
+      "Bitcoin sufre un desplome del 11% cotizando en torno a los 52.400 dólares tras haber tocado un mínimo de 50.770 dólares.",
+      "En el gráfico semanal de Bitcoin se confirma la pérdida de la media móvil de 200 semanas y la formación de una figura técnica peligrosa de hombro-cabeza-hombro.",
+      "El detonante del retroceso cripto han sido las noticias que apuntan a que los avances de la IA podrían vulnerar los sistemas criptográficos de seguridad.",
+      "Las peticiones semanales de subsidio por desempleo en EE. UU. caen a 181.000 (frente a 192.000 esperadas), su nivel más bajo desde 1969.",
+      "La solidez del mercado laboral estadounidense da margen de maniobra a la Reserva Federal para subir tipos de interés en su próxima reunión.",
+      "El petróleo cae un 2,72% a pesar del incremento en la tensión geopolítica entre Estados Unidos e Irán.",
+      "Preocupación por la financiación del sector de IA tras los problemas de la firma indonesia Zancor para emitir bonos destinados a adquirir chips de Nvidia."
+    ],
+    "tesis_principal": "El mercado experimenta una jornada de aversión al riesgo liderada por el desplome técnico y temores de seguridad en Bitcoin, sumada a la presión que genera un mercado laboral en EE. UU. extraordinariamente fuerte sobre las expectativas de tipos de la Fed.",
+    "temas": [
+      "Criptomonedas",
+      "Tecnología e inteligencia artificial",
+      "Empleo",
+      "Fed y tipos de interés EE. UU.",
+      "Energía y petróleo",
+      "Análisis técnico",
+      "Bolsa EE. UU."
+    ],
+    "activos_mencionados": [
+      "Bitcoin",
+      "SPY",
+      "Tesla",
+      "Nvidia",
+      "Petróleo"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.5,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Bitcoin se desploma un 11%, perfora la media de 200 semanas y dibuja una figura bajista de hombro-cabeza-hombro."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Los 7 magníficos caen casi en su totalidad y surgen dudas de financiación para comprar chips de IA tras el caso de Zancor."
+      },
+      {
+        "tema": "Empleo",
+        "sentimiento": "alcista",
+        "puntuacion": 0.8,
+        "justificacion": "Las cifras semanales de desempleo muestran una robustez histórica situándose en mínimos desde 1969."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "La fortaleza laboral deja manos libres a la Reserva Federal para aplicar subidas de tipos."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "El precio del crudo retrocede más de un 2,7% pese a las tensiones crecientes entre EE. UU. e Irán."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La Reserva Federal tiene las manos libres para subir los tipos de interés en la reunión de la semana que viene.",
+        "activo_o_variable": "Tipos de interés de la Fed",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Bitcoin cae un 11% hasta los 52.418 dólares tras marcar un mínimo intradía de 50.770 dólares.",
+      "Pérdida técnica de la media móvil de 200 periodos en gráfico semanal de Bitcoin con estructura de hombro-cabeza-hombro.",
+      "Dato de desempleo semanal en Estados Unidos en 181.000 solicitudes frente a las 192.000 previstas, mínimo desde el año 1969.",
+      "El petróleo desciende un 2,72% durante la sesión.",
+      "El índice de volatilidad repunta un 8% mientras la mayoría de los 7 Magníficos corrigen, a excepción de Tesla (+0,44%)."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de que el avance de la inteligencia artificial comprometa la seguridad criptográfica.",
+      "Riesgo de endurecimiento monetario continuado por parte de la Fed ante la solidez del empleo.",
+      "Riesgos técnicos de caídas mayores en Bitcoin por confirmación de patrón hombro-cabeza-hombro.",
+      "Tensiones geopolíticas entre Estados Unidos e Irán en su punto más álgido desde el verano.",
+      "Problemas de financiación de deuda en empresas para adquirir infraestructura tecnológica de IA."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
