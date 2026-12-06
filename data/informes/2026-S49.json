@@ -1,0 +1,259 @@
+{
+  "videos": 23,
+  "media_global": -0.04782608695652174,
+  "temas": [
+    {
+      "tema": "Criptomonedas",
+      "menciones": 16,
+      "media": -0.06875,
+      "min": -0.85,
+      "max": 0.7,
+      "canales": [
+        "Inversión Racional",
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos",
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Bolsa EE. UU.",
+      "menciones": 14,
+      "media": -0.09285714285714286,
+      "min": -0.6,
+      "max": 0.5,
+      "canales": [
+        "El Arte de Invertir (Alejandro Estebaranz)",
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos",
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Tecnología e inteligencia artificial",
+      "menciones": 11,
+      "media": -0.42727272727272725,
+      "min": -0.8,
+      "max": 0.2,
+      "canales": [
+        "Inversión Racional",
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos",
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Liquidez y crédito",
+      "menciones": 9,
+      "media": -0.45555555555555555,
+      "min": -0.85,
+      "max": 0.7,
+      "canales": [
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Bonos y renta fija",
+      "menciones": 9,
+      "media": -0.01666666666666667,
+      "min": -0.4,
+      "max": 0.65,
+      "canales": [
+        "Inversión Racional",
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Semiconductores",
+      "menciones": 6,
+      "media": -0.325,
+      "min": -0.7,
+      "max": 0.15,
+      "canales": [
+        "José Luis Cárpatos",
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Value investing",
+      "menciones": 5,
+      "media": 0.73,
+      "min": 0.5,
+      "max": 0.8,
+      "canales": [
+        "El Arte de Invertir (Alejandro Estebaranz)",
+        "Inversión Racional",
+        "José Luis Cava (Bolsacava)",
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Fed y tipos de interés EE. UU.",
+      "menciones": 4,
+      "media": -0.1125,
+      "min": -0.5,
+      "max": 0.5,
+      "canales": [
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Oro y metales",
+      "menciones": 4,
+      "media": 0.475,
+      "min": 0.1,
+      "max": 0.7,
+      "canales": [
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Energía y petróleo",
+      "menciones": 4,
+      "media": -0.0625,
+      "min": -0.4,
+      "max": 0.4,
+      "canales": [
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Empleo",
+      "menciones": 4,
+      "media": -0.012499999999999983,
+      "min": -0.85,
+      "max": 0.8,
+      "canales": [
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Dólar y divisas",
+      "menciones": 3,
+      "media": -0.06666666666666667,
+      "min": -0.5,
+      "max": 0.6,
+      "canales": [
+        "Inversión Racional",
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Valoración de mercado y burbujas",
+      "menciones": 3,
+      "media": -0.13333333333333333,
+      "min": -0.5,
+      "max": 0.1,
+      "canales": [
+        "Inversión Racional",
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Crecimiento y recesión",
+      "menciones": 2,
+      "media": -0.15,
+      "min": -0.6,
+      "max": 0.3,
+      "canales": [
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Fondos indexados y ETFs",
+      "menciones": 2,
+      "media": -0.10000000000000003,
+      "min": -0.8,
+      "max": 0.6,
+      "canales": [
+        "José Luis Cava (Bolsacava)",
+        "José Luis Cárpatos"
+      ]
+    },
+    {
+      "tema": "Geopolítica",
+      "menciones": 1,
+      "media": -0.8,
+      "min": -0.8,
+      "max": -0.8,
+      "canales": [
+        "José Luis Cava (Bolsacava)"
+      ]
+    },
+    {
+      "tema": "Deuda pública y déficit",
+      "menciones": 1,
+      "media": -0.85,
+      "min": -0.85,
+      "max": -0.85,
+      "canales": [
+        "José Luis Cava (Bolsacava)"
+      ]
+    },
+    {
+      "tema": "Inflación",
+      "menciones": 1,
+      "media": -0.6,
+      "min": -0.6,
+      "max": -0.6,
+      "canales": [
+        "Los Locos de Wall Street"
+      ]
+    },
+    {
+      "tema": "Small caps",
+      "menciones": 1,
+      "media": 0.75,
+      "min": 0.75,
+      "max": 0.75,
+      "canales": [
+        "El Arte de Invertir (Alejandro Estebaranz)"
+      ]
+    },
+    {
+      "tema": "Mercados emergentes",
+      "menciones": 1,
+      "media": 0.65,
+      "min": 0.65,
+      "max": 0.65,
+      "canales": [
+        "El Arte de Invertir (Alejandro Estebaranz)"
+      ]
+    }
+  ],
+  "canales": [
+    [
+      "José Luis Cárpatos",
+      -0.28,
+      10
+    ],
+    [
+      "Los Locos de Wall Street",
+      -0.2,
+      2
+    ],
+    [
+      "José Luis Cava (Bolsacava)",
+      -0.11,
+      5
+    ],
+    [
+      "Inversión Racional",
+      0.43,
+      5
+    ],
+    [
+      "El Arte de Invertir (Alejandro Estebaranz)",
+      0.5,
+      1
+    ]
+  ],
+  "regiones": {
+    "España": -0.04782608695652174
+  }
+}
