@@ -1,0 +1,102 @@
+{
+  "video_id": "X1qmhrbI0MY",
+  "url": "https://www.youtube.com/watch?v=X1qmhrbI0MY",
+  "titulo": "El Negocio de las STABLECOINS: Oportunidades, Riesgos y Grandes Errores",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-05T19:00:36+00:00",
+  "fecha_resumen": "2026-12-06T00:12:17.099327+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El vídeo aborda el auge de las monedas estables como la aplicación definitiva y más rentable del ecosistema cripto, superando ya en volumen de transacciones a gigantes de pagos tradicionales. Los participantes analizan cómo las stablecoins están fomentando una dolarización global, convirtiéndose en compradores masivos de deuda pública estadounidense a corto plazo e influyendo en la curva de tipos. Asimismo, se examinan las oportunidades de inversión en emisores como Tether, Circle, Coinbase, MakerDAO (Sky) y Ethena, contrastándolas con los riesgos estructurales de modelos fallidos como la stablecoin algorítmica de Terra (Luna).",
+    "ideas_clave": [
+      "Las stablecoins representan el verdadero salto cualitativo de las finanzas descentralizadas, registrando un volumen transaccional que llega a triplicar al de redes como Visa o Mastercard.",
+      "El auge de las monedas estables impulsa una dolarización masiva a nivel global (incluyendo a Europa, donde las stablecoins en euros son marginales), ya que la mayoría de los usuarios de cripto prefieren dólares.",
+      "Los emisores de stablecoins respaldadas por reservas fiat se han convertido en actores geopolíticos clave al ser de los mayores compradores de bonos del Tesoro de EE. UU. a cortísimo plazo, alterando la demanda en la curva de tipos.",
+      "El negocio emisor es extraordinariamente rentable: Tether genera beneficios superiores a casi cualquier fintech o banco tradicional gracias al rendimiento de los bonos que respaldan sus reservas.",
+      "Para los inversores en bolsa o activos digitales, existen opciones de exposición directa o indirecta a este negocio a través de acciones de Coinbase o Circle, o mediante tokens de gobernanza de protocolos como Sky (antiguo MakerDAO) y Ethena.",
+      "Modelos de alto rendimiento como Ethena (5%-6%) asumen riesgos de inversión activa y estrategias de 'cash and carry' con Bitcoin/Ethereum, mientras que esquemas como el 20% insostenible de Terra (Luna) colapsaron al estar respaldados por su propio token sin activos reales de respaldo.",
+      "El colapso de Terra demostró el peligro de los desajustes de incentivos y 'bank runs' en stablecoins algorítmicas cuando el valor de liquidación depende del activo que pretende garantizar la paridad."
+    ],
+    "tesis_principal": "Las monedas estables han consolidado la infraestructura financiera cripto como un negocio extremadamente rentable que afianza la hegemonía del dólar y altera el mercado de deuda a corto plazo, requiriendo diferenciar claramente entre modelos respaldados por activos reales y experimentos algorítmicos insostenibles.",
+    "temas": [
+      "Criptomonedas",
+      "Bonos y renta fija",
+      "Dólar y divisas",
+      "Bancos"
+    ],
+    "activos_mencionados": [
+      "Tether (USDT)",
+      "USD Coin (USDC / Circle)",
+      "Coinbase (COIN)",
+      "Bonos del Tesoro de EE. UU.",
+      "Bitcoin (BTC)",
+      "Ethereum (ETH)",
+      "Terra / Luna (UST)",
+      "Sky / MakerDAO (MKR / DAI)",
+      "Ethena (USDe / ENA)"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.5,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Se destaca la enorme adopción, solidez del modelo de negocio de las stablecoins líderes y su crecimiento frente a las finanzas tradicionales."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Las monedas estables están extendiendo el dominio del dólar a nivel mundial, desplazando al euro en el entorno digital descentralizado."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "La creciente demanda de letras del Tesoro a corto plazo por emisores de stablecoins genera distorsiones en la curva de tipos de interés."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El mercado de monedas estables puede escalar desde los cientos de miles de millones actuales hasta alcanzar los 3 billones de dólares (3 trillions), aumentando drásticamente la demanda de deuda pública estadounidense a corto plazo.",
+        "activo_o_variable": "Mercado global de stablecoins / Deuda pública estadounidense a corto plazo",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Europa terminará despertando y endureciendo la regulación sobre stablecoins frente al avance del dólar digital y el desarrollo de MiCA II.",
+        "activo_o_variable": "Regulación europea de stablecoins (MiCA II)",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Las transacciones con monedas estables triplican en volumen a las de redes de pago como Visa y Mastercard.",
+      "En corredores de remesas internacionales como México-Estados Unidos, alrededor del 20% de los envíos ya se realizan con stablecoins.",
+      "Los emisores de stablecoins figuran entre los mayores compradores de bonos del Tesoro estadounidense a muy corto plazo para respaldar las emisiones al ratio 1:1.",
+      "Coinbase obtiene una parte muy sustancial de sus resultados operativos gracias a su participación en los ingresos por reservas de USDC.",
+      "Protocolos como Ethena ofrecen un 5%-6% mediante arbitrajes y estrategias de 'cash and carry' con coberturas en derivados de Bitcoin.",
+      "El protocolo Anchor de Terra llegó a ofrecer un 20% de rendimiento anual insostenible en una red respaldada por más de 20-30 mil millones de dólares antes de su quiebra en espiral."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de pánico bancario ('bank run') en stablecoins con reservas opacas o ilíquidas.",
+      "Riesgos regulatorios y censura a nivel local como los previstos bajo normativas tipo MiCA II o bloqueos a protocolos DeFi.",
+      "Riesgo de insolvencia y espiral de la muerte en stablecoins algorítmicas sin respaldo colateral real externo (caso Terra/Luna).",
+      "Riesgo de ejecución en estrategias de rendimiento activo ('cash and carry' y derivados) como las que utiliza Ethena."
+    ],
+    "participantes": [
+      "Presentador de Inversión Racional",
+      "Invitado / Experto en finanzas descentralizadas"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

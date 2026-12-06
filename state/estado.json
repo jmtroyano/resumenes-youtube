@@ -632,7 +632,11 @@
   "Pmx5DfTEtuY": "2026-12-05T08:04:10.872894+00:00",
   "N5IbDGbT84w": "2026-12-05T18:07:21.482033+00:00",
   "KYIG7HExAUE": "2026-12-05T18:08:12.085027+00:00",
-  "Q8Du7qrZrnU": "2026-12-05T18:09:36.560808+00:00"
+  "Q8Du7qrZrnU": "2026-12-05T18:09:36.560808+00:00",
+  "X1qmhrbI0MY": "2026-12-06T00:12:18.452323+00:00",
+  "ABmnfYSXOs8": "2026-12-06T00:13:27.568781+00:00",
+  "5dFKGf4WCvs": "2026-12-06T00:14:47.089932+00:00",
+  "5aucdWswcJc": "2026-12-06T00:15:16.780513+00:00"
  },
  "cola": [
   {
@@ -736,16 +740,6 @@
    "en_cola_desde": "2026-11-30T13:51:39.297404+00:00"
   },
   {
-   "video_id": "5aucdWswcJc",
-   "titulo": "Europa: GUERRA y CORRALITO. José Luis Cava",
-   "url": "https://www.youtube.com/watch?v=5aucdWswcJc",
-   "publicado": "2026-11-30T13:29:42+00:00",
-   "canal": "José Luis Cava (Bolsacava)",
-   "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
-   "intentos": 2,
-   "en_cola_desde": "2026-11-30T13:51:39.297404+00:00"
-  },
-  {
    "video_id": "HW3jwTrNYo8",
    "titulo": "Insiders compran, estudio histórico -  Cierre Cárpatos",
    "url": "https://www.youtube.com/watch?v=HW3jwTrNYo8",
@@ -834,26 +828,6 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-04T04:26:35.034361+00:00"
-  },
-  {
-   "video_id": "5dFKGf4WCvs",
-   "titulo": "Open AI y bitcoin causan bajadas en bolsa - Apertura  Cárpatos",
-   "url": "https://www.youtube.com/watch?v=5dFKGf4WCvs",
-   "publicado": "2026-12-04T08:17:14+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
-   "en_cola_desde": "2026-12-04T14:57:19.083743+00:00"
-  },
-  {
-   "video_id": "ABmnfYSXOs8",
-   "titulo": "Michael Saylor Avisa: Si Rompen Bitcoin, Caerá Todo",
-   "url": "https://www.youtube.com/watch?v=ABmnfYSXOs8",
-   "publicado": "2026-12-05T15:08:16+00:00",
-   "canal": "Los Locos de Wall Street",
-   "clave_canal": "UCCVIYA5kpLvEToE8Gj8Fszw",
-   "intentos": 0,
-   "en_cola_desde": "2026-12-05T18:05:36.927410+00:00"
   }
  ],
  "fallidos": {

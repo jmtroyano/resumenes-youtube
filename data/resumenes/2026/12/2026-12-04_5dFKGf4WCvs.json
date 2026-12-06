@@ -1,0 +1,130 @@
+{
+  "video_id": "5dFKGf4WCvs",
+  "url": "https://www.youtube.com/watch?v=5dFKGf4WCvs",
+  "titulo": "Open AI y bitcoin causan bajadas en bolsa - Apertura  Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-04T08:17:14+00:00",
+  "fecha_resumen": "2026-12-06T00:14:45.751330+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "La sesión abre con fuertes caídas en los futuros de Wall Street y el Nasdaq debido a las dudas crecientes sobre la inteligencia artificial y el desplome del bitcoin. OpenAI ha reportado dos trimestres sin crecimiento de ventas, situándose un 20% por debajo de sus previsiones internas y aplazando su salida a bolsa. El bitcoin roza el soporte psicológico de los 50.000 dólares presionado por el temor de que la IA rompa la encriptación y ventas institucionales como las de Metaplanet. Todo esto ocurre a la espera del dato de empleo en EE. UU., en un contexto de deterioro técnico y dudas sobre la independencia de la Reserva Federal.",
+    "ideas_clave": [
+      "OpenAI encadena dos trimestres planos en ingresos, situándose un 20% por debajo de sus objetivos internos y retrasando su OPV a 2027, lo que ha provocado caídas generalizadas en el sector tecnológico.",
+      "El bitcoin se desploma hacia los 50.000 dólares; según Jim Bianco, el precio medio de entrada en los ETF spot de bitcoin se sitúa en 84.000 dólares, acumulando fuertes minusvalías.",
+      "Goldman Sachs señala una fuerte rotación de mercado: pánico por la hipótesis de que la IA rompa el cifrado, disparando la ciberseguridad un +11% y hundiendo criptomonedas y tecnológicas no ligadas a seguridad.",
+      "Metaplanet anunció ventas escalonadas de cerca del 15% de su posición en bitcoin, aumentando la presión vendedora sobre el activo.",
+      "Se espera el informe oficial de empleo de EE. UU. (NFP): consenso en +90.000 empleos y Goldman Sachs en +80.000; un dato demasiado fuerte aumentaría el riesgo de más subidas de tipos en enero.",
+      "El S&P 500 y el Nasdaq vuelven a poner a prueba sus medias de 200 sesiones; el S&P cuenta con soporte cuantitativo relevante en 7.250-7.300 puntos (filtro hasta 7.200).",
+      "El Banco Central de la India sorprendió al mercado subiendo tipos de interés 50 puntos básicos frente a los 25 previstos, mientras el mercado de crédito de baja calidad (CCC) marca sus peores niveles desde 2020."
+    ],
+    "tesis_principal": "El pinchazo de las expectativas desmedidas de ingresos en IA (liderado por OpenAI) junto con el colapso del bitcoin y la debilidad del crédito corporativo están provocando una severa corrección técnica que pone en peligro soportes clave como la media de 200 sesiones en Wall Street.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Criptomonedas",
+      "Bolsa EE. UU.",
+      "Empleo",
+      "Fed y tipos de interés EE. UU.",
+      "Análisis técnico",
+      "Otros bancos centrales",
+      "Liquidez y crédito"
+    ],
+    "activos_mencionados": [
+      "Nasdaq 100",
+      "S&P 500",
+      "Bitcoin",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Oro",
+      "Petróleo WTI",
+      "EUR/USD",
+      "USD/JPY",
+      "OpenAI",
+      "Anthropic",
+      "Metaplanet",
+      "SK Hynix"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Las dudas sobre el retorno de la inversión masiva en capex y el estancamiento de ingresos de OpenAI lastran con fuerza a los gigantes del sector."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "El bitcoin pierde soportes críticos y amenaza el nivel psicológico de 50.000 dólares ante ventas corporativas y pánico sobre la encriptación."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Los futuros caen con fuerza y amenazan con perforar de nuevo la media de 200 sesiones tanto en el S&P 500 como en el Nasdaq."
+      },
+      {
+        "tema": "Empleo",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Incertidumbre ante la publicación de las nóminas no agrícolas, donde un dato muy fuerte o muy débil acarreará lecturas desfavorables para la bolsa."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Los préstamos y bonos CCC de peor calidad crediticia se sitúan en sus niveles más deteriorados desde 2020."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el S&P 500 pierde la zona de soporte cuantitativo de 7.200 puntos, volverán las hostilidades y se confirmará el fallo frente a la media de 200.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Si el bitcoin pierde la zona psicológica de los 50.000 dólares, el siguiente soporte mensual relevante se encuentra en la media de 100 meses sobre los 43.800 dólares.",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Un dato de nóminas no agrícolas muy por encima de lo esperado sentará mal a las bolsas y bonos, pues impulsará expectativas de subidas de tipos en enero.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Los ingresos de OpenAI llevan 2 trimestres planos y marchan un 20% por debajo de su plan de negocio interno.",
+      "El coste medio ponderado de entrada en los ETF de bitcoin al contado es de 84.000 dólares según Bianco Research, frente a los ~50.400 actuales.",
+      "El sector de ciberseguridad subió un 11% en una sesión, un movimiento de 3 sigmas estadísticas según Goldman Sachs.",
+      "Metaplanet planea vender de forma escalonada el 15% de sus tenencias de bitcoin.",
+      "El consenso de empleo NFP estima +90.000 puestos y tasa de paro en 4,1%, frente a la estimación de Goldman de +80.000.",
+      "El subíndice de empleo del ISM servicios se situó en 48 puntos, señalando contracción en el sector que engloba al 85% de la economía estadounidense."
+    ],
+    "riesgos_mencionados": [
+      "Pinchazo de la burbuja de gasto e inversiones circulares en inteligencia artificial.",
+      "Ventas forzosas y ejecuciones de garantías (margin calls) de inversores atrapados en bitcoin.",
+      "Pérdida confirmada de la media de 200 sesiones en los principales índices bursátiles de EE. UU.",
+      "Deterioro acelerado y riesgo de impago en el mercado de crédito de alto riesgo (deuda CCC).",
+      "Pérdida de credibilidad en la independencia de la Reserva Federal tras las declaraciones de Donald Trump."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

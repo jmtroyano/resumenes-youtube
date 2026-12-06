@@ -1,0 +1,129 @@
+{
+  "video_id": "5aucdWswcJc",
+  "url": "https://www.youtube.com/watch?v=5aucdWswcJc",
+  "titulo": "Europa: GUERRA y CORRALITO. José Luis Cava",
+  "canal": "José Luis Cava (Bolsacava)",
+  "handle": "@JoseLuisCavatv",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "análisis técnico",
+  "fecha_publicacion": "2026-11-30T13:29:42+00:00",
+  "fecha_resumen": "2026-12-06T00:15:14.107056+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cava analiza la situación de liquidez en Estados Unidos y advierte sobre el riesgo geopolítico y financiero en Europa. Sostiene que las presiones inflacionistas están remitiendo hacia el entorno del 2% y que la Reserva Federal se enfrenta a una liquidez ajustada tras drenajes masivos del Tesoro, lo que ha provocado inyecciones puntuales de emergencia. Al mismo tiempo, detecta señales de techo en el índice dólar que podrían permitir la formación de un suelo en las bolsas, el oro y bitcoin hacia principios de 2027. Finalmente, alerta sobre los preparativos bélicos en Europa y el riesgo de corralitos o confiscaciones de depósitos, recomendando diversificar jurisdicciones y mantener stablecoins en autocustodia.",
+    "ideas_clave": [
+      "La inflación en EE. UU. apunta a descender hacia el 2% en 2027 por el efecto base, la bajada de costes energéticos y la moderación del petróleo, haciendo innecesarias nuevas subidas de tipos de la Fed.",
+      "El colapso de un banco estadounidense por préstamos inmobiliarios incobrables refleja el deterioro económico derivado del crédito restrictivo y los altos tipos de interés.",
+      "La inyección de 23.000 millones de dólares por parte de la Fed tras la liquidación de más de 300.000 millones en deuda pública evidencia que las reservas bancarias (en torno a 2,9 billones) se encuentran en la zona baja de holgura de liquidez.",
+      "El índice dólar (DXY) se enfrenta a una fuerte resistencia técnica en la zona de 105-106,20 y la desaceleración del diferencial de tipos reales (10 años vs. 3 meses) sugiere el inicio de la formación de un techo.",
+      "Un giro a la baja en el dólar permitiría la formación de un suelo y posterior rebote en el S&P 500, el oro y bitcoin hacia el primer o segundo trimestre de 2027.",
+      "En Europa crece la tensión prebélica con Rusia (movilización de reservistas en Reino Unido y Polonia), lo que aumenta el peligro de endeudamiento masivo, inflación de guerra y confiscación de ahorros o corralitos.",
+      "Para protegerse de posibles corralitos estatales y normativas restrictivas, Cava recomienda el uso de stablecoins respaldadas por bonos o dólares mantenidas estrictamente en billeteras de autocustodia (hardware wallet), evitando dejarlas en exchanges centralizados."
+    ],
+    "tesis_principal": "El endurecimiento monetario y la tensión de liquidez en EE. UU. están tocando techo junto con el dólar, lo que preparará el suelo cíclico de los activos de riesgo hacia 2027, mientras que en Europa el riesgo de escalada bélica y deuda insostenible eleva la amenaza de medidas confiscatorias o corralitos contra los ahorradores.",
+    "temas": [
+      "Fed y tipos de interés EE. UU.",
+      "Liquidez y crédito",
+      "Dólar y divisas",
+      "Inflación",
+      "Bolsa EE. UU.",
+      "Criptomonedas",
+      "Oro y metales",
+      "Geopolítica",
+      "Bancos",
+      "Finanzas personales"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Índice Dólar (DXY)",
+      "Bitcoin",
+      "Oro",
+      "Tether (USDT)",
+      "Petróleo"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.15,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Considera que subir tipos es un error porque ataca inflación pasada y que la Fed tendrá que priorizar la inyección de liquidez ante el estrés en reservas bancarias."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Las reservas bancarias de 2,9 billones están en el límite inferior de holgura y la liquidación de deuda tensa el mercado interbancario."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "El índice dólar choca con la resistencia de 105-106,20 y pierde impulso en sus diferenciales de tipos de interés reales."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "El agotamiento de la subida del dólar facilitará un suelo de mercado y un rebote sostenido tras un periodo de consolidación."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Bitcoin tenderá a hacer suelo si el dólar frena su rally, además del valor defensivo que ofrecen las stablecoins en autocustodia frente a corralitos."
+      },
+      {
+        "tema": "Geopolítica",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Señala indicios claros de preparativos militares en Europa y hospitales de campaña que apuntan a un eventual conflicto abierto con Rusia."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La inflación en Estados Unidos se situará en torno al 2% hacia finales del primer o segundo trimestre de 2027.",
+        "activo_o_variable": "Inflación de EE. UU.",
+        "direccion": "baja",
+        "horizonte": "2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El índice dólar está en proceso de formar un techo en la zona de resistencia técnica de 105 a 106,20.",
+        "activo_o_variable": "Índice Dólar (DXY)",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Las bolsas, el oro y bitcoin formarán un suelo definitivo entre el primer y segundo trimestre de 2027 una vez ceda el dólar.",
+        "activo_o_variable": "Bolsas, Oro y Bitcoin",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Las expectativas de inflación a 5 años (5-Year Breakeven Inflation Rate) han caído a la zona de 2,16% a 2,11%.",
+      "El balance de la Fed mostraba reservas bancarias en 2,96 billones de dólares al 25 de noviembre, cerca del umbral crítico de 3 billones.",
+      "La Fed inyectó unos 23.000 millones de dólares mediante operaciones de liquidez a 3 días a un tipo del 4% para compensar salidas de liquidez del Tesoro superiores a 300.000 millones.",
+      "El diferencial del tipo de interés real de EE. UU. (10 años menos 3 meses) cayó de un máximo de +2,16 puntos porcentuales en mayo de 2026 a 1,82 en la actualidad.",
+      "Reino Unido ha alertado a 100.000 reservistas y Polonia reparte cartillas militares a mayores de 18 años ante una hipotética guerra."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de corralito financiero o confiscación de depósitos bancarios por parte de gobiernos europeos endeudados.",
+      "Escalada bélica directa de países europeos de la OTAN contra Rusia.",
+      "Tensión de liquidez sistémica en el mercado monetario estadounidense y operaciones repo.",
+      "Morosidad en préstamos inmobiliarios comerciales bancarios.",
+      "Riesgo de contraparte del emisor de stablecoins y riesgo de quiebra o bloqueo de exchanges centralizados bajo normativas como MiCA."
+    ],
+    "participantes": [
+      "José Luis Cava"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
