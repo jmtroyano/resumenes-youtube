@@ -640,7 +640,10 @@
   "vMNFPzilBxE": "2026-12-06T07:42:56.670386+00:00",
   "ZDvULDbWjmA": "2026-12-06T07:43:30.320886+00:00",
   "xVeWw-QC34Q": "2026-12-06T07:44:04.411958+00:00",
-  "eQ3T7Wa6NpY": "2026-12-06T07:44:31.909137+00:00"
+  "eQ3T7Wa6NpY": "2026-12-06T07:44:31.909137+00:00",
+  "B3BqXvVidyo": "2026-12-06T17:57:46.279992+00:00",
+  "kSmHVWLdjb0": "2026-12-06T17:58:31.545612+00:00",
+  "k_JUpVqAaIU": "2026-12-06T17:59:20.970574+00:00"
  },
  "cola": [
   {
@@ -774,16 +777,6 @@
    "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
   },
   {
-   "video_id": "k_JUpVqAaIU",
-   "titulo": "Mientras aguante el 7250 seguirá la subida - Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=k_JUpVqAaIU",
-   "publicado": "2026-12-02T14:07:42+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
-   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
-  },
-  {
    "video_id": "3ZmTK8UIlLA",
    "titulo": "Nvidia preocupa de nuevo - Apertura Cárpatos",
    "url": "https://www.youtube.com/watch?v=3ZmTK8UIlLA",
@@ -855,7 +848,8 @@
   "bK-zqnF53H8": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "Gz4_UrUYoqc": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
   "QVWK2-HbWbI": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "RBDYzsKukho": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  "RBDYzsKukho": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
+  "SRJ6oplIrSE": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
  },
  "aviso_config": null
 }

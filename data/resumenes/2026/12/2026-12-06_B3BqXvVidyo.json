@@ -1,0 +1,115 @@
+{
+  "video_id": "B3BqXvVidyo",
+  "url": "https://www.youtube.com/watch?v=B3BqXvVidyo",
+  "titulo": "💥Warren Buffett: Los 7 CONSEJOS de INVERSIÓN que le HICIERON MILLONARIO",
+  "canal": "El Arte de Invertir (Alejandro Estebaranz)",
+  "handle": "@Artedeinvertir",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "value investing",
+  "fecha_publicacion": "2026-12-06T17:15:04+00:00",
+  "fecha_resumen": "2026-12-06T17:57:44.820015+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Alejandro Estebaranz rinde homenaje a Warren Buffett analizando siete de sus lecciones más importantes sobre la vida y la inversión. El análisis destaca la importancia de buscar ventajas competitivas duraderas, poder de fijación de precios y aprovechar las ineficiencias en fases de corrección del mercado. Asimismo, subraya el potencial superior de rentabilidad en compañías de pequeña capitalización (small caps) y mercados infravalorados frente a los gigantes bursátiles, ejemplificándolo con Moody's y empresas coreanas bajo el programa Value-Up.",
+    "ideas_clave": [
+      "Invertir a largo plazo en compañías con ventajas competitivas (moats) y crecimiento superior al 15% anual rinde frutos si se asume una perspectiva de mantenerlas como si la bolsa cerrase 10 años.",
+      "Aprovechar las caídas de mercado: los mercados bajistas duran de media 12 meses con caídas del 33%, mientras que los alcistas promedian 67 meses y un 265% de rentabilidad.",
+      "Priorizar empresas con fuerte poder de fijación de precios (pricing power) por encima de la inflación sin perder cuota de mercado, como demostró Buffett con See's Candies y Moody's Corporation.",
+      "Para inversores con patrimonios pequeños, cazar 'mosquitos' (small caps y micro caps) ofrece retornos mucho más elevados que cazar 'elefantes' (megacaps), dado que las pequeñas empresas cotizan con mayores descuentos y menor cobertura.",
+      "El programa Value-Up en Corea del Sur y las iniciativas para impulsar el retorno al accionista generan oportunidades significativas en empresas que cotizan a múltiplos de 2x-3x beneficios y con abundante caja neta, como Hyundai Green Food.",
+      "Berkshire Hathaway mantiene un perfil sólido y resistente a pérdidas permanentes de capital bajo el liderazgo de Greg Abel, considerando un múltiplo de 1,2x valor en libros como referencia clara de recompra agresiva y 1,6x como valoración razonable.",
+      "La formación continua en valoración de empresas y psicología inversora es el activo más rentable y protegido frente a la inflación y los impuestos."
+    ],
+    "tesis_principal": "El éxito inversor de Warren Buffett se sustenta en principios simples y disciplinados: adquirir negocios de alta rentabilidad sobre el capital con poder de precios, aprovechar el pánico de mercado para comprar barato y centrarse en small caps cuando se gestiona capital reducido.",
+    "temas": [
+      "Value investing",
+      "Small caps",
+      "Bolsa EE. UU.",
+      "Mercados emergentes",
+      "Valoración de mercado y burbujas",
+      "Finanzas personales"
+    ],
+    "activos_mencionados": [
+      "Berkshire Hathaway",
+      "Moody's Corporation",
+      "Hyundai Green Food",
+      "S&P 500",
+      "See's Candies",
+      "Apple",
+      "Netflix",
+      "Booking Holdings",
+      "Jefferies Financial Group",
+      "Qualys",
+      "Griffin Corporation",
+      "Fluidra"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.5,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Value investing",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.8,
+        "justificacion": "Destaca la fiabilidad histórica de comprar negocios excelentes a precios razonables con poder de precios y ventajas competitivas."
+      },
+      {
+        "tema": "Small caps",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.75,
+        "justificacion": "Considera que tras una década de peor rendimiento relativo, las small caps presentan valoraciones atractivas, menor competencia y mayor potencial alcista."
+      },
+      {
+        "tema": "Mercados emergentes",
+        "sentimiento": "alcista",
+        "puntuacion": 0.65,
+        "justificacion": "Señala las valoraciones sumamente bajas en Corea del Sur y el impacto positivo que tendrá el programa gubernamental Value-Up en los retornos."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.2,
+        "justificacion": "Advierte de valoraciones exigentes en grandes compañías, aunque mantiene visión positiva para holdings sólidos como Berkshire Hathaway."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Berkshire Hathaway debería rendir a futuro ligeramente mejor que el promedio del mercado corporativo estadounidense con un riesgo sustancialmente menor de pérdida permanente de capital.",
+        "activo_o_variable": "Berkshire Hathaway",
+        "direccion": "sube",
+        "horizonte": "largo plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El programa Value-Up de Corea impulsará el retorno para el accionista mediante mayores recompras de acciones y aumentos en los dividendos.",
+        "activo_o_variable": "Bolsa de Corea del Sur",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Los mercados bajistas duran de media 12 meses con una caída del 33%, frente a 67 meses de media de los alcistas con una rentabilidad del 265%.",
+      "Históricamente, tras caídas del 20% en el S&P 500, el retorno acumulado a 3 años promedia entre un 50% y un 57% incluso si hay recesión, y hasta un 93% sin recesión.",
+      "Moody's genera un retorno del valor para el accionista superior al 13% anual combinando crecimiento de precios (+2-3%), crecimiento del crédito (+5%), recompras (4%) y dividendos (~1%).",
+      "En Corea del Sur, el price-to-book medio es de aproximadamente 1,0x frente a 3,6x en Estados Unidos y 1,4x en Japón, con un payout de dividendos de solo el 26% frente al 42% en EE. UU.",
+      "Hyundai Green Food cotiza a un EV/EBITDA de 2,6x-2,9x, con caja neta y ofreciendo un 6,1% de rentabilidad combinada entre dividendo (3,5%) y recompras (2,6%).",
+      "Buffett definió como punto de recompra de Berkshire Hathaway cotizar a 1,2x valor en libros, situando el valor razonable alrededor de 1,6x."
+    ],
+    "riesgos_mencionados": [
+      "Pérdida permanente de capital por endeudamiento excesivo o ausencia de ventajas competitivas en el negocio.",
+      "Sobrepagar múltiplos excesivos que no descuenten la ciclicidad o el fin del crecimiento del negocio.",
+      "Riesgos regulatorios sobre precios en sectores como utilities o la dependencia de los precios fijados por el mercado en commodities.",
+      "Impacto de impuestos y mala operativa en estrategias de situaciones especiales como odd lots si no se ejecutan con conocimiento técnico."
+    ],
+    "participantes": [
+      "Alejandro Estebaranz",
+      "Warren Buffett (citado)",
+      "Charlie Munger (citado)",
+      "Greg Abel (mencionado)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

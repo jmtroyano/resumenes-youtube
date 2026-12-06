@@ -1,0 +1,74 @@
+{
+  "video_id": "kSmHVWLdjb0",
+  "url": "https://www.youtube.com/watch?v=kSmHVWLdjb0",
+  "titulo": "Chips +37 % ETFx3 −9 ¿? ¡La trampa de los ETF apalancados! Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-06T09:29:57+00:00",
+  "fecha_resumen": "2026-12-06T17:58:30.207612+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza las trampas e ineficiencias matemáticas de los ETF apalancados, tomando como ejemplo el comportamiento reciente de los fondos sobre semiconductores. Mientras el índice de semiconductores sube más de un 30 %, el ETF alcista x3 (SOXL) acumula pérdidas cercanas al 9 % y el bajista x3 (SOXS) pierde más del 90 %. El autor explica que el reajuste diario junto a la volatilidad ('volatility decay') y los elevados costes de financiación erosionan drásticamente el capital, advirtiendo de que estos instrumentos están diseñados exclusivamente para el muy corto plazo.",
+    "ideas_clave": [
+      "Divergencia extrema: mientras el índice de semiconductores sube un 37,3 % en el año, el ETF alcista x3 pierde un 9,1 % y el bajista x3 un 92 %.",
+      "El reajuste diario ('compounding') magnifica ganancias en tendencias alcistas directas (en junio SOXL ganaba un 616 % frente al 118 % del índice), pero destruye valor en mercados laterales o volátiles.",
+      "Asimetría de pérdidas y recuperaciones: una caída del 87,3 % desde máximos en SOXL exige una revalorización del 687 % solo para volver al punto de partida.",
+      "Costes ocultos significativos: la financiación del apalancamiento y las comisiones de gestión restan entre un 8 % y un 9 % anual.",
+      "Uso inadecuado por parte del inversor minorista: datos del regulador británico indican que el 82 % de las operaciones mantuvieron estos productos más de un día, a pesar de que los folletos especifican su naturaleza intradiaria.",
+      "Trampa de liquidez en caídas: en octubre, inversores minoristas (especialmente coreanos) inyectaron más de 7.000 millones de dólares en SOXL buscando comprar barato, sufriendo caídas adicionales del 48 %."
+    ],
+    "tesis_principal": "Los ETF apalancados no son aptos para mantener a medio o largo plazo debido a que el reajuste diario, la volatilidad y los costes financieros destruyen el capital del inversor en mercados no perfectamente direccionales.",
+    "temas": [
+      "Fondos indexados y ETFs",
+      "Semiconductores",
+      "Finanzas personales"
+    ],
+    "activos_mencionados": [
+      "SOXL",
+      "SOXX",
+      "SOXS",
+      "Índice PHLX Semiconductor (SOX)",
+      "USO"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Fondos indexados y ETFs",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Advierte con contundencia contra el uso de ETF apalancados x2 o x3 como vehículos de inversión prolongada por su erosión estructural."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Utiliza el sector y sus índices como ejemplo práctico de volatilidad sin emitir una previsión direccional sobre las acciones de chips."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "SOXL pasó de cotizar a 42 $ a un máximo de 300,77 $ el 22 de junio (+615,6 %), para desplomarse a 38,20 $ a principios de diciembre (-87,3 % desde máximos).",
+      "Para recuperar una caída desde 100 $ hasta 12,70 $ (lo que quedó en SOXL tras la corrección), se necesita ganar un 687 %.",
+      "El coste de apalancamiento y comisiones en estos fondos oscila entre el 8 % y el 9 % anual.",
+      "Con una volatilidad anual del índice del 53 %, un ETF x3 entra en zona de pérdidas del -9 % incluso si el subyacente sube un 32 %.",
+      "El regulador británico reveló que el 82 % de los inversores revisados mantuvieron productos apalancados durante más de un solo día.",
+      "Solo en octubre, inversores minoristas (incluidos coreanos con casi 3.000 millones) metieron 7.000 millones netos en SOXL mientras este caía un 48 %."
+    ],
+    "riesgos_mencionados": [
+      "Efecto arrastre de la volatilidad ('volatility decay') provocado por el reajuste diario de los ETF apalancados.",
+      "Costes financieros y comisiones ocultas que drenan cerca de un 9 % anual de la rentabilidad.",
+      "Desconocimiento del folleto y la letra pequeña por parte de los inversores minoristas que confunden estos derivados diarios con inversiones a medio o largo plazo."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Rich Pasquariello"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
