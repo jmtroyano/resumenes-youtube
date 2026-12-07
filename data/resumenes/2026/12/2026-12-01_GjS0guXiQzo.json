@@ -1,0 +1,103 @@
+{
+  "video_id": "GjS0guXiQzo",
+  "url": "https://www.youtube.com/watch?v=GjS0guXiQzo",
+  "titulo": "Nvidia, Trump insiste en comprar - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-01T13:36:22+00:00",
+  "fecha_resumen": "2026-12-07T00:28:10.901284+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la situación de media sesión en los mercados financieros, destacando que el S&P 500 cotiza en torno a su media de 200 sesiones y topándose con la banda de Mogalef. En las grandes tecnológicas se observa disparidad, con Nvidia rebotando con fuerza por el interés de Trump y un acuerdo comercial, mientras Amazon sufre por emitir deuda convertible. La mayor preocupación reside en la renta fija, donde la rentabilidad del bono estadounidense a 10 años regresa al nivel crítico del 5% mientras el mercado descuenta tipos más altos.",
+    "ideas_clave": [
+      "El S&P 500 (SPY) se sitúa superando por poco su media móvil de 200 días, encontrando resistencia técnica en la banda superior de Mogalef.",
+      "Nvidia sube un 3,55% impulsada por comentarios sobre una posible toma de participación por parte de Trump y una alianza con Cerebras, mientras Jensen Huang comparece a puerta cerrada.",
+      "Amazon cae un 1,34% tras anunciar una emisión de 13.000 millones de dólares en bonos convertibles, siendo castigada por el aumento de endeudamiento.",
+      "Fuerte caída en el precio de los bonos soberanos estadounidenses, europeos y japoneses; la rentabilidad del bono de EE. UU. a 10 años vuelve a la zona de riesgo del 5%.",
+      "Los datos de inflación en Europa fueron mejores de lo esperado (IPC general en 3,7% frente al 3,8% estimado y subyacente en 2,4% frente al 2,6%), pero no lograron frenar el repunte de los rendimientos.",
+      "Según el análisis de Jim Paulsen, la corrección reciente del S&P 500 se concentra al 100% en las tecnológicas ('Nueva Era'), mientras que los sectores tradicionales ('Antigua Era') se han revalorizado.",
+      "Vestas se dispara cerca de un 7% en Europa tras una mejora de recomendación a 'comprar' por parte de Bank of America."
+    ],
+    "tesis_principal": "El mercado muestra una fuerte dicotomía sectorial donde el castigo reciente se concentra en el sector tecnológico y el crédito se tensa peligrosamente con el bono a 10 años en el 5%, a pesar del buen comportamiento de los sectores tradicionales de la economía.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Bonos y renta fija",
+      "Fed y tipos de interés EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Inflación",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "SPY",
+      "Nvidia",
+      "Amazon",
+      "Cerebras",
+      "Vestas",
+      "Bono EE. UU. 10 años (US10Y)",
+      "Bonos europeos",
+      "Bonos japoneses"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.2,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Las cotizaciones de los bonos caen con fuerza y el rendimiento a 10 años de EE. UU. regresa al nivel problemático del 5%."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "El índice lucha con su media de 200 y presenta divergencias extremas entre la tecnología débil y los sectores tradicionales alcistas."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Nvidia experimenta un fuerte rebote superior al 3,5% por noticias corporativas y políticas favorables."
+      },
+      {
+        "tema": "Inflación",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Los datos de inflación en Europa han resultado mejores de lo previsto tanto en tasa general como subyacente."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Se está descontando prácticamente al 100% una subida de tipos de 25 puntos básicos por parte de la Reserva Federal la semana que viene.",
+        "activo_o_variable": "Tipos de interés Fed",
+        "direccion": "sube",
+        "horizonte": "1 semana",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Nvidia avanza un 3,55% tras rumores sobre Trump y su acuerdo con Cerebras.",
+      "Amazon emite 13.000 millones de dólares en bonos convertibles y cae un 1,34%.",
+      "IPC europeo en 3,7% frente al 3,8% esperado; IPC subyacente en 2,4% frente al 2,6% previsto.",
+      "PMI manufacturero europeo se sitúa en 53, su nivel más alto en cuatro años y medio.",
+      "Rendimiento del bono americano a 10 años tocando nuevamente el 5,00% tras rebotar desde el 4,80%.",
+      "Gráfico de Jim Paulsen muestra al índice 'New Era' cayendo a 0,83 mientras 'Old Era' sube a 1,05 desde noviembre."
+    ],
+    "riesgos_mencionados": [
+      "Rentabilidad del bono a 10 años de EE. UU. anclada en la zona problemática del 5%.",
+      "Tensión en el mercado de crédito ante el endurecimiento monetario.",
+      "Castigo inmediato del mercado a empresas que aumentan su endeudamiento.",
+      "Concentración de caídas en el sector tecnológico estadounidense."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

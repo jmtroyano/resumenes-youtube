@@ -1,0 +1,134 @@
+{
+  "video_id": "3ZmTK8UIlLA",
+  "url": "https://www.youtube.com/watch?v=3ZmTK8UIlLA",
+  "titulo": "Nvidia preocupa de nuevo - Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-02T08:15:26+00:00",
+  "fecha_resumen": "2026-12-07T00:24:09.322773+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos inicia la sesión matinal rindiendo homenaje a Warren Buffett tras su fallecimiento y repasando las caídas de los futuros de Wall Street, arrastrados por los interrogatorios del Congreso a Jensen Huang (Nvidia). El petróleo repunta con fuerza debido a las crecientes tensiones geopolíticas entre Estados Unidos, Israel e Irán, complicando el panorama de la inflación. Pese al rebote técnico de corto plazo en los índices impulsado por la 'put de Trump' y el desplome de la volatilidad implícita, analistas como McElligott y Goldman Sachs alertan de que podría tratarse de una trampa alcista que desemboque en una nueva crisis hacia 2027.",
+    "ideas_clave": [
+      "Jensen Huang (Nvidia) testificó durante 11 horas ante comisiones del Congreso de EE. UU., desatando amenazas de investigaciones más duras por el envío indebido de chips a China.",
+      "El petróleo avanza con fuerza por encima de 87 $/barril tras descartar Donald Trump acuerdos con Irán y ante la presión de Benjamín Netanyahu para ejecutar ataques unilaterales.",
+      "La volatilidad implícita (VIX) se hunde hacia 19,19 puntos y su curva vuelve a cotizar en contango, aunque la volatilidad realizada del S&P 500 a un mes sigue en máximos anuales en 32,5%, frenando compras de fondos de control de volatilidad.",
+      "Charlie McElligott identifica cuatro motores alcistas para las próximas semanas (fondos de volatilidad si se calman las fluctuaciones diarias bajo el 1,5%, compras de CTAs, vuelta de gestores a la IA y alivio puntual por energía), pero anticipa una trampa con problemas serios para 2027.",
+      "El par USD/JPY supera los 160,82, adentrándose en la zona crítica donde el Banco de Japón suele realizar intervenciones directas en el mercado cambiario.",
+      "En el plano técnico, el S&P 500 se enfrenta a la media de 20 sesiones en 7.400 puntos, manteniendo soporte clave en el rango de 7.250 a 7.300 puntos."
+    ],
+    "tesis_principal": "El mercado disfruta de un potente rebote técnico y una inercia alcista de corto plazo provocada por la intervención política que rescató a Nvidia, pero el repunte del petróleo por tensiones bélicas, los altos tipos de interés de los bonos y la elevada volatilidad realizada amenazan con convertir este rally en una trampa con riesgo de crisis en 2027.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Energía y petróleo",
+      "Geopolítica",
+      "Bonos y renta fija",
+      "Dólar y divisas",
+      "Análisis técnico",
+      "Liquidez y crédito"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "Ibex 35",
+      "Russell 2000",
+      "Dow Jones",
+      "Nvidia",
+      "SOX",
+      "Petróleo WTI",
+      "Oro",
+      "Bitcoin",
+      "USD/JPY",
+      "EUR/USD",
+      "VIX",
+      "Bono EE. UU. a 10 años",
+      "Bono EE. UU. a 30 años",
+      "Bund"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Se reconoce una fuerte inercia alcista de corto plazo impulsada por Dealers en gamma positiva y CTAs, pero con sospechas fundadas de trampa de mercado a medio plazo."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Las investigaciones políticas en el Congreso a Jensen Huang por suministros de chips a China reabren incertidumbre regulatoria sobre Nvidia."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Las posturas belicosas de Trump y Netanyahu frente a Irán anulan las opciones de pacto diplomático y presionan el crudo al alza."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "La rentabilidad del bono estadounidense a 10 años continúa tensa en niveles preocupantes del 5,06%."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "El yen cruza los 160 por dólar, situándose en zona de alto peligro de intervención por el Banco de Japón."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La inercia alcista impulsará a la bolsa al alza en las próximas semanas",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "sube",
+        "horizonte": "semanas",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "La factura del capex de IA, mayor inflación y diferenciales de crédito desembocarán en un nuevo susto de crecimiento y crisis en 2027",
+        "activo_o_variable": "Crecimiento y mercados globales",
+        "direccion": "baja",
+        "horizonte": "2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si el VIX se estabiliza por debajo de 20, los inversores institucionales comprarán coberturas masivas aprovechando su bajo coste",
+        "activo_o_variable": "VIX",
+        "direccion": "no aplica",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El Nasdaq subió un 10% en tan solo tres sesiones tras la señal de compra del oscilador McClellan, que llegó a situarse en +88.",
+      "El índice SOX de semiconductores acumula un rebote del 20% desde mínimos, situándose en el techo de rebotes bajistas previos desde julio.",
+      "La volatilidad implícita cayó a 19,19 (-12,6%), registrando en dos semanas la mayor caída del VIX desde la pandemia de COVID.",
+      "La volatilidad realizada del S&P 500 a un mes se encuentra en 32,5% y a tres meses en 20,3%, situándose en máximos del último año.",
+      "Los fondos de control de volatilidad podrían comprar hasta 47.400 millones de dólares en bolsa en un mes si el movimiento diario del S&P 500 es inferior al 1,5%.",
+      "El rendimiento del bono estadounidense a 10 años cotiza en el 5,06% y el crudo sube un 1,26% hasta 87,50 $/barril."
+    ],
+    "riesgos_mencionados": [
+      "Escalada bélica unilateral de Israel o EE. UU. contra Irán y repunte estacional del precio de la energía.",
+      "Intervención inminente del Banco de Japón en el mercado de divisas ante el USD/JPY por encima de 160,80.",
+      "Nuevos interrogatorios e investigaciones judiciales contra Jensen Huang y Nvidia a partir de enero.",
+      "Avalancha de emisiones de deuda para financiar el capex en inteligencia artificial que aumente los diferenciales crediticios.",
+      "Dato de creación de empleo ADP que pueda desestabilizar las expectativas de tipos de interés."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

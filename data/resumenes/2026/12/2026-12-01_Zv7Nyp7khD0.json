@@ -1,0 +1,126 @@
+{
+  "video_id": "Zv7Nyp7khD0",
+  "url": "https://www.youtube.com/watch?v=Zv7Nyp7khD0",
+  "titulo": "Bonos: vuelve la tensión - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-01T16:44:50+00:00",
+  "fecha_resumen": "2026-12-07T00:26:07.966073+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Wall Street continúa con su rebote impulsado principalmente por el sector tecnológico y de inteligencia artificial, mientras que el índice de volatilidad VIX cae por debajo de 20. Sin embargo, la renta fija sufre fuertes caídas tras una batería de datos macroeconómicos en Estados Unidos mejores de lo esperado que reavivan el temor a una postura más dura de la Reserva Federal. A esto se suma un fuerte repunte del petróleo provocado por tensiones geopolíticas entre Israel e Irán, lo que podría acabar pesando sobre las bolsas si la presión en los bonos persiste.",
+    "ideas_clave": [
+      "La renta fija estadounidense sufre con fuerza: el rendimiento del bono a 10 años sube casi 13 puntos básicos hasta el 5,054%, y el precio del bono a 30 años cae un 1,52%.",
+      "Los datos macroeconómicos en EE. UU. superan previsiones: las vacantes de empleo JOLTS alcanzaron 7,74 millones (frente a 7,44 esperados), el gasto en construcción subió +1,7% y el ISM manufacturero se situó en 55,4.",
+      "El componente de precios pagados del ISM manufacturero descendió de 75,2 a 70,2, mostrando cierta moderación de presiones inflacionarias aunque sigue en niveles elevados.",
+      "El rebote bursátil presenta una amplitud de mercado débil: mientras el S&P 500 sube más del 6% desde mínimos recientes, la línea de nuevos máximos frente a nuevos mínimos del NYSE sigue en niveles mínimos del año.",
+      "Nvidia sube más de un 4,6% tras las declaraciones optimistas de su directora financiera, Colette Kress, asegurando que la demanda supera a la oferta y que no habrá techo de capex en 2027 o 2028 (afirmación de la que Cárpatos discrepa).",
+      "El petróleo sube más del 4,7% situándose sobre los 86 dólares por barril ante informaciones de que Israel solicitó permiso a EE. UU. para atacar a Irán y las consecuentes amenazas iraníes en el estrecho.",
+      "Amazon cae más del 1% a contracorriente del sector tecnológico tras anunciar una emisión de bonos convertibles por 13.000 millones de dólares.",
+      "En el plano técnico, el S&P 500 (y el SPY) intenta consolidar por encima de su media móvil de 200 periodos, situando soporte inmediato en el entorno de los 7.300 puntos."
+    ],
+    "tesis_principal": "El rebote de las bolsas impulsado por el sector de la inteligencia artificial sigue adelante, pero se enfrenta a la seria amenaza de una nueva escalada en los rendimientos de los bonos y a la subida del petróleo por tensiones en Oriente Medio.",
+    "temas": [
+      "Bonos y renta fija",
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Energía y petróleo",
+      "Empleo",
+      "Geopolítica",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Bono EE. UU. a 10 años",
+      "Bono EE. UU. a 30 años",
+      "Bund alemán",
+      "Petróleo crudo",
+      "Oro",
+      "Bitcoin",
+      "VIX",
+      "Nvidia",
+      "Amazon",
+      "Apple",
+      "Meta"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Las acciones continúan con el rebote lideradas por las grandes tecnológicas y la volatilidad cede con el VIX bajo 20."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Fuertes ventas en los bonos ante datos económicos sólidos en EE. UU. que elevan los rendimientos."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Fuerte subida del crudo de casi un 5% impulsado por los riesgos de una escalada militar entre Israel e Irán."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "El sector continúa liderando las alzas impulsado por comentarios optimistas de la directiva de Nvidia."
+      },
+      {
+        "tema": "Empleo",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Tanto las ofertas JOLTS como el componente de empleo del ISM muestran un mercado laboral resistente y en expansión."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si la caída de los bonos y la subida de tipos continúa a lo largo de la sesión, podría terminar contagiando negativamente a la renta variable.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si el S&P 500 confirma una segunda vela consecutiva por encima de la media de 200 y rompe máximos, consolidará un hito técnico alcista clave.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Las ofertas de empleo JOLTS se situaron en 7,74 millones frente a los 7,44 millones proyectados.",
+      "El ISM manufacturero marcó 55,4 frente a los 55,0 estimados, con el subíndice de empleo subiendo de 52,4 a 54,2.",
+      "El subíndice de precios pagados del ISM cayó a 70,2 desde 75,2.",
+      "El gasto en construcción aumentó un 1,7% cuando se esperaba un 0,7%.",
+      "El rendimiento del bono a 10 años estadounidense subió cerca de 13 puntos básicos hasta el 5,054%.",
+      "El futuro del petróleo crudo rebotó un 4,76% hasta los 86,32 dólares.",
+      "Un informe de Bank of America refleja que las empresas del S&P 500 que mencionan riesgos de la IA en sus conferencias de resultados subieron del 13% al 25% interanual."
+    ],
+    "riesgos_mencionados": [
+      "Escalada de tensiones militares en Oriente Medio entre Israel e Irán con posible bloqueo o conflicto en rutas de crudo.",
+      "Persistencia de presiones inflacionarias que obligue a la Reserva Federal a endurecer o mantener tipos elevados.",
+      "Falta de amplitud en el mercado bursátil, con el avance sostenido solo por un puñado de grandes compañías tecnológicas.",
+      "Riesgos crecientes y comentarios negativos asociados a la implementación y gasto de capital en inteligencia artificial."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

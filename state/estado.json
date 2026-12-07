@@ -643,7 +643,11 @@
   "eQ3T7Wa6NpY": "2026-12-06T07:44:31.909137+00:00",
   "B3BqXvVidyo": "2026-12-06T17:57:46.279992+00:00",
   "kSmHVWLdjb0": "2026-12-06T17:58:31.545612+00:00",
-  "k_JUpVqAaIU": "2026-12-06T17:59:20.970574+00:00"
+  "k_JUpVqAaIU": "2026-12-06T17:59:20.970574+00:00",
+  "TzqduNgwjdg": "2026-12-07T00:21:51.736841+00:00",
+  "3ZmTK8UIlLA": "2026-12-07T00:24:10.729012+00:00",
+  "Zv7Nyp7khD0": "2026-12-07T00:26:09.372672+00:00",
+  "GjS0guXiQzo": "2026-12-07T00:28:12.300133+00:00"
  },
  "cola": [
   {
@@ -747,26 +751,6 @@
    "en_cola_desde": "2026-12-01T05:50:58.514999+00:00"
   },
   {
-   "video_id": "Zv7Nyp7khD0",
-   "titulo": "Bonos: vuelve la tensión - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=Zv7Nyp7khD0",
-   "publicado": "2026-12-01T16:44:50+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
-  },
-  {
-   "video_id": "GjS0guXiQzo",
-   "titulo": "Nvidia, Trump insiste en comprar - Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=GjS0guXiQzo",
-   "publicado": "2026-12-01T13:36:22+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
-   "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
-  },
-  {
    "video_id": "0OqncSYtEs8",
    "titulo": "La liquidez avisa de problemas - Apertura Cárpatos",
    "url": "https://www.youtube.com/watch?v=0OqncSYtEs8",
@@ -775,16 +759,6 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
-  },
-  {
-   "video_id": "3ZmTK8UIlLA",
-   "titulo": "Nvidia preocupa de nuevo - Apertura Cárpatos",
-   "url": "https://www.youtube.com/watch?v=3ZmTK8UIlLA",
-   "publicado": "2026-12-02T08:15:26+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
-   "en_cola_desde": "2026-12-03T02:30:13.502074+00:00"
   }
  ],
  "fallidos": {
