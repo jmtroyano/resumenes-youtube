@@ -759,6 +759,46 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
+  },
+  {
+   "video_id": "WZnCLMePifc",
+   "titulo": "Los ERRORES FISCALES que Hacen Perder MILES de EUROS a Buenos INVERSORES | David Jiménez",
+   "url": "https://www.youtube.com/watch?v=WZnCLMePifc",
+   "publicado": "2026-12-07T13:00:09+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
+  },
+  {
+   "video_id": "ywKrNtCsbMU",
+   "titulo": "Nvidia despierta temores - Media sesión Cárpatos",
+   "url": "https://www.youtube.com/watch?v=ywKrNtCsbMU",
+   "publicado": "2026-12-07T11:38:16+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
+  },
+  {
+   "video_id": "bnXTiOJmr5U",
+   "titulo": "Mano fuerte refugiada en monetarios como nunca antes - Cárpatos Apertura",
+   "url": "https://www.youtube.com/watch?v=bnXTiOJmr5U",
+   "publicado": "2026-12-07T08:17:45+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
+  },
+  {
+   "video_id": "GGAntl4RWtE",
+   "titulo": "Bitcoin: SANGRE y futuro BRILLANTE. José Luis Cava",
+   "url": "https://www.youtube.com/watch?v=GGAntl4RWtE",
+   "publicado": "2026-12-07T12:22:10+00:00",
+   "canal": "José Luis Cava (Bolsacava)",
+   "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
   }
  ],
  "fallidos": {
