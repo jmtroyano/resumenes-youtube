@@ -1,0 +1,73 @@
+{
+  "video_id": "96a0GpNYDMc",
+  "url": "https://www.youtube.com/watch?v=96a0GpNYDMc",
+  "titulo": "Cómo Pagar Menos IMPUESTOS por tus Inversiones Antes de Final de Año",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-08T17:00:37+00:00",
+  "fecha_resumen": "2026-12-08T18:42:01.298753+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El vídeo analiza la estrategia de compensación de pérdidas y ganancias patrimoniales (tax-loss harvesting) en el IRPF antes del cierre de año para optimizar la factura fiscal. Se explica cómo interactúan los bloques de rendimientos del capital mobiliario y ganancias patrimoniales, destacando el límite del 25% para compensar entre ellos y el arrastre a cuatro años. Asimismo, se profundiza en la norma de valores homogéneos, que impide recomprar el mismo activo en un plazo de dos meses (o un año en no cotizadas) si se busca computar la minusvalía.",
+    "ideas_clave": [
+      "En el IRPF, las pérdidas y ganancias patrimoniales se compensan entre sí sin límite dentro de su propio bloque.",
+      "El saldo negativo de ganancias y pérdidas patrimoniales puede compensar hasta un 25% del saldo positivo de rendimientos del capital mobiliario (dividendos o intereses).",
+      "Las pérdidas patrimoniales no compensadas en el ejercicio en curso pueden arrastrarse y computarse durante los cuatro ejercicios fiscales siguientes.",
+      "La regla de valores homogéneos impide aplicar la deducción fiscal de la pérdida si se recompra el mismo valor en los dos meses anteriores o posteriores a la venta (en valores negociados).",
+      "Para valores no negociados en mercados regulados, el plazo de recompra de valores homogéneos se amplía hasta un año.",
+      "El elemento determinante para considerar valores homogéneos es el emisor; por ello, cambiar de ISIN con el mismo emisor sigue considerándose homogéneo.",
+      "Para mantener exposición al mercado evitando la norma de valores homogéneos, se puede invertir en productos equivalentes de emisores distintos (por ejemplo, diferentes ETCs de oro o ETFs)."
+    ],
+    "tesis_principal": "Realizar pérdidas latentes antes de final de año permite reducir el pago de impuestos compensando rendimientos y ganancias, siempre que se respeten escrupulosamente los límites porcentuales y la regla antiaplicación de dos meses para valores homogéneos.",
+    "temas": [
+      "Política fiscal e impuestos",
+      "Finanzas personales",
+      "Fondos indexados y ETFs"
+    ],
+    "activos_mencionados": [
+      "Banco Santander",
+      "BBVA",
+      "Alphabet",
+      "Bitcoin",
+      "Oro"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Política fiscal e impuestos",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El contenido es estrictamente formativo y técnico sobre la normativa tributaria española y la optimización fiscal de plusvalías y rendimientos."
+      },
+      {
+        "tema": "Finanzas personales",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se enfoca en estrategias prácticas de planificación financiera y tributaria a fin de año para inversores individuales."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "Límite del 25% del rendimiento positivo del capital mobiliario que puede ser compensado con pérdidas patrimoniales.",
+      "Plazo de 4 años para compensar pérdidas patrimoniales pendientes en ejercicios futuros.",
+      "Plazo de 2 meses antes y después de la venta para no recomprar valores homogéneos cotizados.",
+      "Plazo de 1 año para valores o participaciones no negociadas en mercados regulados respecto a la regla de recompra.",
+      "Ejemplo ilustrativo: con 10.000 € de dividendos y 30.000 € de pérdidas patrimoniales, solo se pueden compensar 2.500 € en el año, dejando 27.500 € a arrastrar durante 4 años."
+    ],
+    "riesgos_mencionados": [
+      "Incumplir la regla de valores homogéneos y que Hacienda impida compensar la pérdida fiscal.",
+      "Riesgo de inspección o consideración de fraude si se estructuran compras cruzadas simuladas entre cónyuges.",
+      "Confundir ISIN distinto con emisor distinto: si el emisor es el mismo, el activo sigue siendo homogéneo a ojos de Hacienda."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

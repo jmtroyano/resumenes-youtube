@@ -1,0 +1,132 @@
+{
+  "video_id": "T0irBezxnZM",
+  "url": "https://www.youtube.com/watch?v=T0irBezxnZM",
+  "titulo": "Neuralese, el idioma IA secreto - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-08T16:22:52+00:00",
+  "fecha_resumen": "2026-12-08T18:44:13.414727+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza el cierre de mercado marcado por la pérdida de fuerza del rebote matinal y la creciente inquietud en torno a la inteligencia artificial, tras las advertencias de Microsoft sobre la comunicación entre agentes en 'neuralés' y el estancamiento de ingresos de OpenAI en 50.000 millones de dólares anualizados. Se acumulan datos de debilidad en el empleo estadounidense, como el dato semanal de ADP, mientras la inflación PCE sigue lejos del objetivo del 2%, complicando las expectativas sobre la Reserva Federal. A nivel técnico, el futuro del S&P 500 no logra superar su media de 200 sesiones y pone a prueba el soporte clave de los 7.200 puntos, con riesgo de corrección hacia los 7.000.",
+    "ideas_clave": [
+      "Microsoft impulsa el sector de ciberseguridad y sube con fuerza tras alertar sobre los riesgos de los agentes de IA comunicándose en 'neuralés', posicionándose como la mejor preparada ante futuras regulaciones.",
+      "Crecen las dudas sobre la rentabilidad de la IA: OpenAI se ha estancado dos meses en 50.000 millones de dólares anualizados, alejándose de su objetivo interno de 62.000 millones y de la meta de 105.000 millones para 2027.",
+      "El mercado laboral de EE. UU. muestra señales consecutivas de enfriamiento con un ADP semanal de solo 9.000 empleos por semana en las últimas 4 semanas, sumándose al mal dato de nóminas no agrícolas previo.",
+      "La inflación PCE subyacente en el 3,3% y general en el 3,8% impiden a la Fed relajarse, manteniendo la rentabilidad del bono a 10 años por encima del 5%.",
+      "Preocupación por la presión de oferta en el mercado debido al desbloqueo de 102.000 millones de dólares en acciones de SpaceX y rumores de espionaje que afectan a Nvidia.",
+      "Análisis técnico del S&P 500: fracaso en la media de 200 sesiones y testeo del soporte de 7.200 puntos, cuya pérdida abriría caídas rápidas hacia los 7.000."
+    ],
+    "tesis_principal": "El mercado carece de catalizadores alcistas sólidos, penalizado por el debilitamiento macroeconómico en el empleo, la persistencia inflacionaria y el creciente escepticismo sobre la monetización real de las compañías de inteligencia artificial.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Empleo",
+      "Bonos y renta fija",
+      "Energía y petróleo",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "DAX",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Microsoft",
+      "Nvidia",
+      "Tesla",
+      "SpaceX",
+      "OpenAI",
+      "Bitcoin",
+      "Petróleo",
+      "Oro",
+      "Bono EE. UU. a 10 años",
+      "Bund alemán",
+      "EUR/USD",
+      "USD/JPY",
+      "VIX"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.4,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "El rebote se diluye rápidamente, la amplitud de mercado es muy negativa y los índices coquetean con soportes críticos."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Incertidumbre por el estancamiento de ingresos de OpenAI frente a sus metas y advertencias de seguridad que exigen mayor regulación."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Dilema para la Fed entre un empleo que se debilita y una inflación que sigue demasiado alta."
+      },
+      {
+        "tema": "Inflación",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "El PCE general (3,8%) y subyacente (3,3%) se mantienen muy alejados del objetivo del 2%."
+      },
+      {
+        "tema": "Empleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Se concatenan tres datos débiles: subpartida ISM servicios, nóminas del viernes y el ADP semanal en mínimos."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "El bono a 10 años estadounidense cotiza por encima del 5%, nivel que desaconseja comprar renta variable según analistas como Hartnett."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Fallo sistemático en la media móvil de 200 sesiones tanto en diario como en horario, con riesgo de rotura de soporte clave."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el futuro del S&P 500 pierde el soporte de los 7.200 puntos, podría caer con bastante facilidad hasta los 7.000 puntos.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "OpenAI mantiene ingresos anualizados estancados en 50.000 millones de dólares durante dos meses, lejos del objetivo interno del cuarto trimestre de 62.000 millones y de los 105.000 millones previstos para 2027.",
+      "El Nasdaq presentaba más de 300 valores a la baja frente a unos 100 al alza, mostrando una amplitud de mercado muy pobre.",
+      "El dato semanal de ADP arrojó 9.000 empleos por semana de media en cuatro semanas (unos 36.000 al mes), frente a los 21.000 por semana previos.",
+      "PCE general en 3,8% y PCE subyacente en 3,3%, frente a la mediana de Cleveland en 2,8% y la media recortada de Dallas en 2,4%.",
+      "Hoy se liberan 102.000 millones de dólares en acciones de directivos y accionistas de SpaceX.",
+      "El déficit comercial de bienes de EE. UU. ha aumentado un 12% en los últimos 22 meses, alcanzando los 2,35 billones de dólares."
+    ],
+    "riesgos_mencionados": [
+      "Desfase financiero en OpenAI y laboratorios de IA al no cumplir previsiones de ingresos frente a compromisos de deuda e inversiones.",
+      "Presión vendedora masiva tras el desbloqueo de acciones de SpaceX.",
+      "Riesgos regulatorios y amenazas de seguridad por agentes de inteligencia artificial descontrolados.",
+      "Riesgo de pérdida de credibilidad de la Fed si cede a presiones políticas de bajadas de tipos con inflación aún elevada.",
+      "Riesgo técnico de caída hacia 7.000 en el S&P 500 si cede el soporte de 7.200."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
