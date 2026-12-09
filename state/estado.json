@@ -653,7 +653,11 @@
   "l_Weq5LrmAw": "2026-12-08T18:45:53.439425+00:00",
   "N6BINF4KWyk": "2026-12-09T05:54:16.569836+00:00",
   "GGAntl4RWtE": "2026-12-09T05:57:34.020068+00:00",
-  "WZnCLMePifc": "2026-12-09T05:59:10.590096+00:00"
+  "WZnCLMePifc": "2026-12-09T05:59:10.590096+00:00",
+  "2S-qTn37Sc4": "2026-12-09T21:15:35.017543+00:00",
+  "2XI2i1xc9iw": "2026-12-09T21:16:58.685505+00:00",
+  "CoeXrt2g4So": "2026-12-09T21:18:13.652126+00:00",
+  "1G1OXV63nFY": "2026-12-09T21:19:50.966160+00:00"
  },
  "cola": [
   {
@@ -815,6 +819,36 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-08T18:39:11.472996+00:00"
+  },
+  {
+   "video_id": "Yx4cIbh7XJ0",
+   "titulo": "El RIESGO FISCAL de Invertir en Estados Unidos que Pocos Inversores Conocen",
+   "url": "https://www.youtube.com/watch?v=Yx4cIbh7XJ0",
+   "publicado": "2026-12-09T17:00:26+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
+  },
+  {
+   "video_id": "o3nWR4fNsEE",
+   "titulo": "¿Techo precios memoria? - Media sesión Cárpatos",
+   "url": "https://www.youtube.com/watch?v=o3nWR4fNsEE",
+   "publicado": "2026-12-09T11:58:57+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
+  },
+  {
+   "video_id": "N65KwY4DMBk",
+   "titulo": "Escenarios FED de hoy y posibles reacciones del mercado - Apertura Càrpatos",
+   "url": "https://www.youtube.com/watch?v=N65KwY4DMBk",
+   "publicado": "2026-12-09T08:15:19+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
   }
  ],
  "fallidos": {

@@ -1,0 +1,140 @@
+{
+  "video_id": "CoeXrt2g4So",
+  "url": "https://www.youtube.com/watch?v=CoeXrt2g4So",
+  "titulo": "Escenarios para el IPC - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-09T16:17:20+00:00",
+  "fecha_resumen": "2026-12-09T21:18:12.160925+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Wall Street se recupera impulsado por una fuerte subida de Micron superior al 11% tras iniciar su programa de recompra de acciones, contagiando al sector tecnológico. El mercado se mantiene cauto a la espera de la decisión y rueda de prensa de la Reserva Federal, así como del dato del IPC estadounidense de mañana, para el cual JP Morgan ha planteado diversos escenarios de reacción. A nivel técnico, el S&P 500 defiende niveles críticos en torno a 7.200-7.250 puntos, mientras el Nasdaq 100 coquetea con un posible cruce de la muerte. Por su parte, Bitcoin rebota hacia los 50.000 dólares y Bank of America advierte sobre riesgos de estanflación y rendimientos negativos del S&P 500 a 10 años.",
+    "ideas_clave": [
+      "Micron se dispara un 11,35% tras comenzar a ejecutar su plan de recompra de acciones anunciado en octubre, liderando la recuperación de las bolsas.",
+      "JP Morgan asigna un 40% de probabilidad al escenario central del IPC subyacente (0,23%-0,28% mensual), con una reacción del S&P 500 de entre -0,5% y +1%.",
+      "Los escenarios extremos de inflación según JP Morgan proyectan alzas de hasta +2,2% en el S&P 500 si el IPC es muy suave (<0,18%) o caídas de hasta el 2,5% si es muy caliente (>0,33%).",
+      "En el análisis técnico del S&P 500, la pérdida del soporte de 7.200 puntos activaría alertas hacia los 7.000, mientras que el Nasdaq 100 está al borde de un 'cruce de la muerte' entre las medias de 50 y 200 sesiones.",
+      "Los bonos a 10 años de Oracle alcanzan una rentabilidad del 9,3%, cotizando a niveles de riesgo comparables a bonos basura.",
+      "El 76% del volumen de opciones negociadas en el SPX en la sesión previa correspondió a opciones de vencimiento intradía (0DTE).",
+      "Un informe de Bank of America calcula una rentabilidad anual implícita a 10 años del -1% para el S&P 500 ponderado por capitalización, frente a un +4% para el equiponderado y un +5% para el bono a 10 años.",
+      "Solo el 4% de la capacidad de energía proyectada para centros de datos de inteligencia artificial en EE. UU. está operativa actualmente."
+    ],
+    "tesis_principal": "El rebote actual del mercado es frágil y depende de catalizadores macroeconómicos inminentes como la Reserva Federal y el IPC, en un contexto técnico delicado marcado por soportes clave y valoraciones que apuntan a rendimientos pobres a largo plazo.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Inflación",
+      "Fed y tipos de interés EE. UU.",
+      "Análisis técnico",
+      "Semiconductores",
+      "Bonos y renta fija",
+      "Criptomonedas",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "DAX",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Micron Technology",
+      "Nvidia",
+      "Oracle",
+      "Broadcom",
+      "Bitcoin",
+      "Bono EE. UU. a 10 años",
+      "Bund alemán",
+      "Petróleo",
+      "Oro"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Wall Street rebota gracias a Micron, pero la sesión definitiva dependerá de la Fed y el IPC con soportes técnicos muy ajustados."
+      },
+      {
+        "tema": "Inflación",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El mercado está pendiente del dato de IPC de mañana, con previsiones binarias y gran sensibilidad ante pequeñas desviaciones."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Micron sube más del 11% por recompras y Nvidia cotiza al alza pendiente del modelo Q10."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "Los bonos de Oracle sufren un fuerte castigo elevando su rentabilidad al 9,3%."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Bitcoin muestra un sólido rebote de más del 7% superando los 50.000 dólares con objetivo en 58.000."
+      },
+      {
+        "tema": "Valoración de mercado y burbujas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Bank of America proyecta una década perdida (-1% anual) para el S&P 500 ponderado por capitalización."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el S&P 500 pierde la zona de soporte de 7.200 puntos, caerá hacia el nivel de 7.000.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Bitcoin tiene potencial de rebote relativamente fácil hasta la resistencia de los 58.000 dólares.",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "El S&P 500 ponderado por capitalización registrará una rentabilidad promedio anual del -1% en los próximos 10 años según modelos de valoración de Bank of America.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "10 años",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Micron Technology sube un 11,35% debido al inicio de la ejecución de su plan de recompra de acciones.",
+      "El escenario central de JP Morgan contempla un IPC subyacente mensual entre 0,23% y 0,28% con 40% de probabilidad.",
+      "El S&P 500 tiene su soporte crítico en 7.200-7.250 puntos y resistencia en la media de 200 en torno a 7.500.",
+      "El Nasdaq 100 está cerca de formar un cruce de la muerte con la media de 50 cortando a la baja la media de 200.",
+      "El 76% del volumen de opciones del SPX fue de vencimiento cero días (0DTE).",
+      "Los bonos de Oracle a 10 años pagan una rentabilidad del 9,3%, cuatro puntos por encima del bono soberano.",
+      "Las ventas de viviendas usadas en EE. UU. han caído a su ritmo más bajo desde el año 2010.",
+      "Según Bank of America, en fases de estanflación el S&P 500 promedia una caída de -0,9% durante el proceso, pero sube un 16,3% en los 12 meses posteriores."
+    ],
+    "riesgos_mencionados": [
+      "Sorpresa al alza en el IPC estadounidense (superior a 0,28% o 0,33%), que provocaría caídas de hasta el 2,5% en el S&P 500.",
+      "Ruptura a la baja del soporte de 7.200 puntos en el S&P 500.",
+      "Confirmación del cruce de la muerte en el Nasdaq 100.",
+      "Deterioro de la deuda corporativa, ejemplificado por el desplome de los bonos de Oracle.",
+      "Exceso de especulación intradía derivado de la alta concentración de opciones 0DTE.",
+      "Moratorias políticas que afectan al 55% de la potencia proyectada para nuevos centros de datos de IA."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

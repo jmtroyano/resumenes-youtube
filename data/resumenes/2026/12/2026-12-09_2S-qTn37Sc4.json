@@ -1,0 +1,91 @@
+{
+  "video_id": "2S-qTn37Sc4",
+  "url": "https://www.youtube.com/watch?v=2S-qTn37Sc4",
+  "titulo": "PELIGRO: El Mercado No va a Caer, Se va a Resetear",
+  "canal": "Los Locos de Wall Street",
+  "handle": "@locosdewallstreet",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-09T19:00:39+00:00",
+  "fecha_resumen": "2026-12-09T21:15:33.522496+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El vídeo analiza el riesgo de un reajuste o 'reset' en las valoraciones del mercado actual debido a las exigentes expectativas puestas en la tecnología y la inteligencia artificial. A través de paralelismos con la burbuja puntocom de finales de los 90, se expone cómo el exceso de inversión en infraestructura (Capex) y la deuda pueden mermar la rentabilidad del accionista incluso si la tecnología triunfa. Además, se explica el fenómeno de la contracción de múltiplos con ejemplos reales y se propone la creación de una 'biblioteca de empresas' para invertir con disciplina y liquidez.",
+    "ideas_clave": [
+      "El PER de Shiller (CAPE) ronda las 40 veces beneficios reales a 10 años, un nivel históricamente muy elevado que reduce drásticamente el margen de seguridad de los inversores.",
+      "El éxito de una tecnología no asegura el éxito del accionista inicial: a finales de los 90, las 'telecos' pasaron de 3 redes de fibra en 1995 a 9 en 2000, provocando sobrecapacidad, deflación de precios y quiebras.",
+      "El Capex en centros de datos e IA está tensionando los flujos de caja: en los gráficos mostrados de Alphabet, una caja operativa de 42.300 millones de dólares se vio superada por 51.400 millones en compras de activos, dejando un flujo de caja libre negativo trimestral de -9.100 millones.",
+      "El endeudamiento para financiar expansión agrava el riesgo: en CoreWeave, un beneficio operativo GAAP de 207 millones de dólares contrasta con 846 millones en gastos financieros netos.",
+      "Una empresa puede crecer y a la vez desplomarse por compresión de múltiplos: Duolingo cayó un 25,5% en una jornada pese a elevar sus ingresos un 41%, al recortar su guía y rebajarse la valoración esperada de 40x a 25x.",
+      "Lección de paciencia histórica: en 1999 Barron's cuestionó a Warren Buffett mientras Berkshire Hathaway caía un 19,9% y el S&P 500 subía un 21%, para luego revalorizarse Berkshire un ~30% entre 2000 y 2002 mientras el índice se hundía un 37,6%.",
+      "Estrategia de la 'biblioteca de empresas' (idea de Bill Ackman): analizar de antemano negocios de calidad respondiendo a 4 preguntas (ventaja competitiva, generación normalizada de caja, vencimientos de deuda y precio objetivo/criterios de descarte) manteniendo liquidez para ejecutar con calma cuando el mercado corrija."
+    ],
+    "tesis_principal": "Los altos múltiplos de mercado y el descomunal gasto en capital de la inteligencia artificial anticipan un reajuste de valoraciones, por lo que el inversor debe centrarse en la rentabilidad sobre el capital y el margen de seguridad mediante una 'biblioteca de empresas' preseleccionadas y liquidez disponible.",
+    "temas": [
+      "Valoración de mercado y burbujas",
+      "Tecnología e inteligencia artificial",
+      "Value investing",
+      "Resultados empresariales",
+      "Liquidez y crédito",
+      "Bolsa EE. UU."
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Alphabet (Google)",
+      "CoreWeave",
+      "Duolingo",
+      "Berkshire Hathaway",
+      "Netflix"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.4,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Valoración de mercado y burbujas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "El CAPE de Shiller en torno a 40x deja un margen de seguridad mínimo y exige un crecimiento que difícilmente se cumplirá en su totalidad."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Existe riesgo de sobrecapacidad en centros de datos e infraestructuras, donde un Capex desorbitado y apalancamiento pueden destruir valor para los accionistas tempranos."
+      },
+      {
+        "tema": "Value investing",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Se reivindica la disciplina del valor, la paciencia ante la presión del mercado y el análisis riguroso de flujos de caja y ventajas competitivas."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Tener liquidez conlleva un coste de oportunidad, pero otorga la opcionalidad clave de comprar activos de calidad a precios de saldo sin verse forzado a vender."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "El PER de Shiller ajustado por inflación se sitúa en torno a 40 veces beneficios medios a 10 años, un nivel equiparable a picos históricos previos a correcciones severas.",
+      "En telecomunicaciones (1995-2000), las redes troncales de fibra se triplicaron de 3 a 9 empresas según Roger Ferguson (Fed), provocando sobreoferta y colapso de márgenes.",
+      "En el caso expuesto de Alphabet (Q3 2026 en proyección mostrada), el Capex trimestral de 51.400 millones de dólares superó la caja operativa de 42.300 millones, drenando el FCF a -9.100 millones.",
+      "CoreWeave registró un beneficio operativo GAAP de 207 millones frente a una carga de gastos financieros de 846 millones de dólares en el trimestre analizado.",
+      "El 6 de noviembre de 2025, Duolingo cayó un 25,5% en bolsa pese a reportar 271,7 millones de dólares en ingresos trimestrales (+41%) y 50,5 millones de usuarios activos diarios, ilustrando el impacto del reajuste de 'guidance'."
+    ],
+    "riesgos_mencionados": [
+      "Sobrecapacidad en infraestructuras y centros de datos de inteligencia artificial que impida rentabilizar las inversiones multimillonarias.",
+      "Contracción agresiva de múltiplos bursátiles si el crecimiento real decepciona levemente frente a expectativas desmedidas.",
+      "Costes financieros asfixiantes y vencimientos de deuda en empresas de hipercrecimiento que no generan suficiente caja operativa.",
+      "Riesgo de venta forzosa o 'margin call' para inversores que no gestionan adecuadamente su liquidez o apalancamiento.",
+      "Presión psicológica que lleva a abandonar estrategias disciplinadas de inversión en los momentos álgidos de euforia especulativa."
+    ],
+    "participantes": [
+      "Presentador de Los Locos de Wall Street"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

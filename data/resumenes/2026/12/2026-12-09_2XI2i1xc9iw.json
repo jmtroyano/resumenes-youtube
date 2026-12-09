@@ -1,0 +1,70 @@
+{
+  "video_id": "2XI2i1xc9iw",
+  "url": "https://www.youtube.com/watch?v=2XI2i1xc9iw",
+  "titulo": "Gananciales VS Separación de Bienes: Lo que Debes Saber ANTES DE CASARTE",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-09T19:00:27+00:00",
+  "fecha_resumen": "2026-12-09T21:16:57.211597+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El abogado David Jiménez analiza junto al presentador las implicaciones legales y fiscales de invertir en pareja según el régimen económico matrimonial o de convivencia. En régimen de gananciales se recomienda la cotitularidad en cuentas y brókeres para evitar discrepancias con Hacienda en el IRPF. Asimismo, se examinan las diferencias entre la separación de bienes y el matrimonio convencional en caso de divorcio, liquidación de plusvalías latentes y derechos sucesorios. Por último, se comparan las ventajas fiscales y de protección económica del matrimonio frente a las parejas de hecho.",
+    "ideas_clave": [
+      "En régimen de gananciales es conveniente que la titularidad bancaria o del bróker refleje a ambos cónyuges para que la información fiscal remitida a Hacienda coincida con la realidad y se eviten comprobaciones tributarias en el IRPF.",
+      "Si una inversión con dinero ganancial está a nombre de un solo cónyuge, el rendimiento sigue siendo legalmente ganancial y debe declararse al 50% en el IRPF, aunque el banco solo informe de un titular.",
+      "En la liquidación de gananciales tras un divorcio o herencia, es crucial considerar la carga fiscal latente de activos como acciones o fondos de inversión frente a la liquidez neta en metálico.",
+      "Estar en separación de bienes no exime de obligaciones económicas: por defecto los cónyuges deben contribuir a los gastos familiares en proporción a sus ingresos, y la dedicación exclusiva al hogar da derecho a una indemnización compensatoria.",
+      "A nivel fiscal, únicamente los matrimonios pueden presentar la declaración conjunta de IRPF, una opción ventajosa si uno de los cónyuges percibe ingresos significativamente más bajos o nulos.",
+      "En la mayor parte de España, la pareja de hecho no registrada carece de derechos hereditarios automáticos y de bonificaciones fiscales en sucesiones, exigiendo el otorgamiento de testamento a diferencia del cónyuge viudo."
+    ],
+    "tesis_principal": "Elegir adecuadamente el régimen matrimonial y registrar correctamente la titularidad de las inversiones previene contingencias fiscales con Hacienda, asimetrías patrimoniales en liquidaciones por divorcio y desprotección sucesoria.",
+    "temas": [
+      "Finanzas personales",
+      "Política fiscal e impuestos"
+    ],
+    "activos_mencionados": [
+      "Fondos de inversión",
+      "Acciones",
+      "Fondos indexados"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Finanzas personales",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se trata de un análisis técnico, legal y patrimonial sobre la estructuración óptima del patrimonio familiar e inversiones."
+      },
+      {
+        "tema": "Política fiscal e impuestos",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se explican las reglas aplicables de IRPF y del impuesto de sucesiones según el estado civil y régimen matrimonial sin sesgo alcista ni bajista."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "El Código Civil presume gananciales todos los bienes procedentes de nóminas y actividad económica generados durante el matrimonio bajo dicho régimen.",
+      "En capitulaciones matrimoniales habituales se estipula que los cónyuges deben sostener las cargas del matrimonio en proporción directa a sus respectivos ingresos (ejemplo mencionado: 5.000 € vs 1.000 € de ingresos).",
+      "Los activos adjudicados en liquidación de gananciales arrastran la fecha y valor de adquisición original del causante/adquiriente, tributando por la plusvalía acumulada en el momento de una futura venta.",
+      "Para acceder a bonificaciones fiscales en el Impuesto sobre Sucesiones y Donaciones o pensión de viudedad, las parejas de hecho deben estar debidamente inscritas y acreditar convivencia conforme a la normativa autonómica."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de inspección o requerimiento de comprobación tributaria por parte de la Agencia Tributaria al imputar rendimientos al 50% cuando el bróker o banco solo ha informado de un único titular.",
+      "Riesgo de asumir una asimetría fiscal oculta en un divorcio si uno de los cónyuges se adjudica efectivo neto y el otro activos financieros con plusvalías latentes pendientes de tributar.",
+      "Riesgo de reclamación económica en separación de bienes si no se ha contribuido proporcionalmente a las cargas familiares o por compensación económica por trabajo en el hogar.",
+      "Riesgo de desprotección patrimonial y falta de derechos sucesorios automáticos en parejas de hecho no inscritas en caso de fallecimiento sin testamento."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "David Jiménez"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

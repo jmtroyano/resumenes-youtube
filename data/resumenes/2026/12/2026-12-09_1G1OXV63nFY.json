@@ -1,0 +1,97 @@
+{
+  "video_id": "1G1OXV63nFY",
+  "url": "https://www.youtube.com/watch?v=1G1OXV63nFY",
+  "titulo": "Bitcoin a 150.000 con la “vela de Dios”. José Luis Cava",
+  "canal": "José Luis Cava (Bolsacava)",
+  "handle": "@JoseLuisCavatv",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "análisis técnico",
+  "fecha_publicacion": "2026-12-09T13:16:52+00:00",
+  "fecha_resumen": "2026-12-09T21:19:49.426315+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cava analiza la estructura cíclica de Bitcoin y los patrones recurrentes en los que se infunde pánico mediático para forzar la capitulación de minoristas y mineros. Mediante el análisis técnico de ciclos anteriores, localiza una posible zona de suelo para la corrección actual entre los 40.000 y 31.000 dólares. A largo plazo mantiene una visión fuertemente alcista respaldada por la inyección de liquidez y la apertura de planes de jubilación estadounidenses a la inversión en criptomonedas, proyectando objetivos de 128.000 y 150.000 dólares.",
+    "ideas_clave": [
+      "El patrón habitual de capitulación en Bitcoin se repite: difusión de noticias aterradoras (como la computación cuántica), ventas de pánico de minoristas, liquidación de apalancados y ventas forzadas de mineros.",
+      "Técnicamente, Bitcoin suele corregir hacia el origen del tramo alcista previo o hacia brechas de valor ('velas gordas' de fuerte entrada de dinero) para formar suelo.",
+      "Históricamente las correcciones de ciclo han ido disminuyendo en intensidad relativa: del 84% tras 2017 al 78% tras 2021; una corrección actual menor al 72% confirmaría la continuidad de la tendencia alcista estructural.",
+      "La zona clave donde el autor busca una figura de agotamiento y un posible suelo se ubica entre los 40.000 y los 31.000 dólares.",
+      "La normativa del Departamento de Trabajo de EE. UU. que facilita la inclusión de criptoactivos en cuentas de jubilación representa un flujo potencial masivo de entre 200.000 y 600.000 millones de dólares en compras periódicas sistemáticas.",
+      "Siguiendo las tesis de Michael Howell, Bitcoin es el activo más sensible a la liquidez global y a la degradación monetaria.",
+      "Cava proyecta la formación de la 'vela de Dios' con objetivos alcistas hacia 128.000 dólares a finales de 2027 y 150.000 dólares hacia mayo de 2028."
+    ],
+    "tesis_principal": "Las caídas actuales de Bitcoin responden a una pauta habitual de capitulación y búsqueda de liquidez antes de desplegar un nuevo tramo alcista secular hacia los 150.000 dólares, impulsado por la expansión monetaria global y la entrada de flujos institucionales y de planes de jubilación.",
+    "temas": [
+      "Criptomonedas",
+      "Análisis técnico",
+      "Liquidez y crédito"
+    ],
+    "activos_mencionados": [
+      "Bitcoin (BTC/USD)"
+    ],
+    "sentimiento_general": "muy alcista",
+    "puntuacion_sentimiento": 0.8,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.85,
+        "justificacion": "Anticipa la formación de suelo técnico y un movimiento explosivo hacia nuevos máximos históricos impulsado por flujos masivos de liquidez."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "alcista",
+        "puntuacion": 0.65,
+        "justificacion": "Observa una sucesión continua de mínimos y máximos crecientes en gráficos semanales de largo plazo a pesar de las correcciones intermedias."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "La degradación monetaria y el incremento previsto de la liquidez global actuarán como viento de cola decisivo para Bitcoin."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Barrida a la baja y búsqueda de figura de agotamiento en la zona de soporte entre 40.000 y 31.000 dólares antes de iniciar el giro.",
+        "activo_o_variable": "Bitcoin (BTC/USD)",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Bitcoin subirá gradualmente acelerándose en el segundo trimestre de 2027 para alcanzar la zona de 128.000 dólares a finales de 2027.",
+        "activo_o_variable": "Bitcoin (BTC/USD)",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Bitcoin alcanzará los 150.000 dólares impulsado por la liquidez y las entradas en planes de jubilación.",
+        "activo_o_variable": "Bitcoin (BTC/USD)",
+        "direccion": "sube",
+        "horizonte": "mayo de 2028",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "En 2017 Bitcoin subió de 2.000 a 20.000 dólares y luego corrigió un 83,7% hasta los 3.000-2.000 dólares.",
+      "En el ciclo de 2021 alcanzó los 70.000 dólares y corrigió un 78,2% hasta la zona de brecha de valor en 15.000 dólares.",
+      "Cada gran mercado bajista ha tenido una magnitud porcentual menor que el precedente (84% vs 78%).",
+      "La apertura de cuentas de jubilación de empleados estadounidenses a criptomonedas podría canalizar entre 200.000 y 600.000 millones de dólares en compras estructurales periódicas cada dos semanas.",
+      "El volumen circulante disponible en manos débiles es muy limitado debido a la acumulación de las 'ballenas'."
+    ],
+    "riesgos_mencionados": [
+      "Volatilidad extrema a corto plazo con una barrida adicional hacia el rango 40.000-31.000 dólares.",
+      "Riesgo político en las elecciones presidenciales de EE. UU. si una victoria demócrata es percibida negativamente por la regulación del sector cripto."
+    ],
+    "participantes": [
+      "José Luis Cava",
+      "Michael Howell (mencionado)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
