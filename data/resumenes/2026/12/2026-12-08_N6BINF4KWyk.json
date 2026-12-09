@@ -1,0 +1,74 @@
+{
+  "video_id": "N6BINF4KWyk",
+  "url": "https://www.youtube.com/watch?v=N6BINF4KWyk",
+  "titulo": "La PLUSVALÍA DEL MUERTO: Qué Ocurre Cuando Heredas una Cartera de Inversión",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-08T20:00:00+00:00",
+  "fecha_resumen": "2026-12-09T05:54:15.021800+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "David Jiménez y Luis Miguel Ortiz analizan la fiscalidad de la inversión en España enfocándose en la jubilación y las herencias. Explican el funcionamiento de la exención de plusvalías para mayores de 65 años mediante la reinversión en rentas vitalicias hasta 240.000 euros, así como en la venta de vivienda habitual. Finalmente, detallan la figura de la 'plusvalía del muerto', que permite transferir carteras de inversión sin tributar por las ganancias acumuladas en el IRPF, y advierten sobre los riesgos de eliminar completamente el Impuesto de Sucesiones en lugar de bonificarlo.",
+    "ideas_clave": [
+      "David Jiménez desaconseja con carácter general los planes de pensiones individuales debido a su reducida desgravación (límite de 1.500 euros) y la falta de liquidez, salvo casos muy específicos donde la diferencia de tipos marginales entre aportación y rescate sea muy amplia.",
+      "Los mayores de 65 años disfrutan de exención total en el IRPF al vender su vivienda habitual, sin necesidad de reinvertir el capital.",
+      "Para otros activos como acciones, fondos o segundas viviendas, los mayores de 65 años pueden evitar el IRPF sobre la ganancia reinvirtiendo hasta un máximo de 240.000 euros en una renta vitalicia en un plazo de 6 meses.",
+      "La 'plusvalía del muerto' extingue la tributación en el IRPF de las ganancias patrimoniales acumuladas en vida (acciones, fondos indexados o inmuebles) tras el fallecimiento del titular.",
+      "Los herederos adquieren los activos valorados a precio de mercado a fecha de fallecimiento; si tributan en comunidades con bonificación del 99% en el Impuesto de Sucesiones, la carga fiscal efectiva es casi nula y pueden vender inmediatamente sin generar plusvalía en IRPF.",
+      "David Jiménez reflexiona que suprimir completamente el Impuesto de Sucesiones podría ser contraproducente si ello anula la actualización del valor de adquisición de la plusvalía del muerto, prefiriendo la bonificación al 99%."
+    ],
+    "tesis_principal": "La legislación fiscal española ofrece vías de optimización legal muy potentes al final de la vida, destacando la reinversión en rentas vitalicias a partir de los 65 años y, especialmente, la 'plusvalía del muerto', que blinda la rentabilidad compuesta acumulada durante décadas frente al IRPF al transmitirse a los herederos.",
+    "temas": [
+      "Política fiscal e impuestos",
+      "Finanzas personales",
+      "Inmobiliario y vivienda",
+      "Fondos indexados y ETFs"
+    ],
+    "activos_mencionados": [
+      "Planes de pensiones",
+      "Fondos de inversión indexados",
+      "Rentas vitalicias",
+      "Acciones",
+      "Bienes inmuebles"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Política fiscal e impuestos",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se analiza técnicamente el marco impositivo español, destacando tanto ventajas sucesorias como ineficiencias en planes de pensiones."
+      },
+      {
+        "tema": "Finanzas personales",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se ofrecen pautas de planificación patrimonial para la jubilación y transmisión de herencias sin emitir juicio de mercado."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "Límite de desgravación de planes de pensiones individuales fijado en 1.500 euros anuales (ampliable hasta más de 8.000 euros con aportaciones de empresa).",
+      "Exención en el IRPF de ganancias patrimoniales para mayores de 65 años limitada a una reinversión de 240.000 euros en renta vitalicia.",
+      "Plazo máximo de 6 meses para formalizar la renta vitalicia tras la enajenación del activo.",
+      "Rendimientos de rentas vitalicias tributan en porcentajes muy reducidos para personas mayores (en torno al 8% de la renta cobrada a partir de los 70 años).",
+      "Comunidades como Madrid, Andalucía o Canarias aplican bonificaciones de hasta el 99% o 100% en el Impuesto sobre Sucesiones para parientes directos."
+    ],
+    "riesgos_mencionados": [
+      "Iliquidez de los planes de pensiones ante imprevistos si no se cumplen supuestos tasados o la antigüedad de 10 años.",
+      "Rescatar anticipadamente una renta vitalicia contratada para exención fiscal, lo cual revoca la ventaja y obliga a tributar por la ganancia original.",
+      "Modificaciones legislativas que eliminen el Impuesto de Sucesiones y que potencialmente pudieran alterar la regla de actualización del valor de adquisición de la plusvalía del muerto."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "David Jiménez"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

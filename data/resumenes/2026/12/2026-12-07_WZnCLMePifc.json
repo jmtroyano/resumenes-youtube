@@ -1,0 +1,97 @@
+{
+  "video_id": "WZnCLMePifc",
+  "url": "https://www.youtube.com/watch?v=WZnCLMePifc",
+  "titulo": "Los ERRORES FISCALES que Hacen Perder MILES de EUROS a Buenos INVERSORES | David Jiménez",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-07T13:00:09+00:00",
+  "fecha_resumen": "2026-12-09T05:59:07.717494+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El abogado y economista David Jiménez analiza junto a Luis Miguel Ortiz los principales errores fiscales que cometen inversores y particulares en España. Se detallan aspectos clave como la tributación en la venta y reinversión de inmuebles, la regla de los dos meses para compensar pérdidas en valores homogéneos y las implicaciones de invertir a través de sociedades patrimoniales. Asimismo, se exploran estrategias sucesorias legales como la plusvalía del muerto, la fiscalidad de cuentas conjuntas, las donaciones a hijos y el impacto del Estate Tax estadounidense al invertir en acciones de EE. UU.",
+    "ideas_clave": [
+      "Para aplicar la exención por reinversión en vivienda habitual en el IRPF, la vivienda vendida debe haber sido residencia habitual continuada durante un mínimo de 3 años, independientemente de que se haya residido de alquiler previamente.",
+      "En la compensación de pérdidas y ganancias patrimoniales en el IRPF, las pérdidas en un bloque pueden compensar hasta un máximo del 25% de los rendimientos del capital mobiliario (dividendos o intereses), pudiendo arrastrar el exceso durante los 4 ejercicios siguientes.",
+      "La regla de valores homogéneos impide compensar pérdidas fiscales si se recompran títulos del mismo emisor en un plazo de dos meses antes o después (un año para valores no cotizados). Se puede esquivar legalmente rotando hacia otro instrumento con distinto emisor (por ejemplo, otro ETF de oro o índice con distinto ISIN/emisor).",
+      "Invertir mediante sociedad patrimonial carece de la ventaja del traspaso sin tributación entre fondos de inversión (que sí tienen las personas físicas) y puede generar doble imposición si se extrae el capital a la esfera personal, aunque ofrece una barrera de protección frente a responsabilidades.",
+      "Los mayores de 65 años no tributan en IRPF por la plusvalía generada al vender su vivienda habitual; y si transmiten otros activos (fondos, acciones, segunda residencia), pueden eximir hasta 240.000 € de ganancia si constituyen una renta vitalicia en menos de 6 meses.",
+      "La 'plusvalía del muerto' extingue la ganancia patrimonial latente acumulada en IRPF al fallecer el titular; los herederos adquieren el activo por el valor a fecha de defunción en el Impuesto sobre Sucesiones.",
+      "El Estate Tax en EE. UU. grava la herencia de acciones directas estadounidenses a no residentes a partir de 60.000 dólares con tipos de hasta el 40%, riesgo que se mitiga invirtiendo a través de fondos o ETFs UCITS domiciliados en Europa (como Irlanda).",
+      "Poner dinero en cuentas o fondos a nombre de hijos menores constituye legalmente una donación sujeta al impuesto correspondiente, y la venta posterior de bienes a su nombre puede requerir autorización judicial conforme al artículo 166 del Código Civil si son menores de 16 años."
+    ],
+    "tesis_principal": "Una rentabilidad financiera elevada puede verse seriamente mermada si no se planifica la fiscalidad con antelación, ya que la normativa tributaria española y extranjera contiene reglas técnicas estrictas (plazos, titularidades, figuras jurídicas) donde pequeños descuidos generan costes desproporcionados.",
+    "temas": [
+      "Política fiscal e impuestos",
+      "Finanzas personales",
+      "Inmobiliario y vivienda",
+      "Fondos indexados y ETFs",
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "Apple",
+      "Alphabet / Google",
+      "Banco Santander",
+      "BBVA",
+      "Bitcoin",
+      "Oro"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Política fiscal e impuestos",
+        "sentimiento": "neutral",
+        "puntuacion": -0.2,
+        "justificacion": "David Jiménez señala la complejidad, constante cambio e hiperregulación del sistema fiscal español, aunque resalta que existen mecanismos legales de optimización si se planifican con criterio."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Valoran la IA como herramienta de productividad obligatoria para profesionales, pero advierten de que carece de criterio experto, no asume responsabilidad fiscal/legal y Europa tiende al exceso regulatorio."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Tratan la inversión en acciones directas de EE. UU. desde la perspectiva del riesgo fiscal sucesorio por el Estate Tax."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Se va a producir una deslocalización de empresas y talento tecnológico de Europa hacia EE. UU. o China debido a la excesiva regulación europea sobre la inteligencia artificial.",
+        "activo_o_variable": "Deslocalización empresarial e inversión en IA",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Para aplicar la exención por reinversión en vivienda habitual en IRPF, la vivienda debe haberse habitado de manera continuada al menos 3 años.",
+      "Plazo de valores homogéneos: 2 meses para valores cotizados en mercados regulados y 1 año para participaciones no cotizadas.",
+      "En compensación en IRPF, las pérdidas patrimoniales pueden compensar hasta el 25% del saldo positivo de rendimientos de capital mobiliario del ejercicio, arrastrándose el resto durante 4 años.",
+      "Exención para mayores de 65 años: tope de 240.000 € de reinversión en renta vitalicia en un plazo de 6 meses para no tributar por la ganancia patrimonial de cualquier activo.",
+      "El Estate Tax de EE. UU. aplica a no residentes a partir de los primeros 60.000 dólares con tipos marginales que alcanzan hasta el 40%.",
+      "Las donaciones acumuladas dentro de un periodo de 3 años con un mismo donante se consolidan a efectos de calcular la escala progresiva del gravamen en el impuesto sobre donaciones.",
+      "El artículo 166 del Código Civil exige autorización judicial para enajenar bienes inmuebles o valores de menores salvo excepciones tasadas (a partir de 16 años con consentimiento notarial o reinversión en valores seguros)."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de regularización fiscal e imputación de ganancia patrimonial no justificada si Hacienda detecta cuentas o activos no declarados en el extranjero tras la modificación del Modelo 720.",
+      "Riesgo de que una transferencia o apertura de cuenta compartida sea calificada como donación encubierta si una de las partes no aporta fondos y dispone libremente del saldo.",
+      "Riesgo de tributar en sucesiones a tipos superiores al 60-70% si se heredan bienes entre personas sin parentesco directo en determinadas comunidades autónomas.",
+      "Riesgo de bloqueo de liquidez en fondos o acciones a nombre de hijos menores por exigencias de autorización judicial por parte de brokers.",
+      "Riesgo de doble imposición no deducible en España por el Estate Tax estadounidense si la cuota teórica en la comunidad autónoma de residencia española es casi nula por bonificación del 99%."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "David Jiménez"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

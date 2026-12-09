@@ -650,7 +650,10 @@
   "GjS0guXiQzo": "2026-12-07T00:28:12.300133+00:00",
   "96a0GpNYDMc": "2026-12-08T18:42:02.774306+00:00",
   "T0irBezxnZM": "2026-12-08T18:44:14.859995+00:00",
-  "l_Weq5LrmAw": "2026-12-08T18:45:53.439425+00:00"
+  "l_Weq5LrmAw": "2026-12-08T18:45:53.439425+00:00",
+  "N6BINF4KWyk": "2026-12-09T05:54:16.569836+00:00",
+  "GGAntl4RWtE": "2026-12-09T05:57:34.020068+00:00",
+  "WZnCLMePifc": "2026-12-09T05:59:10.590096+00:00"
  },
  "cola": [
   {
@@ -764,16 +767,6 @@
    "en_cola_desde": "2026-12-02T02:48:27.786216+00:00"
   },
   {
-   "video_id": "WZnCLMePifc",
-   "titulo": "Los ERRORES FISCALES que Hacen Perder MILES de EUROS a Buenos INVERSORES | David Jiménez",
-   "url": "https://www.youtube.com/watch?v=WZnCLMePifc",
-   "publicado": "2026-12-07T13:00:09+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
-  },
-  {
    "video_id": "ywKrNtCsbMU",
    "titulo": "Nvidia despierta temores - Media sesión Cárpatos",
    "url": "https://www.youtube.com/watch?v=ywKrNtCsbMU",
@@ -794,16 +787,6 @@
    "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
   },
   {
-   "video_id": "GGAntl4RWtE",
-   "titulo": "Bitcoin: SANGRE y futuro BRILLANTE. José Luis Cava",
-   "url": "https://www.youtube.com/watch?v=GGAntl4RWtE",
-   "publicado": "2026-12-07T12:22:10+00:00",
-   "canal": "José Luis Cava (Bolsacava)",
-   "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-07T13:39:49.476297+00:00"
-  },
-  {
    "video_id": "U8sPv9eF1dw",
    "titulo": "Causas de las bajadas explicada - Cierre Cárpatos",
    "url": "https://www.youtube.com/watch?v=U8sPv9eF1dw",
@@ -820,7 +803,7 @@
    "publicado": "2026-12-08T13:51:48+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
+   "intentos": 1,
    "en_cola_desde": "2026-12-08T18:39:11.472996+00:00"
   },
   {
