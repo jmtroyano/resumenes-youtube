@@ -827,7 +827,7 @@
    "publicado": "2026-12-09T17:00:26+00:00",
    "canal": "Inversión Racional",
    "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 0,
+   "intentos": 1,
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
   },
   {
@@ -837,7 +837,7 @@
    "publicado": "2026-12-09T11:58:57+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
+   "intentos": 1,
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
   },
   {
@@ -847,8 +847,18 @@
    "publicado": "2026-12-09T08:15:19+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
+   "intentos": 1,
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
+  },
+  {
+   "video_id": "dWRM7M37LUw",
+   "titulo": "FED 2 a 3 subidas más - Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=dWRM7M37LUw",
+   "publicado": "2026-12-10T08:01:35+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-10T09:45:14.281313+00:00"
   }
  ],
  "fallidos": {
