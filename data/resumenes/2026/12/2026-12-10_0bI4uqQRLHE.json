@@ -1,0 +1,126 @@
+{
+  "video_id": "0bI4uqQRLHE",
+  "url": "https://www.youtube.com/watch?v=0bI4uqQRLHE",
+  "titulo": "Causas bajadas explicadas - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-10T16:26:26+00:00",
+  "fecha_resumen": "2026-12-11T05:56:24.915758+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Las bolsas sufren caídas generalizadas y fuerte volatilidad debido a un dato de IPC estadounidense que no ha tranquilizado al mercado y a crecientes dudas sobre la sostenibilidad del sector de la inteligencia artificial. A los temores de tipos de interés altos por parte de la Reserva Federal se suman graves problemas de financiación y sobrecapacidad en proyectos de centros de datos de IA. El analista José Luis Cárpatos advierte de que el mercado carece de compradores genuinos y que los rebotes intradía obedecen únicamente a cierres de posiciones cortas que las manos fuertes aprovechan para distribuir papel.",
+    "ideas_clave": [
+      "El IPC subyacente de EE. UU. se situó en el +0,245% mensual (redondeado al 0,2%) y la tasa general interanual en el 3,7%, un nivel que no sirve de catalizador alcista ni permite prever una Fed más acomodaticia.",
+      "En el S&P 500 caen 483 de los 503 valores componentes, mostrando una debilidad de amplitud extrema no limitada solo a las grandes tecnológicas.",
+      "Crecen los problemas de financiación en inteligencia artificial: Blue Owl paraliza obras de centros de datos en Asia-Pacífico y Scale detiene proyectos para Anthropic valorados en más de 45.000 millones de dólares.",
+      "Un informe de Peter Berezin (BCA Research) alerta del pinchazo del capex de IA: las empresas solo utilizan el 5% de la capacidad de GPU contratada en la nube (el 95% está ociosa, ratio 20x).",
+      "Nvidia retrocede con fuerza ante tensiones regulatorias con China, posibles multas por eludir restricciones a la exportación y declaraciones tibias de Donald Trump sobre su consejero delegado Jensen Huang.",
+      "A nivel técnico, el futuro del Mini S&P 500 perfora el soporte de 7.200 puntos, abriendo el camino hacia el siguiente soporte clave en la zona de 6.980-7.000 puntos."
+    ],
+    "tesis_principal": "La combinación de tipos de interés persistentemente restrictivos y las primeras grietas financieras y de sobrecapacidad en la burbuja de la inteligencia artificial han desatado una corrección generalizada donde los rebotes son meras trampas por cierre de cortos.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Semiconductores",
+      "Análisis técnico",
+      "Bonos y renta fija",
+      "Criptomonedas"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Dow Jones",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "VIX",
+      "Nvidia",
+      "Broadcom",
+      "Micron",
+      "Apple",
+      "Meta",
+      "Bitcoin",
+      "Oro",
+      "Petróleo",
+      "Bono estadounidense a 10 años",
+      "Bund alemán",
+      "EUR/USD",
+      "USD/JPY"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.75,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.75,
+        "justificacion": "Caídas generalizadas en más del 95% de los títulos del S&P 500 y rupturas de soportes técnicos clave sin volumen comprador."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "Paralización de proyectos multimillonarios de centros de datos por falta de liquidez y evidencia de una utilización real de GPU de solo el 5%."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "El diagrama de puntos y la inflación al 3,7% interanual alejan las posibilidades de flexibilización monetaria en el corto y medio plazo."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Nvidia cae con fuerza lastrada por investigaciones regulatorias y represalias comerciales anunciadas por China."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.65,
+        "justificacion": "Bitcoin sufre caídas superiores al 5% aproximándose a zonas técnicas peligrosas tras alertas de ciberseguridad y aversión al riesgo."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El Mini S&P 500 se dirige a testear la siguiente zona de soporte clave entre 6.980 y 7.000 puntos tras perder los 7.200.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Las manos fuertes utilizarán los rebotes generados por cierres de cortos para vender y soltar papel en lugar de abrir nuevas posiciones alcistas.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El IPC mensual subyacente fue de +0,245%, quedando justo en el centro del rango de JPMorgan pero insuficiente para impulsar compras.",
+      "El IPC general se situó en el 3,7% interanual frente al objetivo del 2% de la Fed, beneficiándose de una caída de más del 8% en la gasolina que restó 0,35 puntos porcentuales.",
+      "BCA Research señala que el 95% de la capacidad de GPU contratada en hiperescaladores (AWS, Azure, Google Cloud) está ociosa y que la ratio contratada frente a uso real es de 20x.",
+      "En el dot plot de la Reserva Federal, 9 miembros proyectaron dos subidas y 8 miembros tres subidas para 2027.",
+      "OpenAI tiene ingresos anuales proyectados de unos 50.000 millones de dólares frente a compromisos contractuales acumulados hasta 2030 que multiplican por 15 esa cifra.",
+      "El índice de volatilidad VIX repuntó más de un 13% hasta superar los 23,4 puntos."
+    ],
+    "riesgos_mencionados": [
+      "Pinchazo de la burbuja de gasto de capital (capex) en infraestructura y centros de datos de inteligencia artificial.",
+      "Retraso histórico de los analistas de consenso en recortar beneficios empresariales, que suelen reaccionar 9 meses tarde.",
+      "Represalias comerciales de China tras el endurecimiento de restricciones a la exportación de chips por parte de EE. UU.",
+      "Persistencia de la inflación que fuerce a la Reserva Federal a mantener los tipos elevados durante más tiempo."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

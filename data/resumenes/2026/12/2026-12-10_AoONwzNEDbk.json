@@ -1,0 +1,90 @@
+{
+  "video_id": "AoONwzNEDbk",
+  "url": "https://www.youtube.com/watch?v=AoONwzNEDbk",
+  "titulo": "Las cuentas de Nvidia -  Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-10T11:26:41+00:00",
+  "fecha_resumen": "2026-12-11T05:58:37.098410+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Los mercados afrontan la media sesión con tono cauto e inquietud ante la postura de la Reserva Federal y a la espera del dato clave de IPC en Estados Unidos. El sector automovilístico europeo lidera las caídas arrastrado por los débiles datos de ventas locales en China y el aumento de sus exportaciones. Además, aumenta el escrutinio de los grandes operadores sobre la sostenibilidad de los ingresos y clientes de Nvidia, sumado al riesgo de un posible cierre de gobierno en EE. UU.",
+    "ideas_clave": [
+      "Inquietud en el mercado ante la posibilidad de que la Reserva Federal mantenga o eleve tipos, con la atención volcada en la publicación del IPC de EE. UU.",
+      "El sector de automoción europeo cae un 1,73% tras publicarse que las ventas internas en China cayeron un 24,3% mientras sus exportaciones subieron un 43%.",
+      "Los inversores institucionales revisan con recelo las cuentas de Nvidia: los hiperescaladores representan cerca del 60% de ingresos y empiezan a competir, mientras que las 'neoclouds' (más del 40%) afrontan serios problemas de financiación.",
+      "Nscale enfrenta dificultades de financiación para construir el centro de datos de 45.000 millones de dólares comprometido con Anthropic.",
+      "Bank of America alerta del riesgo de un cierre del gobierno federal de EE. UU., lo que podría dejar a la Fed 'a ciegas' sin datos macroeconómicos clave de inflación y empleo.",
+      "En Francia, las probabilidades electorales en Polymarket muestran un ascenso de David Lisnard empatando con Marine Le Pen, factor a vigilar para los bonos y la bolsa gala."
+    ],
+    "tesis_principal": "La sesión bursátil se encuentra en compás de espera y con sesgo defensivo antes del IPC de EE. UU., en un entorno marcado por la sensibilidad algorítmica, las dudas sobre la demanda futura de semiconductores de IA y tensiones geopolíticas y presupuestarias.",
+    "temas": [
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Semiconductores",
+      "Tecnología e inteligencia artificial",
+      "Bolsa Europa",
+      "China",
+      "Deuda pública y déficit"
+    ],
+    "activos_mencionados": [
+      "Nvidia",
+      "DAX 40",
+      "Euro Stoxx 600",
+      "Nasdaq 100",
+      "Bitcoin",
+      "Oro"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.35,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Inquietud en los mercados ante una mayor predisposición restrictiva del banco central."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Aumenta la desconfianza sobre la base de clientes de Nvidia y los recortes o competencia de los hiperescaladores."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "Lastrada por fuertes caídas en el sector de automoción y tecnología."
+      },
+      {
+        "tema": "Inflación",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Incertidumbre absoluta a la espera de ver si el dato de IPC actúa como catalizador positivo o negativo."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "Ventas de automóviles dentro de China caen un 24,3% interanual.",
+      "Exportaciones de automóviles chinos crecen un 43%.",
+      "El sectorial europeo de automoción cae un 1,73% y el de tecnología retrocede un 1,07%.",
+      "Los hiperescaladores suponen cerca del 60% de los ingresos de Nvidia, mientras el segmento AI Clouds e industrial aporta más del 40%.",
+      "El proyecto de centro de datos entre Nscale y Anthropic está valorado en 45.000 millones de dólares."
+    ],
+    "riesgos_mencionados": [
+      "Cierre de gobierno en EE. UU. este sábado que impida recopilar datos oficiales de IPC y empleo.",
+      "Errores de política monetaria de la Reserva Federal al tener que operar 'a ciegas' sin estadísticas oficiales.",
+      "Problemas de liquidez y financiación en las empresas de computación en la nube para IA.",
+      "Extrema volatilidad por algoritmos de trading que ejecutan órdenes automáticas basadas en titulares sin análisis cualitativo."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

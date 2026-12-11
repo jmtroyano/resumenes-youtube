@@ -1,0 +1,126 @@
+{
+  "video_id": "2r-b0YXVb3Q",
+  "url": "https://www.youtube.com/watch?v=2r-b0YXVb3Q",
+  "titulo": "No Podrán SOBREVIVIR a estas Agresivas Medidas. José Luis Cava",
+  "canal": "José Luis Cava (Bolsacava)",
+  "handle": "@JoseLuisCavatv",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "análisis técnico",
+  "fecha_publicacion": "2026-12-10T12:44:44+00:00",
+  "fecha_resumen": "2026-12-11T05:58:16.190215+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cava analiza la aparente agresividad de la Reserva Federal al anticipar nuevas subidas de tipos de interés, calificándola de teatrillo para ganar credibilidad antes de verse obligada a implementar una inyección masiva de liquidez (QE). Destaca la insostenibilidad de las cuentas públicas de EE. UU., con un déficit del 9,2% del PIB y el 98% de los ingresos fiscales comprometidos en intereses y gasto social. Explica que la tensión crediticia llevará a una recesión calculada que justificará el rescate financiero y el apoyo estatal a la inteligencia artificial, manteniendo una perspectiva muy alcista para el oro y de cautela bajista para las bolsas tras el vencimiento de opciones.",
+    "ideas_clave": [
+      "La postura dura de la Reserva Federal es una puesta en escena para ganar credibilidad antes de tener que aplicar un QE masivo que financie el déficit y la carrera de la inteligencia artificial.",
+      "El déficit público de EE. UU. se sitúa en el 9,2% del PIB, una cifra insostenible que solo se había visto durante la crisis financiera de 2008 pero que ahora ocurre con un crecimiento del PIB cercano al 3%.",
+      "El 98% de los ingresos fiscales del Gobierno federal estadounidense ya está comprometido en el pago de intereses de la deuda y prestaciones sociales.",
+      "La deuda pública de EE. UU. ya supera los 40,9 billones de dólares y está a punto de agotar el techo de endeudamiento aprobado de 41,1 billones.",
+      "Las primas de riesgo crediticio se están disparando, alcanzando entre 1.000 y 1.500 puntos básicos para empresas con calificación crediticia CCC.",
+      "El aplanamiento e inversión de la curva de tipos, junto al endurecimiento crediticio, abocan a una recesión que permitirá a la Fed justificar la bajada de tipos e inyecciones de liquidez.",
+      "La aparente estabilidad del S&P 500 y el Nasdaq se debe al colchón que proporciona el vencimiento de derivados y opciones de diciembre, tras el cual podría desencadenarse una corrección."
+    ],
+    "tesis_principal": "La Reserva Federal finge dureza monetaria para construir una reputación antiinflacionaria que le permita más adelante justificar una recesión y una posterior inyección masiva de liquidez obligada por el colapso fiscal de EE. UU. y la financiación estratégica de la inteligencia artificial.",
+    "temas": [
+      "Fed y tipos de interés EE. UU.",
+      "Deuda pública y déficit",
+      "Liquidez y crédito",
+      "Oro y metales",
+      "Bolsa EE. UU.",
+      "Crecimiento y recesión",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq",
+      "Oro",
+      "Dólar estadounidense",
+      "Petróleo"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.6,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Advierte que la insistencia en subir o mantener tipos altos tensionará el mercado crediticio y terminará forzando un viraje dramático."
+      },
+      {
+        "tema": "Deuda pública y déficit",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.9,
+        "justificacion": "Describe una situación fiscal desbocada con un déficit del 9,2% del PIB y casi la totalidad de ingresos absorbidos por intereses y gasto social."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Considera que los índices se mantienen de forma transitoria sostenidos por el mercado de opciones y que sufrirán caídas cuando venza este soporte."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.9,
+        "justificacion": "Señala que el oro tiene un soporte sólido en los 2.500 dólares y se beneficiará enormemente de la futura monetización de deuda y las compras del banco central chino."
+      },
+      {
+        "tema": "Crecimiento y recesión",
+        "sentimiento": "bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Anticipa que el endurecimiento monetario y la inversión de la curva provocarán una recesión económica en EE. UU."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La Reserva Federal acabará implementando un QE masivo e inyectando liquidez al sistema para financiar al gobierno y la IA.",
+        "activo_o_variable": "Balance de la Fed / QE",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Se producirá una recesión económica en Estados Unidos tras el endurecimiento de las condiciones crediticias y el aplanamiento/inversión de la curva de tipos.",
+        "activo_o_variable": "Economía de EE. UU. (PIB)",
+        "direccion": "baja",
+        "horizonte": "segundo trimestre de 2025/2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Tras la expiración de los contratos de opciones de diciembre, los mercados de acciones experimentarán una caída.",
+        "activo_o_variable": "S&P 500 / Nasdaq",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "El oro continuará su tendencia alcista respaldado por la deuda descontrolada y las compras continuas de China.",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Déficit público estadounidense en el 9,2% del PIB en un entorno de crecimiento económico del 3%.",
+      "El 98% de la recaudación tributaria federal estadounidense se destina exclusivamente a intereses de deuda y gasto social obligatorio.",
+      "El contador de la deuda nacional superó los 40,9 billones de dólares, aproximándose rápidamente al límite de 41,1 billones de dólares.",
+      "Primas de riesgo crediticio exigidas a empresas CCC en niveles de 1.000 a 1.500 puntos básicos.",
+      "El soporte técnico del oro se sitúa en torno a la zona de 2.500 dólares.",
+      "Vencimiento de opciones del 16 de diciembre actúa como freno temporal a la volatilidad bursátil."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de colapso en el mercado de bonos soberanos de EE. UU. si no se garantiza la monetización de la deuda.",
+      "Disparo de los diferenciales de crédito e impagos empresariales en el sector 'high yield' y corporaciones CCC.",
+      "Recesión económica provocada deliberadamente por el endurecimiento de tipos.",
+      "Desbordamiento de la deuda pública y crisis del techo de deuda."
+    ],
+    "participantes": [
+      "José Luis Cava"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
