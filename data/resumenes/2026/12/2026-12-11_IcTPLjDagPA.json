@@ -1,0 +1,76 @@
+{
+  "video_id": "IcTPLjDagPA",
+  "url": "https://www.youtube.com/watch?v=IcTPLjDagPA",
+  "titulo": "3 Empresas ESPAÑOLAS que Todo Inversor Debería Conocer",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-11T19:00:18+00:00",
+  "fecha_resumen": "2026-12-11T23:40:39.997058+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Sara Herrando analiza varias empresas industriales y farmacéuticas destacadas de España, con especial foco en el País Vasco. Destaca el éxito operativo y bursátil de Arteche en componentes eléctricos y la alta eficiencia operativa de Vidrala frente a sus competidores en el sector del vidrio. Asimismo, señala a Faes Farma como una oportunidad con potencial cuyo proceso de transformación y expansión aún no ha sido plenamente reconocido por el mercado.",
+    "ideas_clave": [
+      "Arteche salió a BME Growth a mediados de 2021, pasó posteriormente al Mercado Continuo y ha tenido un rendimiento bursátil extraordinario gracias a su posición de liderazgo en nichos de componentes para redes eléctricas frente a gigantes como Schneider o ABB.",
+      "Vidrala mantiene márgenes operativos en torno al 28%, muy superiores a los de competidores globales de mayor tamaño como Verallia (por debajo del 20%), a pesar de la caída estructural de la demanda de botellas por el menor consumo de alcohol entre los jóvenes.",
+      "Faes Farma atraviesa una reestructuración estratégica liderada por un nuevo consejero delegado procedente de AstraZeneca, buscando internacionalizar sus moléculas, aprovechar ventas cruzadas y expandir capacidad con su nueva planta en Derio.",
+      "Existen compañías de calidad como Elecnor o diversas empresas familiares no cotizadas en el País Vasco con gran atractivo industrial.",
+      "El mercado español sufre una sequía de ofertas públicas de venta (OPV), lo que limita la llegada de nuevas compañías con valor al parqué bursátil respecto a etapas históricas anteriores."
+    ],
+    "tesis_principal": "El tejido empresarial industrial y de mediana capitalización español, particularmente en el País Vasco, alberga compañías de alta calidad y márgenes líderes que compiten globalmente, existiendo oportunidades atractivas de inversión que el mercado todavía no valora por completo.",
+    "temas": [
+      "Bolsa España",
+      "Small caps",
+      "Value investing",
+      "Resultados empresariales"
+    ],
+    "activos_mencionados": [
+      "Arteche",
+      "Vidrala",
+      "Verallia",
+      "Faes Farma",
+      "Elecnor",
+      "Telefónica",
+      "Repsol",
+      "Inditex",
+      "Siemens Gamesa",
+      "Aena"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.5,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa España",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Destaca la existencia de compañías industriales y farmacéuticas españolas de enorme calidad competitiva y solidez en sus balances."
+      },
+      {
+        "tema": "Small caps",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Considera que existen joyas de mediana y pequeña capitalización como Arteche o Faes Farma con liderazgo en nichos y capacidad de crecimiento."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "Arteche debutó en bolsa en junio o julio de 2021 en BME Growth antes de dar el salto al Mercado Continuo, con 80 años de historia industrial en relés y transformadores de medida.",
+      "Vidrala registra márgenes en torno al 28%, frente a Verallia, que siendo mucho mayor se sitúa por debajo del 20%.",
+      "Faes Farma amplió su capacidad productiva con una gran planta en Derio y adquirió negocio oftalmológico en Italia para diversificar los ingresos más allá de la bilastina."
+    ],
+    "riesgos_mencionados": [
+      "Descenso de la demanda de botellas de vidrio debido al cambio de hábitos sociales y menor consumo de alcohol entre los jóvenes.",
+      "Ausencia o escasez de salidas a bolsa (OPVs/OPSs) en el mercado español, lo que reduce la oferta de nuevos valores.",
+      "Dificultad e incertidumbre en la valoración de empresas en OPV al carecer de precios de referencia de mercado."
+    ],
+    "participantes": [
+      "Sara Herrando",
+      "Presentador de Inversión Racional"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

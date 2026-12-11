@@ -1,0 +1,122 @@
+{
+  "video_id": "_wLCJjSY5ys",
+  "url": "https://www.youtube.com/watch?v=_wLCJjSY5ys",
+  "titulo": "Desplome del petróleo  - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-11T11:45:48+00:00",
+  "fecha_resumen": "2026-12-11T23:45:14.337722+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "La fuerte caída del petróleo y el rebote de valores tecnológicos como Nvidia y Micron están amortiguando las pérdidas y permitiendo que los futuros estadounidenses salgan de terreno negativo, aunque las bolsas europeas continúan en rojo. El abaratamiento del crudo responde a menores temores geopolíticos en Oriente Medio, declaraciones de Donald Trump descartando escaladas bélicas a corto plazo y un aumento de inventarios. No obstante, el sector bancario cae con fuerza arrastrado por el temor al riesgo crediticio asociado a la financiación masiva de centros de datos de inteligencia artificial. Además, los operadores alertan de que la liquidez de mercado se sitúa un 70% por debajo de lo habitual, lo que amplifica la volatilidad.",
+    "ideas_clave": [
+      "El petróleo cae un 5,37% hasta los 77,50 dólares, aliviando las presiones inflacionistas y actuando como principal catalizador alcista intradiario.",
+      "Los futuros del gasóleo acumulan una caída del 33% desde máximos y se encuentran testeando la media móvil de 200 sesiones.",
+      "El flujo de crudo por el estrecho de Ormuz se sitúa tan solo un 28% por debajo de los niveles previos al conflicto, según la Agencia Internacional de la Energía.",
+      "El sector bancario europeo retrocede un 2,47% y los 77 valores financieros de EE. UU. cayeron en la sesión previa por temor a impagos o atascos crediticios ligados a inversiones en inteligencia artificial.",
+      "La liquidez del mercado está aproximadamente un 70% por debajo de su nivel habitual, lo que provoca bandazos y movimientos exagerados ante cualquier orden.",
+      "Las acciones de Micron y Nvidia rebotan tras haber comenzado la jornada con descensos significativos, apoyando a los futuros del Nasdaq."
+    ],
+    "tesis_principal": "El desplome del crudo y el rebote técnico de los semiconductores alivian la presión bajista en las bolsas, pero la extrema falta de liquidez y las dudas crediticias sobre la inteligencia artificial en la banca mantienen la cautela en el mercado.",
+    "temas": [
+      "Energía y petróleo",
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Bancos",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Inflación",
+      "Liquidez y crédito",
+      "Geopolítica",
+      "Bonos y renta fija"
+    ],
+    "activos_mencionados": [
+      "Petróleo",
+      "Nasdaq 100",
+      "Micron Technology",
+      "Nvidia",
+      "Futuros del gasóleo (Heating Oil)",
+      "Bonos del Tesoro de EE. UU. a 30 años",
+      "Sector bancario europeo (STOXX 600 Banks)"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "El crudo sufre un fuerte desplome superior al 5% por aumento de inventarios y menor prima de riesgo bélico."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Los futuros intentan estabilizarse y salir del terreno negativo impulsados por el rebote de chips y la caída del petróleo."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Los índices europeos arrastran caídas abultadas contagiados por la sesión previa de Wall Street y el castigo a la banca."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Preocupa la exposición crediticia y el riesgo de colapso en préstamos destinados al desarrollo de centros de datos de IA."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Aunque Nvidia y Micron rebotan, persiste la desconfianza sobre la viabilidad de la financiación masiva del sector."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El mercado de productos refinados tardará bastantes meses en regularizarse tras las disrupciones bélicas.",
+        "activo_o_variable": "Mercado de refinados de petróleo",
+        "direccion": "lateral",
+        "horizonte": "varios meses",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Donald Trump no tomará decisiones sobre escaladas militares en lo que resta de año hasta enero.",
+        "activo_o_variable": "Tensiones geopolíticas de EE. UU.",
+        "direccion": "lateral",
+        "horizonte": "hasta enero",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "La inflación podría moderarse si el petróleo se consolida en los niveles de precios actuales.",
+        "activo_o_variable": "Inflación",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El petróleo cotiza a 77,50 dólares por barril con un retroceso intradiario del 5,37%.",
+      "Los futuros del gasóleo caen un 33% desde máximos y perforan la media de 200 sesiones.",
+      "El tráfico petrolero por Ormuz está solo un 28% por debajo de los niveles previos al conflicto.",
+      "La rentabilidad del bono del Tesoro estadounidense a 30 años ronda el 4,90%.",
+      "El índice bancario europeo STOXX Banks retrocede un 2,47% y el de petróleo y gas un 3,92%.",
+      "La liquidez negociada se encuentra aproximadamente un 70% por debajo de lo normal."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de colapso crediticio o impagos de préstamos masivos vinculados a centros de datos e inteligencia artificial que afecte al sector bancario.",
+      "Volatilidad extrema y movimientos bruscos debidos a una caída del 70% en la liquidez de mercado.",
+      "Riesgo geopolítico latente en Oriente Medio pese a la moderación temporal de la tensión."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

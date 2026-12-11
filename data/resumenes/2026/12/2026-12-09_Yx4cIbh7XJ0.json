@@ -1,0 +1,78 @@
+{
+  "video_id": "Yx4cIbh7XJ0",
+  "url": "https://www.youtube.com/watch?v=Yx4cIbh7XJ0",
+  "titulo": "El RIESGO FISCAL de Invertir en Estados Unidos que Pocos Inversores Conocen",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-09T17:00:26+00:00",
+  "fecha_resumen": "2026-12-11T23:44:04.446964+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El vídeo aborda el impacto del 'Estate Tax' o impuesto de sucesiones estadounidense en inversores no residentes que poseen acciones de EE. UU. Se explica que los primeros 60.000 dólares están exentos gracias a un crédito fiscal, pero el exceso tributa en Estados Unidos y recae sobre la propia masa hereditaria. En España, la deducción por doble imposición internacional tiene como límite lo que se pagaría a nivel local, por lo que en comunidades bonificadas como Madrid el inversor puede perder gran parte del impuesto pagado en EE. UU. Además, se detallan los trámites de legalización mediante la Apostilla de La Haya, los plazos legales y los riesgos de operativa y volatilidad con los brókers extranjeros.",
+    "ideas_clave": [
+      "Los inversores extranjeros con acciones estadounidenses están sujetos al Estate Tax de EE. UU., donde los primeros 60.000 dólares disfrutan de un crédito fiscal y no pagan, pero el exceso sí tributa.",
+      "El impuesto estadounidense se cobra directamente a la masa hereditaria y no al heredero, reduciendo el neto que se recibe.",
+      "Al liquidar sucesiones en España, la deducción por doble imposición internacional tiene como tope lo que se pagaría en España; en comunidades con bonificación del 99% (como Madrid), casi no se puede deducir el impuesto pagado en EE. UU. y ese dinero se pierde.",
+      "A diferencia de la Unión Europea (regulada por el Reglamento 650/2012), tramitar herencias en EE. UU. o Reino Unido exige apostillar documentos conforme al Convenio de La Haya y realizar traducciones juradas.",
+      "Frente al plazo general de 6 meses para liquidar el impuesto de sucesiones en España, se recomienda solicitar una prórroga de otros 6 meses (12 en total) para dar tiempo a recopilar la documentación de los brókers extranjeros.",
+      "Existe un riesgo de mercado ya que los herederos quedan expuestos a la volatilidad de los activos durante los meses que dura la tramitación antes de poder operar o vender.",
+      "Algunos brókers internacionales exigen o ejecutan la liquidación forzosa de las posiciones en caso de fallecimiento, generando una tributación por la diferencia entre la fecha de fallecimiento y la liquidación."
+    ],
+    "tesis_principal": "Invertir en acciones directas de EE. UU. conlleva un riesgo fiscal significativo por el Estate Tax estadounidense a partir de 60.000 dólares, el cual puede provocar una pérdida patrimonial no recuperable para inversores españoles en comunidades con bonificaciones fiscales.",
+    "temas": [
+      "Política fiscal e impuestos",
+      "Bolsa EE. UU.",
+      "Finanzas personales"
+    ],
+    "activos_mencionados": [
+      "Acciones de Apple",
+      "Acciones estadounidenses"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Política fiscal e impuestos",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se analizan técnicamente las implicaciones fiscales del Estate Tax estadounidense y los mecanismos de doble imposición en España sin emitir juicios de valor."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se examinan los aspectos legales y hereditarios de mantener acciones norteamericanas, no su rendimiento financiero."
+      },
+      {
+        "tema": "Finanzas personales",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se ofrecen pautas de planificación sucesoria y gestión de trámites hereditarios ante brókers internacionales."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "Exención/crédito fiscal estadounidense: los primeros 60.000 dólares de patrimonio en activos de EE. UU. cuentan con un crédito fiscal de unos 13.000 dólares que neutraliza el tributo.",
+      "En un ejemplo de 200.000 euros en acciones de EE. UU., el impuesto estadounidense puede rondar el 20% sobre el exceso (unos 40.000 euros).",
+      "Artículo 23 de la Ley del Impuesto sobre Sucesiones y Donaciones en España: regula la deducción por doble imposición internacional con el tope del importe a pagar en territorio nacional.",
+      "Bonificación en la Comunidad de Madrid del 99%: reduce tanto la cuota a pagar que impide compensar los impuestos pagados en EE. UU.",
+      "Reglamento Europeo de Sucesiones 650/2012: armoniza la documentación sucesoria dentro de la UE, mientras que fuera de ella se requiere la Apostilla del Convenio de La Haya.",
+      "Plazo fiscal español: 6 meses para liquidar sucesiones con derecho a solicitar prórroga de otros 6 meses adicionales."
+    ],
+    "riesgos_mencionados": [
+      "Doble imposición no deducible en autonomías con bonificación en el impuesto sobre sucesiones.",
+      "Riesgo de volatilidad del mercado que afecta al valor de la cartera mientras la cuenta permanece bloqueada durante los trámites.",
+      "Liquidación obligatoria o automática de la cartera por parte de determinados brókers extranjeros tras notificar el fallecimiento.",
+      "Comisión de delitos e irregularidades si los herederos operan las cuentas utilizando las claves del fallecido sin declarar el deceso."
+    ],
+    "participantes": [
+      "Inversión Racional"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
