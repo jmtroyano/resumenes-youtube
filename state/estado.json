@@ -664,7 +664,10 @@
   "AoONwzNEDbk": "2026-12-11T05:58:40.973712+00:00",
   "IcTPLjDagPA": "2026-12-11T23:40:41.535062+00:00",
   "Yx4cIbh7XJ0": "2026-12-11T23:44:05.975454+00:00",
-  "_wLCJjSY5ys": "2026-12-11T23:45:15.870167+00:00"
+  "_wLCJjSY5ys": "2026-12-11T23:45:15.870167+00:00",
+  "_FybZdXZOKc": "2026-12-12T14:53:32.850869+00:00",
+  "1mBENzuOLBo": "2026-12-12T14:55:48.777250+00:00",
+  "dWRM7M37LUw": "2026-12-12T14:56:53.783251+00:00"
  },
  "cola": [
   {
@@ -848,33 +851,13 @@
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
   },
   {
-   "video_id": "dWRM7M37LUw",
-   "titulo": "FED 2 a 3 subidas más - Apertura Cárpatos",
-   "url": "https://www.youtube.com/watch?v=dWRM7M37LUw",
-   "publicado": "2026-12-10T08:01:35+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-10T09:45:14.281313+00:00"
-  },
-  {
    "video_id": "b5IrEZuB_aE",
    "titulo": "Posible cruce de la muerte en Nasdaq 100 spot - Cierre Cárpatos",
    "url": "https://www.youtube.com/watch?v=b5IrEZuB_aE",
    "publicado": "2026-12-11T16:51:18+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-11T23:39:26.224972+00:00"
-  },
-  {
-   "video_id": "1mBENzuOLBo",
-   "titulo": "Miedo a la IA y a los tipos - Apertura Cárpatos",
-   "url": "https://www.youtube.com/watch?v=1mBENzuOLBo",
-   "publicado": "2026-12-11T08:00:03+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
+   "intentos": 2,
    "en_cola_desde": "2026-12-11T23:39:26.224972+00:00"
   }
  ],

@@ -1,0 +1,131 @@
+{
+  "video_id": "1mBENzuOLBo",
+  "url": "https://www.youtube.com/watch?v=1mBENzuOLBo",
+  "titulo": "Miedo a la IA y a los tipos - Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-11T08:00:03+00:00",
+  "fecha_resumen": "2026-12-12T14:55:47.252551+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la fuerte corrección bursátil provocada por el temor a tipos de interés más altos y el pinchazo de la burbuja en infraestructuras de inteligencia artificial. Según un informe de Goldman Sachs, la caída no se debió a un pánico vendedor descontrolado con volumen extremo, sino a una huelga de compradores agravada por la falta de liquidez en el libro de órdenes y una gamma negativa. En el plano técnico, el S&P 500 se encuentra en zona de peligro tras perder los 7.164 puntos, umbral que podría activar ventas sistemáticas de los fondos CTA.",
+    "ideas_clave": [
+      "La corrección del mercado está impulsada por dos catalizadores: el miedo a tipos de interés más duros por parte de la Fed y la pérdida de confianza en la rentabilidad del capex en infraestructuras de inteligencia artificial.",
+      "El informe de Goldman Sachs destaca que cayeron todos los sectores del S&P 500 más de un 1% (solo subieron 29 de 503 valores), algo no visto en más de un año.",
+      "No hubo pánico real en los flujos según Goldman Sachs: el volumen negociado fue normal (18.760 millones de títulos frente a la media de 18.620 millones), tratándose más de una 'huelga de compradores' combinada con escasa liquidez (un tercio de lo habitual en futuros del S&P 500).",
+      "Los fondos CTA están a punto de girar a vendedores a largo plazo al situarse el S&P 500 por debajo de 7.164 puntos.",
+      "El coste de protección contra impagos (CDS) de la cesta de centros de datos de Goldman Sachs se disparó a 501,2 puntos básicos, reflejando graves dudas sobre la financiación del sector.",
+      "Técnicamente, el S&P 500 tiene soporte inmediato en los 7.000 puntos y un soporte clave semanal entre 6.750 y 6.800 puntos (confluencia de la banda de Mogalef y la media de 100 semanas), con resistencia mayor en 7.200-7.250.",
+      "El petróleo cayó con fuerza (casi un 4%) presionado por el aumento de inventarios y expectativas de desescalada en Oriente Medio tras el relevo gubernamental en Israel."
+    ],
+    "tesis_principal": "La fuerte caída de las bolsas responde al endurecimiento de expectativas monetarias y a grietas financieras en el ecosistema de IA, magnificada no por un pánico masivo sino por falta de liquidez en el mercado y ausencia de compradores.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Fed y tipos de interés EE. UU.",
+      "Liquidez y crédito",
+      "Análisis técnico",
+      "Energía y petróleo",
+      "Geopolítica"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Dow Jones",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "Nikkei",
+      "Bono EE. UU. a 10 años",
+      "Bund alemán",
+      "Petróleo WTI",
+      "Oro",
+      "Bitcoin",
+      "Nvidia",
+      "Broadcom",
+      "Anthropic",
+      "ETF CIBR"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Las caídas continúan con escasa profundidad de mercado y riesgo inminente de activación de ventas sistemáticas por parte de los CTA."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Aumentan las dudas sobre la rentabilidad del capex, paralizaciones de proyectos de centros de datos y fuerte encarecimiento de sus CDS."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "El dato de IPC más firme y la retórica dura de la Fed han desorientado a los bancos de inversión e incrementado el temor a tipos altos por más tiempo."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.75,
+        "justificacion": "La liquidez del libro de órdenes del S&P 500 está en mínimos del año (3,6M vs media de 10M) y la gamma negativa acentúa los movimientos a la baja."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "El crudo sufre caídas de casi el 4% por acumulación de inventarios y especulaciones sobre desescalada bélica."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el S&P 500 se mantiene por debajo de 7.164 puntos, los fondos sistemáticos CTA pasarán a vender a largo plazo.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Hay muy pocas probabilidades de que el S&P 500 pierda a la primera el soporte mayor semanal situado en 6.750 - 6.800 puntos.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "lateral",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Las opciones descuentan un movimiento implícito para la jornada en el S&P 500 del 1,32% en cualquier dirección.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "no aplica",
+        "horizonte": "un día",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "En la sesión previa solo subieron 29 de los 503 valores del S&P 500 y todos sus 11 sectores retrocedieron más del 1%, evento ocurrido solo en 27 ocasiones desde 1989.",
+      "La profundidad en el libro de órdenes del futuro del S&P 500 cayó a 3,6 millones de dólares, apenas un tercio del promedio anual (10 millones).",
+      "El volumen negociado fue de 18.760 millones de acciones frente a la media anual de 18.620 millones, confirmando ausencia de liquidación por pánico.",
+      "El índice VXN de volatilidad del Nasdaq superó los 30 puntos.",
+      "La cesta de CDS de centros de datos de Goldman Sachs alcanzó los 501,2 puntos básicos, exigiendo primas de 2,5 millones de dólares a cinco años por cada 10 millones asegurados.",
+      "Anthropic acumula una subida del 43% y el ETF CIBR de ciberseguridad un 18% desde la alerta del 2 de diciembre, mientras Bitcoin cayó un 22%."
+    ],
+    "riesgos_mencionados": [
+      "Giro a ventas netas de los fondos sistemáticos (CTA) a largo plazo por debajo de 7.164 en el S&P 500.",
+      "Pinchazo de la burbuja y problemas de financiación en centros de datos e infraestructuras de IA.",
+      "Falta extrema de liquidez en el libro de órdenes que multiplica la virulencia de las caídas.",
+      "Posible contagio de desconfianza a los bancos regionales mediante compras agresivas de opciones put.",
+      "Tensiones geopolíticas persistentes en Oriente Medio y bloqueo naval de Irán."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

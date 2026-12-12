@@ -1,0 +1,150 @@
+{
+  "video_id": "_FybZdXZOKc",
+  "url": "https://www.youtube.com/watch?v=_FybZdXZOKc",
+  "titulo": "¿Se repite el año 2000? El pinchazo de la IA. Las 4 claves de la semana - Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-12T13:20:39+00:00",
+  "fecha_resumen": "2026-12-12T14:53:29.911446+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos sostiene que el mercado no ha vivido una capitulación real, sino el inicio del pinchazo de la burbuja de infraestructuras de inteligencia artificial, asemejándose a lo vivido en el año 2000. Advierte que los bancos centrales mantendrán los tipos altos ante una inflación persistente y que la liquidez está menguando, afectando especialmente al sector bancario y al crédito vinculado a la IA. Aunque anticipa un violento rebote técnico a corto plazo ('el rebote que atrapará a todos'), alerta de que tras él se reanudará la corrección mientras no haya capitulación y pánico real de las autoridades. Recomienda extremar la prudencia, evitar ETFs apalancados en entornos volátiles y vigilar soportes clave técnicos y de crédito.",
+    "ideas_clave": [
+      "No ha habido capitulación real en el mercado: el indicador de sentimiento de Goldman Sachs se sitúa en -0,4, muy lejos de los niveles de pánico extremo (-1,2 a -3,0) que marcaron suelos anteriores.",
+      "El pinchazo de la burbuja de IA se manifiesta en el mercado de crédito: los seguros contra impago (CDS) a 5 años se han disparado (Oracle a 401 pb, SoftBank a 606 pb y CoreWeave a 1.171 pb).",
+      "Analogía con el año 2000: la rotación actual hacia sectores defensivos (consumo básico +11%, sanidad +7%) oculta la caída tecnológica pero, igual que en las 'puntocom', el desplome tecnológico acabará arrastrando al resto del mercado.",
+      "La Fed no acudirá al rescate: de 18 miembros, 17 proyectan entre 2 y 3 subidas de tipos adicionales; la inflación subyacente y general siguen muy por encima del objetivo del 2%.",
+      "Riesgo extremo en ETFs apalancados x3: debido al reajuste diario ('volatility drag'), mientras el subyacente de semiconductores (SOXX) subía un 37,3%, el ETF SOXL x3 perdía un 9,1% (restando 107 puntos de reajuste y 14 de costes de financiación).",
+      "Estrategia de Hartnett (BofA): recomienda posicionamiento defensivo en el cesto 'Cloud 9' (Apple, Costco, Walmart, Berkshire, Visa, etc.) y esperar las '3 P' (Posicionamiento bajista extremo, Pesimismo en beneficios y Pánico de autoridades) antes de comprar activos de riesgo y cíclicas.",
+      "Criterio técnico de rebote: Cárpatos exige dos cierres consecutivos de velas completas por encima de la media de 20 sesiones con rotura de máximos para considerar un rebote fiable en el S&P 500."
+    ],
+    "tesis_principal": "El mercado no ha hecho suelo sino que enfrenta el pinchazo de la burbuja de crédito e infraestructuras de IA en un entorno de endurecimiento monetario continuado, por lo que cualquier rebote intermedio será una trampa antes de una corrección más profunda.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Bolsa EE. UU.",
+      "Fed y tipos de interés EE. UU.",
+      "Liquidez y crédito",
+      "Inflación",
+      "Fondos indexados y ETFs",
+      "Análisis técnico",
+      "Bancos"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Nvidia",
+      "Apple",
+      "Oracle",
+      "SoftBank",
+      "CoreWeave",
+      "Anthropic",
+      "SOXX",
+      "SOXL",
+      "Oro",
+      "Bitcoin",
+      "Petróleo Brent",
+      "EUR/USD",
+      "Costco",
+      "Walmart",
+      "Berkshire Hathaway",
+      "Eli Lilly",
+      "Visa",
+      "Mastercard"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.7,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.85,
+        "justificacion": "Asegura que la burbuja de infraestructuras de IA ha pinchado por falta de rentabilidad del capex y problemas de financiación."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.65,
+        "justificacion": "Considera que no hay capitulación y que la debilidad tecnológica terminará contagiando al resto del índice S&P 500 tras un rebote trampa."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Advierte de que la Fed seguirá subiendo tipos en lugar de bajarlos, ignorando las quejas del mercado y del gobierno."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Los diferenciales de CDS de empresas ligadas a centros de datos y computación se han disparado a niveles alarmantes."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Destaca la entrada de flujos hacia el oro y el respeto milimétrico de soportes técnicos semanales entre 3.420 y 3.440 dólares."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Observa pérdida de soportes clave en Bitcoin y salidas de dinero por temor al impacto de la IA en la ciberseguridad."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Se producirá un gran rebote de entre el 20% y el 40% que atrapará a los inversores antes de caer de nuevo con fuerza",
+        "activo_o_variable": "Bolsa EE. UU. (S&P 500 / Nasdaq)",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "La Reserva Federal no bajará tipos y mantendrá subidas adicionales en enero y próximos meses",
+        "activo_o_variable": "Tipos de interés Fed",
+        "direccion": "sube",
+        "horizonte": "primer semestre 2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Si el S&P 500 pierde el nivel de 7.000 puntos, tiene un soporte monumental en la media de 100 semanas entre 6.760 y 6.770",
+        "activo_o_variable": "S&P 500",
+        "direccion": "lateral",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si Bitcoin pierde el soporte de 47.800 dólares en la media de 100 meses, caerá hacia la zona de 33.000 dólares",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Indicador de sentimiento de Goldman Sachs en -0,4 frente a mínimos de -2,6 en 2018 o -3,0 en 2011.",
+      "El 83% del crecimiento del BPA esperado entre 2026 y 2027 depende exclusivamente del sector tecnológico.",
+      "El CDS de CoreWeave cotiza a 1.171 puntos básicos, lo que equivale a pagar más de 5,8 millones de dólares a 5 años para asegurar 10 millones de deuda.",
+      "En la sesión de caída del jueves, el volumen negociado solo representó un 0,43% más de la media, descartando capitulación por pánico.",
+      "El diferencial de rentabilidad entre el SOXX (+37,3%) y el SOXL (-9,1%) demuestra una pérdida de 107 puntos por efecto de reajuste diario.",
+      "17 de 18 miembros de la Fed anticipan entre dos y tres subidas de tipos de 25 puntos básicos adicionales.",
+      "La inflación subyacente mensual redondeó a la baja por solo 6 milésimas (0,245% se redondeó a 0,2%), ocultando la presión inflacionaria real."
+    ],
+    "riesgos_mencionados": [
+      "Accidente de crédito en compañías del ecosistema de infraestructuras de inteligencia artificial.",
+      "Presión sobre los márgenes y solvencia de los bancos, en particular bancos regionales, por tipos altos y préstamos a proyectos de IA.",
+      "Efecto arrastre de las grandes tecnológicas sobre el resto de sectores de la bolsa, repitiendo el patrón del año 2000.",
+      "Pérdida de valor acelerada en productos cotizados apalancados (ETFs x3) en mercados laterales y volátiles por el 'volatility drag'.",
+      "Giro en la cotización del EUR/USD que elimine la ganancia por efecto divisa en carteras europeas invertidas en dólares."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
