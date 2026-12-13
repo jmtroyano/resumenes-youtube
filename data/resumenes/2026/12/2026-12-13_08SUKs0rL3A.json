@@ -1,0 +1,92 @@
+{
+  "video_id": "08SUKs0rL3A",
+  "url": "https://www.youtube.com/watch?v=08SUKs0rL3A",
+  "titulo": "¿Puede el BCE Solucionar el Problema de la DEUDA PÚBLICA?",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-13T19:00:08+00:00",
+  "fecha_resumen": "2026-12-13T21:50:29.944196+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Sara Herrando analiza la situación de los mercados de renta fija y crédito, destacando que el próximo año habrá un importante volumen de refinanciación por vencimientos corporativos originados durante la pandemia. A pesar del encarecimiento del coste de la deuda, descarta una crisis empresarial o de las familias, señalando que la verdadera vulnerabilidad reside en la deuda pública de los Estados, con especial foco de riesgo en Francia. Asimismo, prevé que la abundante oferta de emisiones mantendrá los tipos de interés a largo plazo elevados, ofreciendo una competencia relevante a la renta variable.",
+    "ideas_clave": [
+      "Sara Herrando anticipa un alto volumen de emisiones corporativas el próximo año por el vencimiento de deuda emitida en la época del COVID-19 y la entrada de hiperescaladores.",
+      "Los tipos a largo plazo continuarán altos durante el próximo año debido a la gran oferta de bonos en el mercado, sirviendo de fuerte alternativa competidora a la renta variable.",
+      "El endeudamiento de las empresas y las familias se mantiene en niveles razonables y diversificados, por lo que el encarecimiento de la deuda no generará un choque disruptivo sistémico.",
+      "El principal foco de tensión macroeconómica radica en la deuda pública y los déficits soberanos, siendo la situación fiscal y política de Francia un punto crítico.",
+      "El BCE no intervendrá para comprar deuda pública francesa si el gobierno galo no implementa previamente medidas creíbles de control del gasto.",
+      "En términos comparativos de solvencia y dinámica fiscal, los países del sur como España e Italia muestran temporalmente una posición relativamente más estable frente a los problemas fiscales de Francia, Alemania o Reino Unido."
+    ],
+    "tesis_principal": "El mercado de crédito corporativo y las familias presentan balances sólidos para absorber tipos altos, situándose el verdadero riesgo estructural en la insostenibilidad de la deuda pública soberana europea, con Francia a la cabeza.",
+    "temas": [
+      "Bonos y renta fija",
+      "Deuda pública y déficit",
+      "BCE y tipos de interés Europa",
+      "Liquidez y crédito",
+      "Bolsa Europa"
+    ],
+    "activos_mencionados": [
+      "Bonos corporativos",
+      "Deuda pública europea",
+      "Bonos gubernamentales de Francia"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.2,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Ofrecen rentabilidades atractivas que compiten con la bolsa, pero la alta oferta mantendrá los rendimientos exigidos altos y limitará subidas de precio."
+      },
+      {
+        "tema": "Deuda pública y déficit",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Considera que los Estados presentan un descontrol fiscal preocupante, especialmente en Francia, sin soluciones sencillas a corto plazo."
+      },
+      {
+        "tema": "BCE y tipos de interés Europa",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "El banco central mantendrá una postura exigente y no intervendrá en rescates de deuda soberana si los gobiernos no aplican disciplina fiscal."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Los tipos de interés a largo plazo se mantendrán en los niveles altos actuales durante el próximo año debido al gran volumen de oferta de bonos.",
+        "activo_o_variable": "Tipos de interés a largo plazo / Rendimientos de bonos",
+        "direccion": "lateral",
+        "horizonte": "1 año",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El Banco Central Europeo no actuará ni comprará deuda francesa si el gobierno francés no demuestra un compromiso previo de control de gasto.",
+        "activo_o_variable": "Intervención del BCE en deuda soberana de Francia",
+        "direccion": "no aplica",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El año próximo coinciden los vencimientos de la deuda emitida masivamente por corporaciones en la época del COVID.",
+      "El endeudamiento empresarial cuenta con cronogramas escalonados, lo que mitiga el riesgo de refinanciación brusca a pesar del incremento del coste medio de la deuda.",
+      "En EE. UU. se aprecia un repunte de la morosidad y saldo en tarjetas de crédito en rentas bajas, pero el apalancamiento global familiar en Europa y EE. UU. continúa bajo control."
+    ],
+    "riesgos_mencionados": [
+      "Crisis de deuda soberana en Francia acentuada por la fragmentación política y la falta de disciplina fiscal.",
+      "Aumento en el coste del servicio de la deuda corporativa que erosione los márgenes de beneficio empresarial.",
+      "Efecto contagio si el sector tecnológico estadounidense sufre una corrección severa."
+    ],
+    "participantes": [
+      "Sara Herrando",
+      "Presentador de Inversión Racional"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

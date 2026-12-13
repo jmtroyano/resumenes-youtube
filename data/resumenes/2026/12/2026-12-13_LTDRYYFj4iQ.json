@@ -1,0 +1,88 @@
+{
+  "video_id": "LTDRYYFj4iQ",
+  "url": "https://www.youtube.com/watch?v=LTDRYYFj4iQ",
+  "titulo": "¡Los dogs del Dow arrasan! Cartera para el 2027. Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-13T09:28:40+00:00",
+  "fecha_resumen": "2026-12-13T21:52:32.073542+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza el funcionamiento y el rendimiento histórico de la clásica estrategia de inversión 'los perros del Dow' (Dogs of the Dow). Esta metodología consiste en seleccionar anualmente las 10 acciones con mayor rentabilidad por dividendo del Dow Jones e invertir un 10% del capital en cada una. Durante el ejercicio en curso, la estrategia acumula una rentabilidad del 16,2% sin contar dividendos, batiendo ampliamente al S&P 500 y al Dow Jones. Además, Cárpatos detalla el proceso de rebalanceo y presenta los valores candidatos provisionales para el próximo año.",
+    "ideas_clave": [
+      "La estrategia de los perros del Dow acumula una subida del 16,2% en precio (cerca del 19-20% con dividendos), superando con claridad al 3,2% del S&P 500 y al 1,9% del Dow Jones.",
+      "La operativa consiste en seleccionar al cierre de cada año las 10 empresas del Dow Jones con mayor rentabilidad por dividendo y repartir el capital equiponderado al 10% por valor.",
+      "Históricamente, en 9 de los 11 años bajistas del Dow Jones entre 1971 y 2025, los perros del Dow batieron al índice, cayendo de media solo un -4,3% frente al -10,9% del Dow.",
+      "En años alcistas, la rentabilidad media histórica de los perros del Dow (+17,5%) es prácticamente idéntica a la del propio índice (+17,8%).",
+      "La estrategia sufre un desfase negativo cuando los mercados suben impulsados de forma casi exclusiva por megacapitalizadas tecnológicas, como ocurrió en 1999 o 2024.",
+      "El rebalanceo anual no solo exige sustituir los valores que salen por los que entran, sino ajustar de nuevo al 10% el peso de los títulos que se mantienen vendiendo los que han subido y comprando los que han caído.",
+      "La lista provisional de candidatos para la siguiente rotación sitúa a Nike como líder por dividendo (4,80%), con posibles entradas de McDonald's, Goldman Sachs e IBM."
+    ],
+    "tesis_principal": "La estrategia de los perros del Dow es un sistema sistemático, simple y defensivo que protege mejor el capital durante años de caídas o rotaciones de mercado, ofreciendo a largo plazo un rendimiento equiparable al índice en fases alcistas y superior en momentos de crisis.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Value investing",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "Dow Jones",
+      "S&P 500",
+      "Coca-Cola",
+      "Verizon",
+      "Chevron",
+      "Merck",
+      "Amgen",
+      "Procter & Gamble",
+      "UnitedHealth",
+      "Home Depot",
+      "Nike",
+      "Johnson & Johnson",
+      "McDonald's",
+      "Goldman Sachs",
+      "IBM"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.1,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Destaca la eficacia defensiva de la cartera de dividendos frente a un mercado general que muestra dudas e incertidumbre en las valoraciones tecnológicas."
+      },
+      {
+        "tema": "Value investing",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Señala que los valores tradicionales de dividendo equiponderados ofrecen un perfil riesgo-rentabilidad muy atractivo, especialmente en periodos de rotación sectorial."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Comenta que el panorama no está del todo claro para el sector tecnológico y advierte sobre el riesgo de burbuja o desaceleración."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "En los 11 años bajistas del Dow entre 1971 y 2025, el Dow Jones bajó de media un 10,9% y los perros un 4,3%.",
+      "En caídas superiores al 10% del Dow (5 ocasiones registradas), el índice cayó un 19,1% de media frente al 9,0% de los perros, batiendo al selectivo en 4 de las 5 ocasiones.",
+      "En subidas superiores al 20% (19 ejercicios), el Dow subió de media un 27,7% y los perros un 27,4%.",
+      "En el año de estudio, 9 de las 10 acciones seleccionadas ganaron dinero, compensando holgadamente el desplome del 46,4% de Nike con subidas de más del 30% en Amgen, Coca-Cola, Merck y Chevron."
+    ],
+    "riesgos_mencionados": [
+      "Mercados dominados por una burbuja tecnológica donde los valores tradicionales 'value' se quedan muy rezagados respecto al índice general.",
+      "Grandes crisis sistémicas como la de 2008, donde las caídas arrastran a todo el mercado sin que la estrategia de dividendo ofrezca protección.",
+      "Olvidar el ajuste de pesos anual de los valores que repiten en cartera al realizar el rebalanceo."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

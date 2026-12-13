@@ -671,7 +671,11 @@
   "_02GBG7xiUk": "2026-12-13T06:00:28.677884+00:00",
   "gq_7K6nyyCw": "2026-12-13T06:01:14.739770+00:00",
   "b5IrEZuB_aE": "2026-12-13T06:01:14.741698+00:00",
-  "o3nWR4fNsEE": "2026-12-13T06:01:38.284161+00:00"
+  "o3nWR4fNsEE": "2026-12-13T06:01:38.284161+00:00",
+  "0JEnP2r0PNM": "2026-12-13T21:49:50.808366+00:00",
+  "08SUKs0rL3A": "2026-12-13T21:50:31.462097+00:00",
+  "lLLBkOlq_s8": "2026-12-13T21:51:44.701692+00:00",
+  "LTDRYYFj4iQ": "2026-12-13T21:52:33.551511+00:00"
  },
  "cola": [
   {
@@ -843,6 +847,16 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 1,
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
+  },
+  {
+   "video_id": "GL1rdelkBhM",
+   "titulo": "Cómo Valorar ACCIONES de BANCOS: Una MASTERCLASS de Análisis Fundamental",
+   "url": "https://www.youtube.com/watch?v=GL1rdelkBhM",
+   "publicado": "2026-12-13T16:00:23+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-13T21:48:39.102511+00:00"
   }
  ],
  "fallidos": {

@@ -1,0 +1,119 @@
+{
+  "video_id": "0JEnP2r0PNM",
+  "url": "https://www.youtube.com/watch?v=0JEnP2r0PNM",
+  "titulo": "Adobe Se Hunde Tras Resultados: la IA Pasa Factura",
+  "canal": "Los Locos de Wall Street",
+  "handle": "@locosdewallstreet",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-13T20:34:18+00:00",
+  "fecha_resumen": "2026-12-13T21:49:49.228940+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Edgar Fernández Vidal analiza a fondo la situación de Adobe tras sus últimos resultados y la fuerte corrección bursátil provocada por el temor a la disrupción de la inteligencia artificial. Aunque la compañía sigue mostrando solidez financiera y una gran retención en grandes corporaciones gracias a la protección legal de la propiedad intelectual, se enfrenta a una evidente ralentización del crecimiento en ARR y a la pérdida de poder de fijación de precios. La tesis de Edgar sostiene que la estrategia correcta de Adobe no es competir por crear el mejor modelo de IA frontera, sino consolidarse como la capa esencial de orquestación del flujo de trabajo empresarial.",
+    "ideas_clave": [
+      "Todas las revoluciones tecnológicas son deflacionarias y erosionan los márgenes extraordinarios previos de las empresas de software.",
+      "El 30% del crecimiento histórico de Adobe provino de subidas de precio; en el entorno competitivo actual con IA ya no pueden subir precios, perdiendo 'pricing power'.",
+      "El foso de Adobe sigue siendo muy fuerte en el segmento Enterprise (retención neta del 108% y más de 1.800 clientes que pagan más de 1M$ al año), blindado por la protección y seguridad de propiedad intelectual (IP).",
+      "El segmento Prosumer y pequeñas empresas/freelancers (que representa cerca del 65% del ARR según Mizuho) es el más vulnerable frente a competidores ágiles como Canva y Figma.",
+      "La métrica de usuarios activos mensuales (MAU) en modelos freemium de IA creció más de un 70%, pero la tasa de conversión a planes de pago se está ralentizando sustancialmente.",
+      "Edgar considera un acierto que Adobe no busque tener el modelo de IA más potente (lo califica de 'carrera de la rata' costosa que acabará en commodity), sino orquestar más de 30 modelos de terceros dentro de su flujo de trabajo seguro.",
+      "Sobre asignación de capital, Edgar critica los dividendos frente a las recompras a múltiplos deprimidos, argumentando que repartir dividendo suele reflejar falta de oportunidades de reinversión."
+    ],
+    "tesis_principal": "La caída de Adobe refleja incertidumbre justificada por la desaceleración del ARR y la deflación competitiva de la IA en precios, pero su foso en grandes corporaciones como orquestador seguro de flujos de trabajo e integrador de modelos le otorga valor defensivo a múltiplos atractivos.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Resultados empresariales",
+      "Bolsa EE. UU.",
+      "Valoración de mercado y burbujas",
+      "Fondos indexados y ETFs"
+    ],
+    "activos_mencionados": [
+      "Adobe (ADBE)",
+      "Meta (META)",
+      "Canva",
+      "Figma",
+      "Midjourney",
+      "Runway",
+      "Alphabet / Google (GOOGL)",
+      "Amazon (AMZN)",
+      "Berkshire Hathaway (BRK.A/B)",
+      "Oracle (ORCL)",
+      "Nike (NKE)",
+      "Grifols (GRF)"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Advierte de que los modelos frontera se convertirán en commodities de bajo retorno sobre capital, mientras que el valor real se capturará en aplicaciones y herramientas de orquestación."
+      },
+      {
+        "tema": "Resultados empresariales",
+        "sentimiento": "bajista",
+        "puntuacion": -0.35,
+        "justificacion": "La guía de crecimiento de ARR de Adobe para 2027 (~3-5% normalizado) y la caída en margen bruto evidencian una desaceleración notable del negocio."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Considera que Adobe cotiza a múltiplos matemáticamente baratos (~7-10x beneficios), pero el mercado descuenta un riesgo competitivo real por la IA."
+      },
+      {
+        "tema": "Fondos indexados y ETFs",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Defiende que la indexación pasiva mediante fondos o ETFs de muy bajo coste es la opción idónea y más eficiente para la inmensa mayoría de los inversores."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Los modelos fundacionales puros de IA acabarán convirtiéndose en una commodity con retornos sobre capital nulos o muy bajos.",
+        "activo_o_variable": "Modelos fundacionales de IA (LLMs)",
+        "direccion": "baja",
+        "horizonte": "largo plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El crecimiento normalizado de ingresos anuales recurrentes (ARR) de Adobe para el ejercicio 2027 se situará en torno al 3% ajustado por semanas extra.",
+        "activo_o_variable": "ARR de Adobe",
+        "direccion": "lateral",
+        "horizonte": "2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "La serie de televisión de Harry Potter en HBO tiene el potencial de convertirse en la producción más vista de la historia y un imán masivo de suscriptores para Warner/Skydance.",
+        "activo_o_variable": "Serie Harry Potter / Suscriptores Warner Bros Discovery - Skydance",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Adobe reportó 26.642 millones de dólares de ingresos en el ejercicio fiscal 2026 (+12% reportado, +11% proforma) y un BPA GAAP de 24,52 dólares.",
+      "El ARR cerró en 28.100 millones de dólares (+9,5% interanual), pero la guía para 2027 apunta a un crecimiento de solo el 5% nominal (aproximadamente un 3% real normalizando semanas).",
+      "El margen bruto se redujo del 89,91% al 88,91%, y el margen EBIT cayó del 36,6% al 35,0%, lo que refleja presiones de costes e incapacidad de subir precios.",
+      "En grandes empresas, la tasa de retención neta es del 108%, con más de 1.800 clientes generando más de 1 millón de dólares anuales cada uno.",
+      "Una encuesta de Oppenheimer a 40 grandes corporaciones reveló que el 0% de los clientes finalizaba sus proyectos fuera del ecosistema de Adobe, a pesar de que el 43% iniciaba la generación en herramientas de terceros como Midjourney.",
+      "En el ejercicio 2026 la compañía destinó 8.840 millones de dólares (el 87% de su Free Cash Flow) a recomprar 34 millones de acciones (el 7% del capital flotante)."
+    ],
+    "riesgos_mencionados": [
+      "Pérdida definitiva del poder de fijación de precios ante ofertas agresivas y modelos de IA más económicos.",
+      "Canibalización de sus productos tradicionales de diseño por sus propias herramientas de IA o soluciones más baratas.",
+      "Deterioro de cuota de mercado en el segmento de autónomos y pymes frente a herramientas nativas en IA como Figma, Canva o Midjourney.",
+      "Incertidumbre directiva tras la salida de altos cargos clave (CEO, CFO y directores de producto) en menos de seis meses."
+    ],
+    "participantes": [
+      "Antonio LWS",
+      "Edgar Fernández Vidal"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
