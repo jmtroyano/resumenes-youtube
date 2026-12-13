@@ -1,0 +1,129 @@
+{
+  "video_id": "_02GBG7xiUk",
+  "url": "https://www.youtube.com/watch?v=_02GBG7xiUk",
+  "titulo": "El ESPECTACULAR Renacer de la BOLSA Española",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-12T19:00:00+00:00",
+  "fecha_resumen": "2026-12-13T06:00:27.276439+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El presentador y la analista invitada repasan la fortaleza y el renacer del IBEX 35 tras años de estancamiento. Destacan el sólido papel del sector bancario gracias a retornos elevados (ROE de 15-20%), baja morosidad y un entorno macroeconómico favorable. Además, analizan compañías clave como Repsol, Inditex e infraestructuras, concluyendo que la bolsa española está bien posicionada y protegida ante posibles riesgos tecnológicos o de disrupción de la inteligencia artificial.",
+    "ideas_clave": [
+      "La banca española cotiza a ratios precio/valor contable cercanos a 2x, pero sus fundamentales se mantienen fuertes con ROEs del 15% al 20% y morosidad muy baja.",
+      "Para la política monetaria del BCE, la analista proyecta dos subidas de tipos (diciembre y primer trimestre) en lugar de las tres que descuenta parte del mercado, debido a que la inflación subyacente no se ha desmadrado.",
+      "Se prevé un crecimiento de beneficios por acción (BPA) del 10% en Europa y del 18% en EE. UU., respaldando las valoraciones de la renta variable.",
+      "El PER del S&P 500 se ha moderado de 22x a 20x, lo que otorga mayor margen de seguridad a las bolsas a pesar de la volatilidad y la competencia de la renta fija al 4%.",
+      "Repsol se beneficiará de márgenes de refino persistentemente tensionados y posibles eventos de liquidez en su división de exploración y producción, pese al riesgo de sobreoferta en el crudo.",
+      "Inditex mantiene un liderazgo excepcional bajo Marta Ortega mediante innovación tecnológica y productos de mayor valor añadido.",
+      "La composición sectorial del IBEX 35 (banca, energía, infraestructuras y retail) lo convierte en un índice defensivo y resiliente ante posibles perturbaciones ligadas a la inteligencia artificial."
+    ],
+    "tesis_principal": "El IBEX 35 presenta fundamentales sólidos respaldados por el ciclo bancario, beneficios empresariales en crecimiento y un perfil sectorial tradicional que lo aísla favorablemente de las volatilidades vinculadas a la tecnología e inteligencia artificial.",
+    "temas": [
+      "Bolsa España",
+      "BCE y tipos de interés Europa",
+      "Bancos",
+      "Energía y petróleo",
+      "Resultados empresariales",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "IBEX 35",
+      "S&P 500",
+      "Repsol",
+      "Inditex",
+      "ACS",
+      "Ferrovial",
+      "Iberdrola",
+      "Indra",
+      "Petróleo Brent"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa España",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Consideran que el índice está bien posicionado sectorialmente y apoyado por buenos resultados empresariales y estabilidad macro."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Pese a valoraciones algo exigentes de 2x valor en libros, presentan ROEs del 15-20% y morosidad contenida."
+      },
+      {
+        "tema": "BCE y tipos de interés Europa",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Anticipan un enfoque prudente con dos subidas de tipos para controlar inflación sin dañar en exceso el crecimiento."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Prevé sobreoferta de crudo por aumento de oferta internacional, aunque el margen de refino continuará tensionado favoreciendo a Repsol."
+      },
+      {
+        "tema": "Resultados empresariales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.65,
+        "justificacion": "Proyectan crecimientos del BPA del 10% en Europa y 18% en EE. UU., sustentando la renta variable."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El BCE realizará dos subidas de tipos de interés (una en diciembre y otra en el primer trimestre) en lugar de las tres que descuenta el mercado",
+        "activo_o_variable": "BCE y tipos de interés Europa",
+        "direccion": "sube",
+        "horizonte": "primer trimestre",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Los beneficios por acción (BPA) crecerán un 10% en Europa y un 18% en Estados Unidos",
+        "activo_o_variable": "Resultados empresariales",
+        "direccion": "sube",
+        "horizonte": "un año",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El margen de refino se mantendrá tensionado en los próximos meses",
+        "activo_o_variable": "Energía y petróleo",
+        "direccion": "lateral",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Se prevé una sobreoferta en el mercado de petróleo Brent hacia finales de año",
+        "activo_o_variable": "Petróleo Brent",
+        "direccion": "baja",
+        "horizonte": "cuarto trimestre",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El sector bancario cotiza con ratios precio/valor contable en torno a 2x.",
+      "Los bancos españoles registran ROEs de entre el 15% y el 20%.",
+      "La inflación en España se situó en torno al 4,9% - 5%, mientras que los tipos de interés rondaban el 2 y pico por ciento.",
+      "El PER del S&P 500 se redujo de 22 a 20 veces.",
+      "Crecimiento proyectado de beneficios del 18% en EE. UU. y del 10% en Europa.",
+      "La renta fija ofrece una competencia atractiva con tipos en el entorno del 4%."
+    ],
+    "riesgos_mencionados": [
+      "Competencia de la renta fija con rentabilidades en torno al 4%",
+      "Volatilidad en los mercados bursátiles",
+      "Sobreoferta de petróleo proveniente de Canadá, Venezuela e Irán",
+      "Ralentización del crecimiento económico en Europa en comparación con Estados Unidos"
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

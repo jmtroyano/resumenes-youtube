@@ -1,0 +1,162 @@
+{
+  "video_id": "gq_7K6nyyCw",
+  "url": "https://www.youtube.com/watch?v=gq_7K6nyyCw",
+  "titulo": "El Nasdaq se Hunde por la Subida de Tipos",
+  "canal": "Los Locos de Wall Street",
+  "handle": "@locosdewallstreet",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-12T15:00:00+00:00",
+  "fecha_resumen": "2026-12-13T06:01:12.027182+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El mercado vivió una semana de fuertes caídas arrastrado por la postura restrictiva de la Reserva Federal y su previsión de nuevas subidas de tipos en 2027, lo que llevó el sentimiento al miedo extremo y desató críticas políticas y de economistas. La curva de tipos de los bonos se aplana y desconfía de la Fed, mientras el petróleo sufrió un desplome semanal superior al 6% y el sector de uranio ofrece una divergencia atractiva entre fundamentales y cotizaciones de mineras. En el ámbito corporativo tecnológico, Meta sube impulsada por su aplicación Muse, mientras Broadcom genera dudas sobre la visibilidad de la IA hacia 2029, Nvidia amenaza el modelo de negocio de las neoclouds y Adobe cae con fuerza tras unas guías de ingresos decepcionantes.",
+    "ideas_clave": [
+      "La Fed subió tipos 25 puntos básicos al rango 4,00%-4,25% y proyecta entre 2 y 3 subidas adicionales para 2027, provocando que el índice Fear & Greed caiga a 'miedo extremo' (24).",
+      "Analistas como James Thorne y Lyn Alden señalan que la Fed comete un error al ignorar los efectos base y la caída de la energía, mientras la curva de tipos (bono a 2 años al 4,75% frente a 10 años al 4,88%) descuenta que los tipos tendrán que bajar abruptamente.",
+      "El petróleo se hundió a final de semana (-6,88% Brent y -7,19% WTI), a pesar de que la AIE recortó la previsión de oferta para 2027 y redujo el superávit esperado a 2,5 millones de barriles diarios.",
+      "El sector del uranio muestra una clara oportunidad por divergencia de precios: el uranio a largo plazo ronda los 98,50-100 dólares por libra mientras las acciones mineras han caído un 40%, en un entorno con 440 reactores operativos y cerca de 80 en construcción.",
+      "Meta sube un 7,2% gracias a la adopción masiva de su aplicación Muse (510.000 descargas diarias según Morgan Stanley), mostrando un posicionamiento alcista en derivados.",
+      "Broadcom genera incertidumbre en el sector de semiconductores tras rebajarse las proyecciones de ingresos para 2029 por falta de visibilidad en el gasto de IA más allá de 2028.",
+      "Nvidia planea alquilar sus propios sistemas en lugar de limitarse a vender GPU, amenazando la rentabilidad y el modelo de las compañías neocloud y centros de datos (como IREN, Core Scientific o Applied Digital).",
+      "Adobe se desplomó un 6,41% semanal tras rebajar sus previsiones de ingresos para 2027 a un rango de 28.000-28.200 millones de dólares (frente a los 29.000 millones esperados), a pesar de sus agresivas recompras de acciones."
+    ],
+    "tesis_principal": "La insistencia hawkish de la Fed en mantener y subir tipos está castigando a las bolsas y al sector tecnológico, pero choca con la realidad macroeconómica del mercado de bonos y materias primas, abriendo oportunidades selectivas en valores con catalizadores propios (Meta), activos descorrelacionados con fuerte desbalance oferta-demanda (uranio) y valoraciones más atractivas en el S&P 500.",
+    "temas": [
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Bonos y renta fija",
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Energía y petróleo",
+      "Materias primas",
+      "Resultados empresariales",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq Composite",
+      "VIX",
+      "Petróleo Brent",
+      "Petróleo WTI",
+      "Bitcoin",
+      "Uranio",
+      "URNM ETF",
+      "Cameco (CCJ)",
+      "NexGen Energy (NXE)",
+      "Paladin Energy (PDN)",
+      "Bannerman Energy (BMN)",
+      "Kazatomprom (KAP)",
+      "Denison Mines (DNN)",
+      "Energy Fuels (UUUU)",
+      "Meta Platforms (META)",
+      "Broadcom (AVGO)",
+      "Nvidia (NVDA)",
+      "IREN (IREN)",
+      "Core Scientific (CORZ)",
+      "Applied Digital (APLD)",
+      "Nebius",
+      "Adobe (ADBE)",
+      "Alphabet (GOOGL)",
+      "Amazon (AMZN)",
+      "Alcoa (AA)",
+      "Boeing (BA)",
+      "Netflix (NFLX)",
+      "Occidental Petroleum (OXY)",
+      "Uber (UBER)"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.35,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "La Fed insiste en una postura dura con posibles 2-3 subidas en 2027, lo que el presentador y varios expertos consideran un potencial error de política monetaria."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "La curva de tipos se aplana reflejando que los inversores no creen que los tipos altos vayan a sostenerse a medio plazo."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Semana de caídas generalizadas en el S&P 500 y Nasdaq con entrada en zona de miedo extremo, aunque las valoraciones forward P/E empiezan a normalizarse."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Fuerte corrección semanal de más del 6% en el crudo debido a factores geopolíticos y cambios políticos en Oriente Medio."
+      },
+      {
+        "tema": "Materias primas",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.8,
+        "justificacion": "El uranio presenta unos fundamentales de déficit estructural histórico con una divergencia alcista enorme frente a las acciones de las mineras."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Comportamiento muy divergente entre el éxito de aplicaciones de consumo como Meta Muse y las dudas de valoración o disrupción en neoclouds y Broadcom."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "Falta de visibilidad sobre los ingresos en IA a partir de 2028 y recortes de estimaciones a largo plazo para firmas clave como Broadcom."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La Reserva Federal tendrá que bajar tipos abruptamente más adelante a medida que caiga la energía y la inflación se enfríe.",
+        "activo_o_variable": "Tipos de interés de la Fed",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El año 2027 puede ser un gran año para las acciones de uranio por el cierre de la brecha entre el precio de la libra y las cotizaciones mineras.",
+        "activo_o_variable": "Acciones del sector uranio",
+        "direccion": "sube",
+        "horizonte": "2027",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Las estimaciones de ingresos de Broadcom para el año fiscal 2029 sufrirán un recorte sustancial por menor visibilidad.",
+        "activo_o_variable": "Ingresos de Broadcom (AVGO)",
+        "direccion": "baja",
+        "horizonte": "2029",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "La Fed subió los tipos 25 pb situándolos en el rango 4,00%-4,25% y prevé tipos reales cerca del 3% para mayo de 2027 si sube dos veces más.",
+      "El índice S&P 500 cayó un 2,66% en la semana y el Nasdaq Composite un 1,39%, mientras el VIX subió un 3,38% hasta 23,25.",
+      "El ratio PER forward a 12 meses del S&P 500 se ha moderado a niveles de entre 16x y 17x.",
+      "El precio a largo plazo del uranio se mantiene en torno a 98,50-100 dólares por libra mientras que las acciones mineras acumulan caídas de más del 40%.",
+      "Existen 440 reactores nucleares en operación a nivel mundial y casi 80 en fase de construcción, con un déficit proyectado de 50 millones de libras de uranio en 2 años.",
+      "Las descargas de Muse (Meta) promedian 510.000 diarias en el último mes con una retención a 14 días del 50%.",
+      "Adobe reportó ingresos trimestrales de 6.870 millones de dólares (+11% interanual) pero rebajó las previsiones anuales de 2027 a 28.000-28.200 millones frente a los 29.020 millones previstos por el consenso."
+    ],
+    "riesgos_mencionados": [
+      "Error de política monetaria de la Reserva Federal al sobrerreaccionar y elevar tipos cuando los componentes inflacionarios de la energía ya se están enfriando.",
+      "Desaceleración brusca o recesión económica provocada por el endurecimiento excesivo del crédito.",
+      "Pérdida de tracción del trade de inteligencia artificial por falta de visibilidad en el retorno de inversión y demanda a partir de 2028-2029.",
+      "Desaparición o quiebra del modelo de negocio de las compañías proveedoras de servidores neocloud ante la integración vertical de Nvidia.",
+      "Inestabilidad geopolítica persistente en Oriente Medio y conflicto con Irán."
+    ],
+    "participantes": [
+      "Antonio Hidalgo (Antonio LWS)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

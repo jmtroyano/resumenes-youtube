@@ -667,7 +667,11 @@
   "_wLCJjSY5ys": "2026-12-11T23:45:15.870167+00:00",
   "_FybZdXZOKc": "2026-12-12T14:53:32.850869+00:00",
   "1mBENzuOLBo": "2026-12-12T14:55:48.777250+00:00",
-  "dWRM7M37LUw": "2026-12-12T14:56:53.783251+00:00"
+  "dWRM7M37LUw": "2026-12-12T14:56:53.783251+00:00",
+  "_02GBG7xiUk": "2026-12-13T06:00:28.677884+00:00",
+  "gq_7K6nyyCw": "2026-12-13T06:01:14.739770+00:00",
+  "b5IrEZuB_aE": "2026-12-13T06:01:14.741698+00:00",
+  "o3nWR4fNsEE": "2026-12-13T06:01:38.284161+00:00"
  },
  "cola": [
   {
@@ -831,16 +835,6 @@
    "en_cola_desde": "2026-12-08T18:39:11.472996+00:00"
   },
   {
-   "video_id": "o3nWR4fNsEE",
-   "titulo": "¿Techo precios memoria? - Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=o3nWR4fNsEE",
-   "publicado": "2026-12-09T11:58:57+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
-  },
-  {
    "video_id": "N65KwY4DMBk",
    "titulo": "Escenarios FED de hoy y posibles reacciones del mercado - Apertura Càrpatos",
    "url": "https://www.youtube.com/watch?v=N65KwY4DMBk",
@@ -849,16 +843,6 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 1,
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
-  },
-  {
-   "video_id": "b5IrEZuB_aE",
-   "titulo": "Posible cruce de la muerte en Nasdaq 100 spot - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=b5IrEZuB_aE",
-   "publicado": "2026-12-11T16:51:18+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-11T23:39:26.224972+00:00"
   }
  ],
  "fallidos": {

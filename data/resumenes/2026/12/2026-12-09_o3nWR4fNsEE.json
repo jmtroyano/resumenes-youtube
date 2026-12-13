@@ -1,0 +1,109 @@
+{
+  "video_id": "o3nWR4fNsEE",
+  "url": "https://www.youtube.com/watch?v=o3nWR4fNsEE",
+  "titulo": "¿Techo precios memoria? - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-09T11:58:57+00:00",
+  "fecha_resumen": "2026-12-13T06:01:36.953758+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza el pinchazo de la burbuja vinculada a la infraestructura y chips de inteligencia artificial, destacando la fuerte caída del sector de memorias y de las empresas de semiconductores frente al software. Además, revisa el impacto de las restricciones comerciales de EE. UU. hacia China sobre compañías como ASML. Por último, repasa la rotación hacia activos defensivos, los movimientos corporativos en Europa y la rebaja de previsiones de crecimiento para Francia.",
+    "ideas_clave": [
+      "El ETF de memorias (DRAM) acumula un desplome del 52,33% desde junio, confirmando el pinchazo de la burbuja de semiconductores de IA.",
+      "Los precios de la memoria NAND cayeron casi un 8% en noviembre, su primera bajada en dos años, y los analistas proyectan un techo cercano en los precios generales de la memoria.",
+      "La demanda de chips de IA se resiente por retrasos en inversiones, problemas de financiación de los neoclouds, trabas a centros de datos y restricciones de EE. UU. a exportaciones a Asia.",
+      "El ratio de semiconductores frente a software del S&P 500 se ha desplomado un 49% desde junio, reflejando una rotación hacia empresas que aplican IA y hacia sectores defensivos.",
+      "ASML sufre por las nuevas restricciones de exportación estadounidenses hacia China, las cuales podrían recortar hasta un 20% de sus ventas.",
+      "Francia ha rebajado con fuerza sus previsiones de crecimiento económico para 2026 (al +0,2% desde +0,5%) y 2027 (al +0,5% desde +1%)."
+    ],
+    "tesis_principal": "La burbuja de chips e infraestructuras de inteligencia artificial ha estallado, provocando un desplome en los valores de semiconductores y memoria, mientras el mercado rota hacia el software y sectores defensivos.",
+    "temas": [
+      "Semiconductores",
+      "Tecnología e inteligencia artificial",
+      "Valoración de mercado y burbujas",
+      "Bolsa Europa",
+      "Aranceles y comercio",
+      "Dólar y divisas",
+      "Crecimiento y recesión"
+    ],
+    "activos_mencionados": [
+      "Roundhill Memory ETF (DRAM)",
+      "ASML",
+      "Nvidia",
+      "Volkswagen",
+      "TUI",
+      "Walmart",
+      "Costco",
+      "S&P 500",
+      "USD/JPY"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.45,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Cárpatos considera estallada la burbuja del sector, con caídas superiores al 50% en memorias y debilidad en los precios de los chips."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Aunque el hardware sufre, el capital rota positivamente hacia el software y empresas que aplican la IA."
+      },
+      {
+        "tema": "Crecimiento y recesión",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Francia ha reducido notablemente sus previsiones de crecimiento económico para 2026 y 2027."
+      },
+      {
+        "tema": "Aranceles y comercio",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Las restricciones comerciales de EE. UU. hacia China dañan de lleno a gigantes como ASML."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Los precios de la memoria en general van a tocar máximos en los próximos meses antes de corregir por menor demanda.",
+        "activo_o_variable": "Precios de la memoria RAM/NAND",
+        "direccion": "lateral",
+        "horizonte": "próximos meses",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Una Reserva Federal más dura podría disparar el dólar contra el yen y forzar una intervención del Banco Central de Japón en pocas horas o días.",
+        "activo_o_variable": "USD/JPY e intervención del Banco de Japón",
+        "direccion": "sube",
+        "horizonte": "horas o días",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El ETF DRAM acumula una caída del 52,33% en 119 sesiones desde junio.",
+      "El ratio semiconductores frente a software del S&P 500 ha caído un 49% desde máximos.",
+      "Los precios de la memoria NAND cayeron cerca de un 8% en noviembre, primer descenso en dos años.",
+      "Las nuevas trabas a la exportación de chips a China amenazan hasta el 20% de las ventas de ASML.",
+      "Walmart cotiza a un PER de 40x y Costco a 42x frente al PER estimado de 11x de Nvidia.",
+      "Francia recorta su previsión de crecimiento de 2026 de +0,5% a +0,2% y de 2027 de +1% a +0,5%."
+    ],
+    "riesgos_mencionados": [
+      "Restricciones regulatorias y comerciales de EE. UU. a las exportaciones tecnológicas hacia Asia.",
+      "Dificultades financieras en compañías neocloud y retraso en inversiones corporativas en IA.",
+      "Oposición política a la construcción y consumo energético de nuevos centros de datos.",
+      "Riesgo de intervención en el mercado de divisas por parte del Banco de Japón si el yen se debilita en exceso."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
