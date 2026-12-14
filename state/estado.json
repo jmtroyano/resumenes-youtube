@@ -675,29 +675,14 @@
   "0JEnP2r0PNM": "2026-12-13T21:49:50.808366+00:00",
   "08SUKs0rL3A": "2026-12-13T21:50:31.462097+00:00",
   "lLLBkOlq_s8": "2026-12-13T21:51:44.701692+00:00",
-  "LTDRYYFj4iQ": "2026-12-13T21:52:33.551511+00:00"
+  "LTDRYYFj4iQ": "2026-12-13T21:52:33.551511+00:00",
+  "vBf5ZiVar3I": "2026-12-14T14:20:21.061295+00:00",
+  "63rryzrZ-cc": "2026-12-14T14:20:21.061295+00:00",
+  "yT3r68M1Mvw": "2026-12-14T14:23:11.820878+00:00",
+  "J2Fn-MJe_PA": "2026-12-14T14:26:39.923894+00:00",
+  "GL1rdelkBhM": "2026-12-14T14:33:17.860818+00:00"
  },
  "cola": [
-  {
-   "video_id": "vBf5ZiVar3I",
-   "titulo": "Inversión inmobiliaria. Debate con Diego Bestard de Urbanitae.",
-   "url": "https://www.youtube.com/watch?v=vBf5ZiVar3I",
-   "publicado": "2026-11-23T11:32:27+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-11-23T12:58:24.014753+00:00"
-  },
-  {
-   "video_id": "63rryzrZ-cc",
-   "titulo": "Rebote, pero sin garantías - Apertura Cárpatos",
-   "url": "https://www.youtube.com/watch?v=63rryzrZ-cc",
-   "publicado": "2026-11-23T08:11:30+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-11-23T12:58:24.014753+00:00"
-  },
   {
    "video_id": "V1gZ-Q1WpLQ",
    "titulo": "Mayor actividad de cortos desde abril 2025 - Media sesión Cárpatos",
@@ -849,14 +834,24 @@
    "en_cola_desde": "2026-12-09T21:13:11.906780+00:00"
   },
   {
-   "video_id": "GL1rdelkBhM",
-   "titulo": "Cómo Valorar ACCIONES de BANCOS: Una MASTERCLASS de Análisis Fundamental",
-   "url": "https://www.youtube.com/watch?v=GL1rdelkBhM",
-   "publicado": "2026-12-13T16:00:23+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "video_id": "T4GQPTJp1vU",
+   "titulo": "Pauta estacional favorable en SP500 - Media sesión Cárpatos",
+   "url": "https://www.youtube.com/watch?v=T4GQPTJp1vU",
+   "publicado": "2026-12-14T12:32:16+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-14T14:20:21.061295+00:00"
+  },
+  {
+   "video_id": "TrfKvj0042c",
+   "titulo": "Pauta estacional en Nasdaq negativa - Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=TrfKvj0042c",
+   "publicado": "2026-12-14T07:55:54+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
-   "en_cola_desde": "2026-12-13T21:48:39.102511+00:00"
+   "en_cola_desde": "2026-12-14T14:20:21.061295+00:00"
   }
  ],
  "fallidos": {

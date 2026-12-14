@@ -1,0 +1,81 @@
+{
+  "video_id": "GL1rdelkBhM",
+  "url": "https://www.youtube.com/watch?v=GL1rdelkBhM",
+  "titulo": "Cómo Valorar ACCIONES de BANCOS: Una MASTERCLASS de Análisis Fundamental",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-13T16:00:23+00:00",
+  "fecha_resumen": "2026-12-14T14:33:16.303020+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "La analista Sara Herrando explica cómo evaluar y valorar entidades bancarias mediante análisis fundamental, descartando el descuento de flujos de caja y priorizando el descuento de dividendos y múltiplos como precio sobre valor contable tangible. Destaca la importancia de segmentar los bancos según su modelo de negocio (retail, banca de inversión o banca privada) y la relevancia de vigilar el entorno macroeconómico. Asimismo, detalla ratios clave como la morosidad, la eficiencia (cost-to-income) y el ROTE, señalando que, a pesar del fuerte rally bursátil del sector, las valoraciones actuales de la banca no resultan alarmantes.",
+    "ideas_clave": [
+      "El descuento de flujos de caja libre no se aplica a los bancos; en su lugar, se emplea el modelo de descuento de dividendos o la comparación de múltiplos específicos.",
+      "El múltiplo de referencia principal en el sector bancario es el precio sobre valor contable tangible (P/TBV) en lugar del PER o EV/EBITDA.",
+      "Es crucial segmentar los bancos por tipo de negocio (comercial/retail, banca de inversión o banca privada) y comparar únicamente entidades con modelos similares.",
+      "Los bancos comerciales o retail se benefician notablemente de las subidas de tipos de interés gracias al reprecio de sus carteras hipotecarias.",
+      "Ratios fundamentales a vigilar: morosidad (actualmente en torno al 2% en España), ratio de eficiencia o cost-to-income (costes operativos sobre ingresos, usualmente entre el 40% y 50%) y el ROTE (rentabilidad sobre capital tangible).",
+      "La prolongada infravaloración histórica del sector bancario se debió al entorno anómalo de tipos de interés al 0% o negativos y a la desconfianza persistente tras la crisis financiera de 2008.",
+      "Tener un sistema bancario solvente es crítico para la financiación empresarial en Europa, donde la dependencia del crédito bancario es mayor que en EE. UU."
+    ],
+    "tesis_principal": "Para valorar adecuadamente un banco es imprescindible diferenciar su modelo de negocio y analizar métricas específicas como el descuento de dividendos, el ratio precio/valor contable, la morosidad, la eficiencia y el ROTE, en un entorno donde las valoraciones bancarias han mejorado pero siguen sin ser excesivas.",
+    "temas": [
+      "Bancos",
+      "BCE y tipos de interés Europa",
+      "Bolsa España",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "Banco Santander",
+      "Banco Sabadell",
+      "CaixaBank",
+      "BNP Paribas",
+      "UBS",
+      "Bankinter"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.2,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bancos",
+        "sentimiento": "neutral",
+        "puntuacion": 0.2,
+        "justificacion": "Considera que la banca europea y española está sólida y que sus valoraciones actuales no asustan a pesar de las fuertes subidas recientes."
+      },
+      {
+        "tema": "BCE y tipos de interés Europa",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Los tipos de interés normalizados benefician al margen de intermediación bancaria frente al periodo anómalo de tipos cero o negativos."
+      },
+      {
+        "tema": "Bolsa España",
+        "sentimiento": "neutral",
+        "puntuacion": 0.2,
+        "justificacion": "Destaca la fortaleza de las entidades españolas con ratios de morosidad controlados y buen posicionamiento comercial."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "En el sector bancario no existe el flujo de caja operativo comparable al de una empresa industrial; se descuentan dividendos futuros proyectados.",
+      "La ratio de morosidad en la banca española se sitúa actualmente en torno al 2% y algo, niveles históricamente bajos según el Banco de España.",
+      "La ratio de eficiencia (cost-to-income) mide los costes operativos frente a los ingresos, situándose habitualmente en bancos eficientes entre el 40% y el 50%.",
+      "Existe una correlación directa entre el ROTE (Return on Tangible Equity) y el múltiplo precio sobre valor en libros que el mercado está dispuesto a pagar.",
+      "Europa mantiene una alta dependencia de la banca comercial para la financiación del tejido productivo en contraste con EE. UU., donde las empresas acuden de forma más directa a los mercados de capitales."
+    ],
+    "riesgos_mencionados": [
+      "Aumento potencial del ratio de mora e impagos si la situación macroeconómica empeora.",
+      "Riesgo regulatorio y elevadas exigencias de provisiones de capital que limitan el beneficio neto bancario.",
+      "Sensibilidad de los márgenes si los tipos de interés descienden de nuevo abruptamente."
+    ],
+    "participantes": [
+      "Sara Herrando"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
