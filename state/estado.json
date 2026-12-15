@@ -680,19 +680,10 @@
   "63rryzrZ-cc": "2026-12-14T14:20:21.061295+00:00",
   "yT3r68M1Mvw": "2026-12-14T14:23:11.820878+00:00",
   "J2Fn-MJe_PA": "2026-12-14T14:26:39.923894+00:00",
-  "GL1rdelkBhM": "2026-12-14T14:33:17.860818+00:00"
+  "GL1rdelkBhM": "2026-12-14T14:33:17.860818+00:00",
+  "V1gZ-Q1WpLQ": "2026-12-15T12:02:32.561555+00:00"
  },
  "cola": [
-  {
-   "video_id": "V1gZ-Q1WpLQ",
-   "titulo": "Mayor actividad de cortos desde abril 2025 - Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=V1gZ-Q1WpLQ",
-   "publicado": "2026-11-23T13:33:47+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
-   "en_cola_desde": "2026-11-24T02:16:01.084006+00:00"
-  },
   {
    "video_id": "tO-EYXhtmMA",
    "titulo": "¿Manda Huang  o el gobierno en Nvidia? -  Media sesión Cárpatos",
@@ -840,7 +831,7 @@
    "publicado": "2026-12-14T12:32:16+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
+   "intentos": 2,
    "en_cola_desde": "2026-12-14T14:20:21.061295+00:00"
   },
   {
@@ -852,6 +843,26 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-14T14:20:21.061295+00:00"
+  },
+  {
+   "video_id": "C-dUWGS5pCQ",
+   "titulo": "¿Manos fuertes no quieren que suba bolsa demasiado? -  Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=C-dUWGS5pCQ",
+   "publicado": "2026-12-15T08:23:30+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-15T12:02:32.561555+00:00"
+  },
+  {
+   "video_id": "HzJBSQ7CRV4",
+   "titulo": "Anthropic abre mañana ventana de venta - Cierre Cárpatos",
+   "url": "https://www.youtube.com/watch?v=HzJBSQ7CRV4",
+   "publicado": "2026-12-14T16:46:05+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-15T12:02:32.561555+00:00"
   }
  ],
  "fallidos": {
@@ -917,7 +928,8 @@
   "QVWK2-HbWbI": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
   "RBDYzsKukho": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "SRJ6oplIrSE": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-  "pa66o9E2nkc": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  "pa66o9E2nkc": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
+  "NDdYz3a6NjI": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
  },
  "aviso_config": null
 }
