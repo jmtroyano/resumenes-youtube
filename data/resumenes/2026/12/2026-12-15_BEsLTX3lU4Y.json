@@ -1,0 +1,104 @@
+{
+  "video_id": "BEsLTX3lU4Y",
+  "url": "https://www.youtube.com/watch?v=BEsLTX3lU4Y",
+  "titulo": "BITCOIN: El Problema que Está Frenando al Mercado",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-15T18:00:00+00:00",
+  "fecha_resumen": "2026-12-16T17:33:44.071531+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Jorge Soriano y Luis Miguel Ortiz analizan la escasez crítica de liquidez en el mercado de criptomonedas y stablecoins. Explican cómo la subida de tipos de interés de la renta fija y el apetito por la inteligencia artificial están drenando el capital disponible para activos de riesgo. A pesar de este entorno complejo, coinciden en que el mercado podría estar cerca del suelo del ciclo y destacan una preferencia creciente de los inversores por acumular Bitcoin a largo plazo.",
+    "ideas_clave": [
+      "La liquidez en el ecosistema cripto y de stablecoins está en niveles muy bajos, lo que obliga a plataformas como Criptan a ajustar a la baja los rendimientos ofrecidos en sus cuentas remuneradas.",
+      "Criptan aplica un algoritmo de gestión de riesgos con más de 200-300 variables antes de autorizar cualquier vía de rendimiento, priorizando la solvencia y la liquidez ante retiradas de clientes.",
+      "El comportamiento de los usuarios ha cambiado hacia 'full Bitcoin': se ha reducido el interés por stablecoins y altcoins como USDC o Ether, canalizando casi todo el capital a BTC.",
+      "Mientras los grandes exchanges perdieron entre un 15% y un 20% de sus reservas de Bitcoin en el último año, Criptan duplicó su volumen custodiado.",
+      "La tesis de Jorge Soriano es que en el futuro los inversores no venderán sus Bitcoin, sino que los pignorarán o utilizarán como colateral para obtener préstamos sin tributar por plusvalías ni perder exposición.",
+      "Los tipos de interés elevados en la deuda soberana (bonos a 10 años al 4%-5%) actúan como aspiradoras mundiales de liquidez, perjudicando a todos los activos de riesgo.",
+      "Factores geopolíticos y energéticos, junto con la absorción masiva de capital por parte del sector de la IA, añaden tensión macroeconómica que dificulta una subida vertical en este ciclo."
+    ],
+    "tesis_principal": "El mercado cripto sufre una grave sequía de liquidez condicionada por el entorno macroeconómico y los altos tipos de interés, pero la acumulación institucional y minorista en Bitcoin sugiere que el mercado está en o cerca del suelo del ciclo, abriendo el camino hacia modelos de crédito y pignoración de activos en vez de su venta.",
+    "temas": [
+      "Criptomonedas",
+      "Liquidez y crédito",
+      "Bonos y renta fija",
+      "Fed y tipos de interés EE. UU.",
+      "Geopolítica",
+      "Tecnología e inteligencia artificial"
+    ],
+    "activos_mencionados": [
+      "Bitcoin",
+      "Ethereum",
+      "USDC",
+      "Bono a 10 años de EE. UU.",
+      "Oro"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.1,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.45,
+        "justificacion": "Consideran que el mercado se encuentra en o muy próximo al suelo de ciclo y que la acumulación en Bitcoin es fuerte y con visión de largo plazo."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.75,
+        "justificacion": "Ambos coinciden en que la liquidez está completamente cortada tanto en el sector cripto como a nivel global por los tipos altos y las tensiones del mercado."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Señalan que rentabilidades del 4%-5% en bonos gubernamentales atraen gran parte del flujo de capital mundial compitiendo contra activos de riesgo."
+      },
+      {
+        "tema": "Geopolítica",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Destacan el impacto negativo de los conflictos bélicos, especialmente las tensiones con Irán y en Oriente Medio, que encarecen la energía e impulsan la inflación."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La gente no va a vender sus Bitcoin el día de mañana, sino que los pignorará o usará como colateral para apalancarse y obtener liquidez.",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "no aplica",
+        "horizonte": "largo plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El mercado cripto está en o muy cerca del suelo del ciclo actual.",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El bono a 10 años de Estados Unidos rindiendo en el entorno del 4% al 5% absorbe la liquidez disponible de activos alternativos.",
+      "Criptan duplicó el volumen de Bitcoin bajo custodia durante el último año, en contraste con caídas de entre el 15% y el 20% en las reservas de los principales exchanges mundiales.",
+      "El algoritmo de scoring de riesgo interno de Criptan evalúa entre 200 y 300 preguntas/variables para aprobar contrapartes o productos de rendimiento.",
+      "Las caídas de este ciclo se sitúan en torno al 50%-55% desde máximos, una corrección más escalonada que las pérdidas del 70%-80% registradas en ciclos históricos anteriores."
+    ],
+    "riesgos_mencionados": [
+      "Falta persistente de liquidez en el sistema financiero global por la política monetaria restrictiva de la Reserva Federal.",
+      "Tensiones inflacionarias derivadas de costes de la energía y presiones geopolíticas (conflictos internacionales, especialmente en torno a Irán).",
+      "Drenaje de liquidez hacia centros de datos e infraestructuras de inteligencia artificial en detrimento de otros sectores.",
+      "Riesgo de contraparte o insolvencia en plataformas cripto que ofrezcan rentabilidades artificialmente infladas por encima de las condiciones reales del mercado."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "Jorge Soriano"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

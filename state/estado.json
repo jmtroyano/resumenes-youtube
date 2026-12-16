@@ -684,7 +684,10 @@
   "V1gZ-Q1WpLQ": "2026-12-15T12:02:32.561555+00:00",
   "tO-EYXhtmMA": "2026-12-16T05:59:06.088314+00:00",
   "5hfQ83wCR_8": "2026-12-16T05:59:06.088314+00:00",
-  "bOlvftBVuyo": "2026-12-16T05:59:06.088314+00:00"
+  "bOlvftBVuyo": "2026-12-16T05:59:06.088314+00:00",
+  "J2AqL5NvmeU": "2026-12-16T17:22:26.163841+00:00",
+  "axgNr2jTMzE": "2026-12-16T17:23:55.017091+00:00",
+  "BEsLTX3lU4Y": "2026-12-16T17:33:45.513002+00:00"
  },
  "cola": [
   {
@@ -838,16 +841,6 @@
    "en_cola_desde": "2026-12-15T12:02:32.561555+00:00"
   },
   {
-   "video_id": "BEsLTX3lU4Y",
-   "titulo": "BITCOIN: El Problema que Está Frenando al Mercado",
-   "url": "https://www.youtube.com/watch?v=BEsLTX3lU4Y",
-   "publicado": "2026-12-15T18:00:00+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
-  },
-  {
    "video_id": "2ymLlryy9u8",
    "titulo": "¿Qué Pasaría si se ROMPE la Criptografía?",
    "url": "https://www.youtube.com/watch?v=2ymLlryy9u8",
@@ -886,6 +879,26 @@
    "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
    "intentos": 1,
    "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
+  },
+  {
+   "video_id": "g3pMmvjM-c8",
+   "titulo": "Cruce de la muerte poco temible - Media sesión - Cárpatos",
+   "url": "https://www.youtube.com/watch?v=g3pMmvjM-c8",
+   "publicado": "2026-12-16T12:20:28+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-16T17:20:22.803416+00:00"
+  },
+  {
+   "video_id": "EkcUZGDEOTE",
+   "titulo": "Nvidia -  Lehman Trump peligro de situación similar - Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=EkcUZGDEOTE",
+   "publicado": "2026-12-16T08:25:16+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-16T17:20:22.803416+00:00"
   }
  ],
  "fallidos": {
