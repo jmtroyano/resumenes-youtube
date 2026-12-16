@@ -681,39 +681,12 @@
   "yT3r68M1Mvw": "2026-12-14T14:23:11.820878+00:00",
   "J2Fn-MJe_PA": "2026-12-14T14:26:39.923894+00:00",
   "GL1rdelkBhM": "2026-12-14T14:33:17.860818+00:00",
-  "V1gZ-Q1WpLQ": "2026-12-15T12:02:32.561555+00:00"
+  "V1gZ-Q1WpLQ": "2026-12-15T12:02:32.561555+00:00",
+  "tO-EYXhtmMA": "2026-12-16T05:59:06.088314+00:00",
+  "5hfQ83wCR_8": "2026-12-16T05:59:06.088314+00:00",
+  "bOlvftBVuyo": "2026-12-16T05:59:06.088314+00:00"
  },
  "cola": [
-  {
-   "video_id": "tO-EYXhtmMA",
-   "titulo": "¿Manda Huang  o el gobierno en Nvidia? -  Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=tO-EYXhtmMA",
-   "publicado": "2026-11-24T12:25:17+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-11-24T13:51:03.381217+00:00"
-  },
-  {
-   "video_id": "5hfQ83wCR_8",
-   "titulo": "Inversor dudoso sin FOMO aún, el oro sirve de cajero -   Apertura Cárpatos",
-   "url": "https://www.youtube.com/watch?v=5hfQ83wCR_8",
-   "publicado": "2026-11-24T08:13:04+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-11-24T13:51:03.381217+00:00"
-  },
-  {
-   "video_id": "bOlvftBVuyo",
-   "titulo": "Como detectar fin de inestabilidad probable -  Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=bOlvftBVuyo",
-   "publicado": "2026-11-24T16:14:08+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-11-24T23:55:45.252390+00:00"
-  },
   {
    "video_id": "C8iLEJFmhiw",
    "titulo": "Nasdaq pierde todo lo ganado el día del rebote - Media sesión Cárpatos",
@@ -863,6 +836,56 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 1,
    "en_cola_desde": "2026-12-15T12:02:32.561555+00:00"
+  },
+  {
+   "video_id": "BEsLTX3lU4Y",
+   "titulo": "BITCOIN: El Problema que Está Frenando al Mercado",
+   "url": "https://www.youtube.com/watch?v=BEsLTX3lU4Y",
+   "publicado": "2026-12-15T18:00:00+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
+  },
+  {
+   "video_id": "2ymLlryy9u8",
+   "titulo": "¿Qué Pasaría si se ROMPE la Criptografía?",
+   "url": "https://www.youtube.com/watch?v=2ymLlryy9u8",
+   "publicado": "2026-12-15T18:00:00+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
+  },
+  {
+   "video_id": "7SQJvHD3ibs",
+   "titulo": "Nvidia en soporte mayor de largo - Cierre Cárpatos",
+   "url": "https://www.youtube.com/watch?v=7SQJvHD3ibs",
+   "publicado": "2026-12-15T17:00:00+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
+  },
+  {
+   "video_id": "MNT-cx6_Y7E",
+   "titulo": "Muy poca caja en fondos para entrar en bolsa - Media sesión Cárpatos",
+   "url": "https://www.youtube.com/watch?v=MNT-cx6_Y7E",
+   "publicado": "2026-12-15T14:00:00+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
+  },
+  {
+   "video_id": "GERJHsABWYg",
+   "titulo": "Bitcoin: Se Acabó la Paciencia. José Luis Cava",
+   "url": "https://www.youtube.com/watch?v=GERJHsABWYg",
+   "publicado": "2026-12-15T13:00:00+00:00",
+   "canal": "José Luis Cava (Bolsacava)",
+   "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
   }
  ],
  "fallidos": {
