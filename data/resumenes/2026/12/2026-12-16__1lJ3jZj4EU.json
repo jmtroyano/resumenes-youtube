@@ -1,0 +1,82 @@
+{
+  "video_id": "_1lJ3jZj4EU",
+  "url": "https://www.youtube.com/watch?v=_1lJ3jZj4EU",
+  "titulo": "Como el 0.01% Invierte en Acciones De Forma Más Rentable Que Nadie",
+  "canal": "Los Locos de Wall Street",
+  "handle": "@locosdewallstreet",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-16T19:00:34+00:00",
+  "fecha_resumen": "2026-12-17T00:14:42.071847+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El presentador Antonio repasa las lecciones clave aprendidas de ocho inversores que han marcado su evolución profesional. A través de figuras como Paramés, Buffett, Ackman o Taleb, contrasta enfoques que van desde el value investing clásico hasta el uso de opciones y análisis técnico. El mensaje central defiende construir un estilo propio, combinando el análisis fundamental de calidad y la gestión de riesgos.",
+    "ideas_clave": [
+      "Francisco García Paramés le enseñó a analizar primero el modelo de negocio y no solo los gráficos de cotización para saber si el precio es adecuado.",
+      "Edgar Fernández enfatiza exigir un margen de seguridad amplio (busca opciones que apunten a un 25% anual de retorno potencial) y plantearse si comprarías el negocio fuera de bolsa.",
+      "Albert Millán aporta la necesidad de diversificar riesgos temáticos correlacionados (como una caída del petróleo afectando a toda la cadena de valor) y mantener flexibilidad para rectificar tesis.",
+      "Warren Buffett evolucionó del modelo de 'colillas' baratas (Berkshire textil) a comprar negocios extraordinarios con retornos sobre capital reinvertible (See's Candies, Apple).",
+      "Bill Ackman demuestra el uso de herramientas derivadas como CDS para cobertura en caídas de mercado y LEAPs (opciones de compra a largo plazo) en valores como Alphabet, Microsoft o Nike para liberar capital.",
+      "Emérito Quintana prioriza la calidad del equipo directivo ('indexarse a la persona', como Zuckerberg) y una visión a décadas con paciencia extrema frente al ruido diario.",
+      "Nassim Taleb aplica la estrategia Barbell (80-90% en activos muy seguros y 10-20% en apuestas asimétricas picantes), limitando las pérdidas máximas.",
+      "Javier Romero ilustra la importancia de la microestructura y el análisis técnico: las órdenes stop-loss no garantizan el precio de salida si el mercado abre con hueco a la baja."
+    ],
+    "tesis_principal": "El inversor integral no debe ser dogmático: debe combinar el análisis fundamental profundo del negocio, un amplio margen de seguridad, visión a largo plazo y gestión activa del riesgo mediante instrumentos como opciones o análisis técnico.",
+    "temas": [
+      "Value investing",
+      "Análisis técnico",
+      "Resultados empresariales",
+      "Valoración de mercado y burbujas",
+      "Finanzas personales"
+    ],
+    "activos_mencionados": [
+      "Berkshire Hathaway",
+      "Apple",
+      "See's Candies",
+      "Tesla",
+      "Netflix",
+      "Alphabet",
+      "Microsoft",
+      "Nike",
+      "AST SpaceMobile",
+      "SpaceX",
+      "Brookfield",
+      "Meta"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Value investing",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se analizan los méritos y límites de la inversión en valor tradicional frente a modelos de calidad y crecimiento."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Reconoce su utilidad para gestionar puntos de entrada, salida y riesgos de ejecución, sin depender exclusivamente de él."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "See's Candies fue adquirida en 1972 por 25 millones de dólares cuando ganaba menos de 5 millones antes de impuestos y necesitaba 8 millones de capital operativo.",
+      "En 2007, See's Candies generaba 82 millones antes de impuestos requiriendo solo 40 millones de capital operativo (beneficio multiplicado por 16 frente a 5 veces de capital).",
+      "Pershing Square (Bill Ackman) pagó 27 millones de dólares en primas por coberturas de índices de crédito y obtuvo 2.700 millones de beneficios durante el desplome de marzo de 2020."
+    ],
+    "riesgos_mencionados": [
+      "Gaps de apertura que ejecutan órdenes de venta muy por debajo del stop loss planeado.",
+      "Concentración de ingresos en un único cliente en empresas aparentemente estables con dividendo.",
+      "El coste recurrente de pagar primas por coberturas que no llegan a ejecutarse.",
+      "Depender de estimaciones a muy largo plazo en modelos DCF sustentados en el valor terminal sin visibilidad real."
+    ],
+    "participantes": [
+      "Antonio (Los Locos de Wall Street)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

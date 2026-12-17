@@ -1,0 +1,83 @@
+{
+  "video_id": "MxBZAOTaQYQ",
+  "url": "https://www.youtube.com/watch?v=MxBZAOTaQYQ",
+  "titulo": "Así Podría Cambiar la INTELIGENCIA ARTIFICIAL los Mercados Financieros",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-16T19:00:02+00:00",
+  "fecha_resumen": "2026-12-17T00:16:21.328033+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Jorge Soriano y Luis Miguel Ortiz analizan el impacto transformador de la inteligencia artificial y los agentes autónomos en la sociedad y los mercados financieros durante la próxima década. Soriano defiende que Bitcoin es uno de los activos mejor preparados para adaptarse a estos cambios disruptivos y anticipa mercados mucho más eficientes gracias al acceso generalizado a la IA. Ortiz, por su parte, destaca la necesidad de proteger las carteras ante la llegada de la superinteligencia y discrepa sobre una hipotética desaparición del dinero o la eliminación total de ineficiencias en los mercados.",
+    "ideas_clave": [
+      "Jorge Soriano sostiene que el mundo experimentará una transformación drástica en 10 años y ve a Bitcoin como el activo con mayor capacidad de adaptación a estos cambios.",
+      "Se anticipa un ecosistema donde agentes de IA negociarán y operarán directamente entre sí en plataformas e intermediarios financieros.",
+      "La regulación europea de la IA impone fuertes barreras y limitaciones para evitar que los asistentes automatizados ofrezcan asesoramiento financiero directo sin salvaguardas.",
+      "Soriano prevé que en 1 a 5 años los inversores tendrán acceso a herramientas de IA comparables al mejor inversor de la historia, lo que comprimirá y reducirá las ineficiencias de mercado.",
+      "Luis Miguel Ortiz discrepa sobre la eficiencia perfecta de los mercados, argumentando que siempre existirán ineficiencias para permitir la formación de precios y retornos.",
+      "Ortiz descarta la tesis de Elon Musk de que el dinero perderá su valor, defendiendo que el dinero persistirá como instrumento de estatus y diferenciación social, al tiempo que prepara su cartera para el surgimiento de la superinteligencia artificial."
+    ],
+    "tesis_principal": "La acelerada adopción de la inteligencia artificial y agentes autónomos transformará la operativa y eficiencia de los mercados financieros, consolidando a Bitcoin y a la hiperpersonalización humana como elementos clave de adaptación ante este cambio tecnológico.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Criptomonedas"
+    ],
+    "activos_mencionados": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.1,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Ambos coinciden en el avance exponencial e irreversible de la IA y los agentes inteligentes en las finanzas y la sociedad."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Jorge Soriano considera que Bitcoin es el activo idóneo para adaptarse al nuevo paradigma de cambios rápidos e incertidumbre."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "En un plazo de uno a cinco años existirá un asistente de IA accesible mediante voz o mensaje con la capacidad analítica del mejor inversor de todos los tiempos.",
+        "activo_o_variable": "Asistentes de IA para inversión",
+        "direccion": "sube",
+        "horizonte": "1 a 5 años",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Los mercados financieros aumentarán su nivel de eficiencia debido a la generalización del acceso a herramientas de IA en tiempo real.",
+        "activo_o_variable": "Eficiencia de los mercados financieros",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Criptan ha desarrollado y probado agentes tipo Claude con barandillas éticas y de cumplimiento regulatorio para evitar dar asesoramiento financiero no autorizado.",
+      "La directiva y regulación de IA de la Unión Europea impone limitaciones estrictas a la interacción autónoma y a la ejecución de órdenes financieras sin supervisión.",
+      "En teoría económica, un mercado perfectamente eficiente eliminaría los incentivos y márgenes de la gestión activa, por lo que las ineficiencias se resolverán a mayor velocidad pero seguirán existiendo."
+    ],
+    "riesgos_mencionados": [
+      "Brecha social y económica severa entre las personas que se adapten al cambio tecnológico de la IA y las que queden rezagadas.",
+      "Riesgos existenciales y de disrupción sistémica derivados de la superinteligencia recursiva y la automejora de máquinas.",
+      "Fricciones regulatorias severas en Europa que podrían ralentizar o prohibir la adopción competitiva de agentes autónomos frente a otras regiones.",
+      "Alucinaciones y fallos de modelos de lenguaje en contextos operativos de inversión si no se acotan mediante un marco operativo estricto."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "Jorge Soriano"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

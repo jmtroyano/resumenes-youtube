@@ -1,0 +1,139 @@
+{
+  "video_id": "8xF2nIsfZEU",
+  "url": "https://www.youtube.com/watch?v=8xF2nIsfZEU",
+  "titulo": "Rebotes fallidos ¿Qué pasa después históricamente? -  Cárpatos Cierre",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-16T17:27:04+00:00",
+  "fecha_resumen": "2026-12-17T00:16:50.650487+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza las implicaciones técnicas de la pérdida de mínimos en el S&P 500 tras un rebote fallido, apoyándose en un estudio de Pictet que sugiere caídas adicionales durante los próximos tres meses. Paralelamente, destaca la advertencia de Michelle Bowman de la Fed sobre los riesgos financieros y estructuras complejas opacas en torno al auge de la inteligencia artificial. A ello se suman datos macroeconómicos débiles en EE. UU. (desplome de los PMI y mínima confianza de constructoras) y un deterioro palpable del mercado interno que desmiente la aparente calma de los índices.",
+    "ideas_clave": [
+      "Un estudio histórico de Pictet desde 1955 muestra que cuando el S&P 500 corrige más de un 10%, rebota al menos la mitad y vuelve a perder más de medio rebote, continúa cayendo en promedio durante 90 sesiones (3 meses), siendo el peor tramo entre las sesiones 25 y 35 (con un 90% de casos negativos).",
+      "Michelle Bowman (responsable de supervisión bancaria de la Fed) advirtió severamente sobre la financiación de la inteligencia artificial, señalando obligaciones fuera de balance y financiación circular que recuerdan a la crisis 'subprime' de 2008, alertando de posibles correcciones bursátiles severas y restricción crediticia.",
+      "El mercado de deuda proyecta una demanda de casi 1 billón de dólares (940.000 millones) en financiación para inteligencia artificial en 2027 según Morgan Stanley, mientras el mercado de crédito desconfía (CDS de Oracle en 373 puntos y SoftBank en 605).",
+      "Los datos macroeconómicos de EE. UU. mostraron notable debilidad: el PMI manufacturero cayó de 54 a 52,2 y el de servicios bajó de 54,4 a 51,7 (señalando un crecimiento anémico en torno al 1%), junto con la confianza de constructoras en mínimos desde diciembre de 2011.",
+      "La estrategia tradicional de comprar en las caídas ('buy the dip') ha dejado de funcionar, registrando pérdidas promedio severas a 5 días tras caídas superiores al 1% en el S&P 500.",
+      "Existe una fuerte divergencia interna en los índices: mientras el S&P 500 retrocedía un 12% desde máximos, la acción media caía un 30%; en el Nasdaq, la acción media se desploma un 53% frente al -18% del índice, y solo el 21% de los componentes del S&P supera al propio índice a un año."
+    ],
+    "tesis_principal": "El mercado estadounidense muestra una pauta técnica muy negativa tras el fracaso de su reciente rebote que históricamente anticipa meses de inestabilidad y caídas, en un entorno de enfriamiento macroeconómico y crecientes advertencias regulatorias y financieras sobre una posible burbuja de deuda en la inteligencia artificial.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Análisis técnico",
+      "Crecimiento y recesión",
+      "Liquidez y crédito",
+      "Bancos",
+      "Valoración de mercado y burbujas",
+      "Semiconductores"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq",
+      "Russell 2000",
+      "Dow Jones",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "EUR/USD",
+      "USD/JPY",
+      "Bitcoin",
+      "Oro",
+      "Petróleo",
+      "Nvidia",
+      "Apple",
+      "Micron",
+      "Oracle",
+      "SoftBank",
+      "Amazon",
+      "Meta",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "La estructura técnica de rebote fallido y la fuerte caída de la acción media frente al índice anticipan mayor debilidad en los próximos meses."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Se acumulan dudas sobre la rentabilidad real de los proyectos, la concentración extrema de ingresos y advertencias regulatorias sobre estructuras de crédito opacas."
+      },
+      {
+        "tema": "Crecimiento y recesión",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Los PMI de servicios y manufacturas se desaceleran bruscamente apuntando a un crecimiento del PIB de apenas el 1%, junto al desplome de la confianza promotora."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": -0.2,
+        "justificacion": "A pesar de acuerdos corporativos puntuales, previsiones como las de Omdia anticipan caídas de dos dígitos en los precios de memorias DRAM hacia 2028-2029 por exceso de oferta."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Tanto los bancos regionales estadounidenses como las entidades europeas continúan registrando fuertes caídas en bolsa por tensiones acumuladas."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Tras fallar el rebote post-corrección de más del 10%, el S&P 500 suele continuar cayendo en promedio durante unas 90 sesiones (unos tres meses), con especial castigo entre las sesiones 25 y 35.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "3 meses",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El mercado de opciones descuenta un movimiento en cualquier dirección del 2,05% para el vencimiento de derivados de la cuádruple hora bruja.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "lateral",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Los precios de la memoria DRAM caerán un 12% en 2028 y un 30% en 2029 según previsiones de Omdia recogidas por Goldman Sachs debido al exceso de oferta.",
+        "activo_o_variable": "Precio de memoria DRAM",
+        "direccion": "baja",
+        "horizonte": "2028-2029",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Estudio de Pictet (1955-actualidad): 90% de casos negativos entre la sesión 25 y 35 tras el fallo de un rebote del 50% de la caída previa.",
+      "Previsión de Morgan Stanley: el sector de IA demandará 940.000 millones de dólares en emisiones de deuda para 2027.",
+      "Concentración de negocio: OpenAI y Anthropic generan casi el 80% de sus ingresos a partir de tan solo el 1% de sus clientes.",
+      "CDS de riesgo crediticio disparados: Oracle en 373 puntos básicos y SoftBank en 605 puntos básicos.",
+      "Datos macro de EE. UU.: PMI manufacturero cae a 52,2 (esperado 54) y PMI servicios cae a 51,7 (esperado 54,4); índice de confianza de constructores en mínimos desde diciembre de 2011.",
+      "Amplitud de mercado: la caída máxima media de los componentes individuales del S&P 500 es de -30% (frente al -12% del índice) y en el Nasdaq de -53% (frente al -18% del índice).",
+      "Solo el 21% de las acciones del S&P 500 baten al propio índice en el plazo de un año."
+    ],
+    "riesgos_mencionados": [
+      "Estructuras financieras circulares y partidas fuera de balance en centros de datos de IA que recuerdan a la ingeniería financiera previa a la crisis de 2008.",
+      "Falta de rentabilidad en las inversiones de inteligencia artificial para compensar el creciente encarecimiento de los equipos y del crédito.",
+      "Riesgo de aceleración bajista severa en el S&P 500 si pierde el soporte técnico clave de los 7.000 puntos en gráfico semanal.",
+      "Tensión geopolítica continuada y ataques en la zona del estrecho de Ormuz que presionan al alza los precios del crudo.",
+      "Deterioro del consumo privado derivado del efecto riqueza negativo si se profundiza la corrección bursátil."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Michelle Bowman (mencionada)",
+      "Cathie Wood (mencionada)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

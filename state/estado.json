@@ -687,19 +687,13 @@
   "bOlvftBVuyo": "2026-12-16T05:59:06.088314+00:00",
   "J2AqL5NvmeU": "2026-12-16T17:22:26.163841+00:00",
   "axgNr2jTMzE": "2026-12-16T17:23:55.017091+00:00",
-  "BEsLTX3lU4Y": "2026-12-16T17:33:45.513002+00:00"
+  "BEsLTX3lU4Y": "2026-12-16T17:33:45.513002+00:00",
+  "C8iLEJFmhiw": "2026-12-17T00:13:23.467954+00:00",
+  "_1lJ3jZj4EU": "2026-12-17T00:14:43.430697+00:00",
+  "MxBZAOTaQYQ": "2026-12-17T00:16:22.691585+00:00",
+  "8xF2nIsfZEU": "2026-12-17T00:16:53.405122+00:00"
  },
  "cola": [
-  {
-   "video_id": "C8iLEJFmhiw",
-   "titulo": "Nasdaq pierde todo lo ganado el día del rebote - Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=C8iLEJFmhiw",
-   "publicado": "2026-11-25T13:08:54+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
-   "en_cola_desde": "2026-11-25T19:22:12.034456+00:00"
-  },
   {
    "video_id": "_mBcI-uKKz4",
    "titulo": "Rebalanceos compradores hoy - Media sesión Cárpatos",
@@ -877,7 +871,7 @@
    "publicado": "2026-12-15T13:00:00+00:00",
    "canal": "José Luis Cava (Bolsacava)",
    "clave_canal": "UCvCCLJkQpRg0NdT3zNcI08A",
-   "intentos": 1,
+   "intentos": 2,
    "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
   },
   {
