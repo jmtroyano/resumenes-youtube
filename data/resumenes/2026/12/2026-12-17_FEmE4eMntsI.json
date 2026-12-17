@@ -1,0 +1,109 @@
+{
+  "video_id": "FEmE4eMntsI",
+  "url": "https://www.youtube.com/watch?v=FEmE4eMntsI",
+  "titulo": "El bajo PER tecnológico anima las compras - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-17T12:30:05+00:00",
+  "fecha_resumen": "2026-12-17T13:37:14.176101+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Las bolsas experimentan un fuerte rebote matinal impulsado por las bajas valoraciones en el sector de semiconductores y tecnología, cuyo PER forward cotiza muy por debajo de sus medias históricas. No obstante, en el plano técnico el Nasdaq aún debe confirmar la superación de su media móvil de 20-21 sesiones y romper máximos previos para consolidar la recuperación. Al mismo tiempo, persisten factores de inquietud como la subida del petróleo por tensiones con Irán, el desplome del sector automoción liderado por Stellantis y la inminente decisión de tipos del BCE.",
+    "ideas_clave": [
+      "El PER forward a 12 meses del índice mundial MSCI ACWI de semiconductores se sitúa en 9,9 veces, un 54% por debajo de su media de cinco años (21,5 veces) y a más de dos desviaciones estándar.",
+      "El sector tecnológico del S&P 500 cotiza en torno a 14 veces beneficios futuros, niveles que no se registraban desde las navidades de 2018.",
+      "El rebote técnico del Nasdaq apunta a un posible mínimo creciente, pero requiere confirmar dos velas completas por encima de la media de 20-21 sesiones y superar el máximo anterior.",
+      "El petróleo repunta cerca de un 2,9% tras exigir Irán autorizaciones para el tránsito marítimo en el estrecho, complicando el panorama de inflación y costes.",
+      "En Europa, el sector tecnológico avanza un 3%, mientras que la automoción cae un 1,1% penalizada por nuevos parones de producción y caídas en Stellantis.",
+      "Taiwán duplica el tamaño de su fondo de rescate bursátil para dar soporte a su mercado.",
+      "La agenda del día incluye la decisión del BCE (con previsión de subida de 25 pb), posibles restricciones a la exportación de chips a China y los resultados de Micron tras el cierre."
+    ],
+    "tesis_principal": "Los múltiplos de valoración históricamente deprimidos en el sector de semiconductores y tecnología están catalizando un fuerte rebote a corto plazo en las bolsas globales, aunque la confirmación técnica y diversos riesgos geopolíticos y macroeconómicos aconsejan cautela.",
+    "temas": [
+      "Semiconductores",
+      "Tecnología e inteligencia artificial",
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "BCE y tipos de interés Europa",
+      "Energía y petróleo",
+      "Análisis técnico",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "MSCI ACWI Semiconductors",
+      "Nasdaq 100",
+      "S&P 500",
+      "Nvidia",
+      "Stellantis",
+      "Micron",
+      "Petróleo (Brent/WTI)"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.4,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Las valoraciones por PER están en mínimos históricos de varios años y provocan fuertes compras de hasta el 8% en fabricantes europeos y 5% en Nvidia."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.2,
+        "justificacion": "Se observa un rebote interesante, pero el Nasdaq aún debe superar resistencias técnicas clave para confirmar el cambio de tendencia."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "El crudo sube casi un 3% impulsado por las tensiones geopolíticas y marítimas con Irán."
+      },
+      {
+        "tema": "BCE y tipos de interés Europa",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "El mercado descuenta una nueva subida de tipos de 25 puntos básicos que mantiene la presión monetaria."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Se da por hecho que el Banco Central Europeo va a subir los tipos de interés en 25 puntos básicos.",
+        "activo_o_variable": "Tipos de interés del BCE",
+        "direccion": "sube",
+        "horizonte": "inmediato",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "La superación con dos velas completas sobre la media de 20-21 sesiones y la ruptura de máximos activaría una excelente señal de compra en el Nasdaq.",
+        "activo_o_variable": "Nasdaq",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "PER a 12 meses de semiconductores en MSCI ACWI está en 9,9 veces frente a una media de 5 años de 21,5 veces (-54%).",
+      "El PER de tecnología del S&P 500 ronda las 14 veces, nivel que no se veía desde la Nochebuena de 2018.",
+      "El futuro del Nasdaq sube cerca del 2% y Nvidia avanza un 5%.",
+      "El sectorial europeo de tecnología sube un 3% y el de petróleo y gas un 2,33%, mientras automoción cede un 1,11%.",
+      "El petróleo avanza un 2,91% situándose sobre los 80,62 dólares por barril.",
+      "El índice Ifo alemán se situó en 90,7, en línea con lo esperado."
+    ],
+    "riesgos_mencionados": [
+      "Tensiones marítimas con Irán y encarecimiento del precio del petróleo.",
+      "Nuevas restricciones a la exportación de semiconductores y tecnología hacia China.",
+      "Deterioro operativo grave en el sector de automoción, ejemplificado por el desplome de Stellantis.",
+      "Falta de fiabilidad de las previsiones de los analistas de Wall Street en entornos correctivos prolongados."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

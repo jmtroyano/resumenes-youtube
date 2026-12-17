@@ -695,7 +695,10 @@
   "g3pMmvjM-c8": "2026-12-17T06:08:12.596208+00:00",
   "2ymLlryy9u8": "2026-12-17T06:10:03.376529+00:00",
   "GERJHsABWYg": "2026-12-17T06:11:20.022475+00:00",
-  "EkcUZGDEOTE": "2026-12-17T06:12:30.559574+00:00"
+  "EkcUZGDEOTE": "2026-12-17T06:12:30.559574+00:00",
+  "aJSokRDSYnI": "2026-12-17T13:28:03.991474+00:00",
+  "tU4Qnh7L6pU": "2026-12-17T13:34:32.804326+00:00",
+  "FEmE4eMntsI": "2026-12-17T13:37:15.513893+00:00"
  },
  "cola": [
   {
@@ -857,6 +860,16 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
+  },
+  {
+   "video_id": "6r5ZlpVX6zg",
+   "titulo": "Grandes rebalanceos compradores - Apertura Cárpatos",
+   "url": "https://www.youtube.com/watch?v=6r5ZlpVX6zg",
+   "publicado": "2026-12-17T08:09:46+00:00",
+   "canal": "José Luis Cárpatos",
+   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
+   "intentos": 0,
+   "en_cola_desde": "2026-12-17T13:18:00.817015+00:00"
   }
  ],
  "fallidos": {
@@ -923,7 +936,8 @@
   "RBDYzsKukho": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "SRJ6oplIrSE": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "pa66o9E2nkc": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-  "NDdYz3a6NjI": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  "NDdYz3a6NjI": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
+  "My25Be1GyYg": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
  },
  "aviso_config": null
 }

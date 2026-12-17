@@ -1,0 +1,135 @@
+{
+  "video_id": "aJSokRDSYnI",
+  "url": "https://www.youtube.com/watch?v=aJSokRDSYnI",
+  "titulo": "Las 3 ACCIONES ESPAÑOLAS con las que La Pizarra de Andrés Busca BATIR a los ÍNDICES",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-17T13:00:00+00:00",
+  "fecha_resumen": "2026-12-17T13:28:02.617006+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Andrés González (La Pizarra de Andrés) conversa con Luis Miguel sobre su filosofía inversora, fuertemente influenciada por la gestión de probabilidades y el valor esperado del póker profesional. Analiza su trayectoria patrimonial hacia la libertad financiera combinando ahorro extremo, inversión inmobiliaria apalancada y renta variable. Además, detalla su visión del mercado inmobiliario en Madrid, su postura prudente ante el oro y bitcoin, y desglosa sus tres principales apuestas en la bolsa española basadas en empresas en proceso de reestructuración (turnaround): Nextil, Amper y OHLA.",
+    "ideas_clave": [
+      "La toma de decisiones de inversión debe juzgarse por el análisis y la probabilidad previa (valor esperado o EV), no por el resultado a corto plazo.",
+      "Para el inversor generalista, Andrés González recomienda fondos indexados o dejar el capital a gestores profesionales de calidad antes que hacer stock picking individual.",
+      "El mercado inmobiliario de Madrid presenta precios exigentes y un coste de oportunidad elevado para comprar como inversión por flujo de caja, aunque la fuerte demanda internacional y latinoamericana sostiene los precios.",
+      "Prefiere el oro sobre bitcoin como activo refugio y estabilizador en carteras de altos patrimonios debido a su historial milenario y menor volatilidad.",
+      "En renta variable busca asimetría extrema mediante compañías en reestructuración profunda (deep value / turnaround), destacando Nextil (traslado a Guatemala por nearshoring), Amper (giro hacia defensa y contratos estatales) y OHLA.",
+      "Participa en operaciones alternativas de deuda privada colateralizada con activos inmobiliarios de alto valor, prestando liquidez a tipos de doble dígito (13%-15%)."
+    ],
+    "tesis_principal": "El éxito financiero a largo plazo se construye aplicando un pensamiento probabilístico de valor esperado (EV), constancia en el ahorro y paciencia, utilizando fondos indexados para el patrimonio general y reservando apuestas asimétricas de alto riesgo y 'turnaround' solo para capital que se pueda monitorear de forma activa.",
+    "temas": [
+      "Value investing",
+      "Small caps",
+      "Bolsa España",
+      "Inmobiliario y vivienda",
+      "Oro y metales",
+      "Criptomonedas",
+      "Fondos indexados y ETFs",
+      "Finanzas personales",
+      "Liquidez y crédito"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq",
+      "IBEX 35",
+      "MSCI World",
+      "Nextil",
+      "Amper",
+      "OHLA",
+      "Grifols",
+      "NagaCorp",
+      "Novavax",
+      "Tullow Oil",
+      "Nvidia",
+      "Oro",
+      "Bitcoin"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa España",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Considera que el IBEX 35 está caro y sobreextendido por el peso de la banca, cuyos márgenes excepcionales no ve sostenibles en el tiempo."
+      },
+      {
+        "tema": "Small caps",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Ve un potencial asimétrico excelente en empresas españolas de pequeña capitalización en situación de reestructuración profunda como Nextil y Amper."
+      },
+      {
+        "tema": "Inmobiliario y vivienda",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Señala que Madrid está caro para obtener rentabilidad por alquiler, pero la constante demanda nacional e internacional evitará caídas de precio."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "Lo considera un activo refugio idóneo frente a la devaluación monetaria y lo incorpora como descorrelacionador de cartera tras recortes de precio."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Reconoce su potencial asimétrico para perfiles jóvenes, pero descarta bitcoin para carteras conservadoras por su excesiva volatilidad e incertidumbre tecnológica a largo plazo."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Considera que la bolsa estadounidense se encuentra razonablemente en su precio tras los últimos ajustes."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La vivienda en Madrid difícilmente bajará de precio a nivel absoluto debido a la presión constante de la demanda nacional e internacional.",
+        "activo_o_variable": "Inmobiliario residencial en Madrid",
+        "direccion": "lateral",
+        "horizonte": "largo plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El oro continuará apreciándose frente a las divisas fiduciarias debido a la irresponsabilidad fiscal y emisión monetaria de los gobiernos.",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "largo plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Si Nextil y Amper cumplen la mitad de sus planes estratégicos y de facturación en defensa y nearshoring, batirán ampliamente a los índices bursátiles.",
+        "activo_o_variable": "Nextil y Amper",
+        "direccion": "sube",
+        "horizonte": "1 a 3 años",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Andrés explica que para alcanzar un flujo pasivo equivalente a 3.000 euros al mes se requiere aproximadamente un millón de euros de patrimonio aplicando la regla del 4%.",
+      "Nextil cotizaba cerca de 30-40 céntimos en mínimos y cotiza en torno a 90 céntimos, proyectando 20-25 millones de EBITDA normalizado tras trasladar producción a Guatemala.",
+      "Amper ha reorientado su negocio hacia la defensa e ingeniería tecnológica, beneficiándose de los contratos y planes especiales de armamento (PEM) del Estado.",
+      "En deuda privada colateralizada se obtienen retornos de entre el 13% y 15% anual con garantías hipotecarias de activos que duplican el importe prestado.",
+      "Apalancarse en inmuebles al 1% fijo en el pasado permitía rentabilidades de doble dígito (16%-18%) sobre el capital aportado, condición que no existe con hipotecas al 3%-4%."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de ejecución y fallo del equipo directivo en compañías en reestructuración (turnarounds).",
+      "Coste de oportunidad elevado de comprar vivienda en grandes urbes a precios máximos frente a activos financieros líquidos.",
+      "Volatilidad extrema del 40% o más en Bitcoin e incertidumbres técnicas a 20 años vista.",
+      "Riesgos de insolvencia o litigio en préstamos colateralizados si el deudor desaparece o entra en proceso judicial."
+    ],
+    "participantes": [
+      "Luis Miguel",
+      "Andrés González"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
