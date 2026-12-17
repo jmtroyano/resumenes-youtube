@@ -1,0 +1,143 @@
+{
+  "video_id": "6r5ZlpVX6zg",
+  "url": "https://www.youtube.com/watch?v=6r5ZlpVX6zg",
+  "titulo": "Grandes rebalanceos compradores - Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-17T08:09:46+00:00",
+  "fecha_resumen": "2026-12-17T19:49:14.780405+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la jornada de apertura destacando la continuidad del rebote bursátil liderado por la tecnología en Asia y Wall Street. Sin embargo, advierte de que la amplitud de mercado sigue siendo muy pobre y los osciladores técnicos no confirman una señal de compra fiable. Asimismo, subraya factores de soporte como los fuertes rebalanceos compradores de fondos de pensiones de fin de año, frente a riesgos como la elevada volatilidad en semiconductores y la tensión en la financiación del sector de inteligencia artificial.",
+    "ideas_clave": [
+      "El rebote bursátil carece de amplitud: el oscilador McClellan cerró en -102 y, según datos de Bespoke, el S&P 500 registró 0 nuevos máximos anuales frente a 33 mínimos, mientras que en el Nasdaq Composite hubo 404 mínimos anuales frente a 45 máximos.",
+      "Goldman Sachs estima compras de rebalanceo de fin de trimestre en renta variable estadounidense por 63.000 millones de dólares por parte de fondos de pensiones, el segundo mayor volumen en 26 años tras el registrado durante la pandemia de COVID-19.",
+      "La concentración de las subidas es extrema: en el Nikkei 225, únicamente tres valores (Advantest, SoftBank Group y Tokyo Electron) explicaron el 60% de la fuerte subida del índice.",
+      "La volatilidad realizada de 20 días en el sector de semiconductores (SOX) se sitúa en el 4,8%, niveles extremos solo observados en la burbuja puntocom, la crisis financiera de 2008 y la crisis del COVID-19.",
+      "Persisten dudas sobre el coste del despliegue de IA: TeraWulf emite bonos con cupón del 10,25% para centros de datos de Anthropic, y según ZeroHedge la caja de OpenAI solo cubre el 19% de sus compromisos hasta 2030 ($141.000M frente a $750.000M).",
+      "John Chambers, expresidente de Cisco, pronostica que aproximadamente el 50% de las empresas de inteligencia artificial quebrarán en los próximos 5 años.",
+      "A nivel técnico en el S&P 500, existe una enorme resistencia cuantitativa por concentración de gamma en 7.000 puntos y un soporte clave en 6.900 puntos, con nivel de soporte inferior en 6.760."
+    ],
+    "tesis_principal": "Aunque el mercado experimenta un rebote con apoyo puntual de flujos de rebalanceo institucional, la falta de amplitud técnica, la extrema volatilidad y las tensiones financieras en el sector tecnológico impiden confirmar un suelo definitivo fiable.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Análisis técnico",
+      "Dólar y divisas",
+      "Fed y tipos de interés EE. UU.",
+      "BCE y tipos de interés Europa",
+      "Otros bancos centrales"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq Composite",
+      "Nikkei 225",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Dólar Index (DXY)",
+      "EUR/USD",
+      "USD/JPY",
+      "Petróleo",
+      "Oro",
+      "Bitcoin",
+      "Nvidia",
+      "Micron",
+      "Samsung",
+      "TSMC",
+      "TeraWulf",
+      "Advantest",
+      "SoftBank Group",
+      "Tokyo Electron"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "A pesar de las subidas del día y el apoyo de rebalanceos institucionales, la amplitud interna y los osciladores no dan confirmación de compra fiable."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Se advierte de costes de financiación exorbitantes para centros de datos, compromisos de inversión poco cubiertos por caja y riesgo de quiebra futura para la mitad de las firmas del sector."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Rebotan con fuerza tras las caídas, pero la volatilidad se encuentra en niveles de crisis histórica y el mercado duda de la sostenibilidad de los beneficios."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "El Dólar Index presenta una fuerte sobrecompra semanal (RSI en 79) y está tocando la directriz bajista nacida en 2022, arriesgando un giro a la baja."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El S&P 500 rebotó sin romper mínimos previos, pero se encuentra encajonado entre el soporte de 6.900 y la gran resistencia de 7.000 puntos."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Aproximadamente el 50% de las empresas de inteligencia artificial van a quebrar en los próximos 5 años.",
+        "activo_o_variable": "Empresas de Inteligencia Artificial",
+        "direccion": "baja",
+        "horizonte": "5 años",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Se prevé que el Banco Central Europeo y el Banco de Inglaterra suban tipos en 25 puntos básicos hoy, y el Banco de Japón mañana otros 25 puntos básicos.",
+        "activo_o_variable": "Tipos de interés BCE, BoE y BoJ",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El consenso de analistas estima que el crecimiento de ingresos de Micron alcanzará un techo y desacelerará notablemente en 2028 para caer un 9% en 2029.",
+        "activo_o_variable": "Ingresos de Micron",
+        "direccion": "baja",
+        "horizonte": "2028-2029",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El oscilador McClellan cerró en -102 puntos a pesar del rebote en Wall Street.",
+      "Goldman Sachs cuantifica en 63.000 millones de dólares las compras de rebalanceo de renta variable que deben ejecutar los fondos de pensiones a fin de trimestre.",
+      "El Nikkei subió casi un 3% con 690 puntos aportados por 222 valores y 1.041 puntos aportados únicamente por tres compañías.",
+      "En la sesión previa del S&P 500 hubo 0 nuevos máximos de 52 semanas y 33 nuevos mínimos; en el Nasdaq Composite hubo 45 nuevos máximos y 404 nuevos mínimos anuales.",
+      "La volatilidad realizada a 20 días del índice de semiconductores SOX alcanzó el 4,8%.",
+      "TeraWulf emitió deuda al 10,25% de cupón para construir infraestructura para Anthropic, teniendo esta última que asumir parte de los intereses.",
+      "OpenAI dispone de 141.000 millones de dólares en caja frente a compromisos de gasto hasta 2030 calculados en 750.000 millones.",
+      "El pago mensual promedio de una hipoteca fija a 30 años sobre una vivienda de 400.000 dólares ha pasado de 1.686 dólares (al 3%) a 2.756 dólares (al 7,35%).",
+      "El RSI semanal del Dólar Index (DXY) se sitúa en 79 puntos en la zona de resistencia técnica.",
+      "El PER adelantado a 12 meses de Nvidia ha caído a 7,8 veces debido a las dudas del mercado sobre la duración del ciclo de beneficios."
+    ],
+    "riesgos_mencionados": [
+      "Falta de amplitud de mercado que deje el rebote como una trampa alcista concentrada en pocos valores.",
+      "Alto endeudamiento y elevado coste de capital para desplegar centros de datos de inteligencia artificial.",
+      "Efecto contractivo en el consumo por hipotecas por encima del 7% y tipos de interés altos de los bancos centrales.",
+      "Volatilidad derivada del vencimiento trimestral de derivados (cuádruple hora bruja).",
+      "Riesgo de perforación del soporte de 6.900 puntos en el S&P 500, lo que abriría camino hacia 6.760."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "John Chambers (citado)",
+      "Jonathan Krinsky (citado)",
+      "Scott Bessent (citado)"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

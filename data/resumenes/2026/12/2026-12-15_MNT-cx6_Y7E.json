@@ -1,0 +1,134 @@
+{
+  "video_id": "MNT-cx6_Y7E",
+  "url": "https://www.youtube.com/watch?v=MNT-cx6_Y7E",
+  "titulo": "Muy poca caja en fondos para entrar en bolsa - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-15T14:00:00+00:00",
+  "fecha_resumen": "2026-12-17T19:55:05.855771+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos desmiente la narrativa de que existe una gran cantidad de liquidez esperando para entrar en bolsa, señalando que los gestores de fondos tienen la caja en mínimos históricos del 3,5%. Además, destaca datos macroeconómicos preocupantes como la fuerte desaceleración en el empleo semanal ADP y una inflación mayorista subyacente más alta de lo previsto. Por otra parte, resalta el incremento del estrés en el mercado de crédito y las rebajas de objetivos para el S&P 500 ante las dudas sobre la rentabilidad de la inteligencia artificial.",
+    "ideas_clave": [
+      "La encuesta de gestores de Bank of America muestra que el nivel de liquidez cayó del 3,6% al 3,5%, uno de los más bajos de la historia, descartando capitulación o dinero masivo en espera.",
+      "El dato semanal de creación de empleo privado ADP fue de tan solo 1.250 nóminas, confirmando el enfriamiento continuado del mercado laboral estadounidense.",
+      "El IPP general cumplió previsiones (-0,1%), pero el IPP subyacente repuntó al +0,4% (frente al +0,2% esperado), mostrando resistencia en la inflación.",
+      "Goldman Sachs contempla un posible rebote técnico a corto plazo del 3% al 5% por el vencimiento y cierre de coberturas de opciones el 31 de diciembre.",
+      "Tanto JP Morgan como Jefferies han recortado sus precios objetivos para el S&P 500 a finales de 2027 (a 7.700 y 8.200 respectivamente) por dudas sobre el retorno de la inversión en inteligencia artificial.",
+      "El mercado de crédito muestra tensión: la rentabilidad media de los bonos basura sube al 8,70% (frente a su media trianual del 7,30%) y el CDS de SoftBank se sitúa en 620 puntos básicos.",
+      "En otros activos, UBS proyecta el oro en 5.000 dólares para finales de 2027 y el índice de confianza alemán ZEW decepciona al situarse en 24 (esperado 31)."
+    ],
+    "tesis_principal": "El mercado no dispone de un colchón significativo de liquidez en manos de gestores para sostener subidas estructurales, en un entorno de enfriamiento laboral, inflación subyacente persistente y tensionamiento del crédito corporativo.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Liquidez y crédito",
+      "Empleo",
+      "Inflación",
+      "Tecnología e inteligencia artificial",
+      "Bonos y renta fija",
+      "Oro y metales",
+      "Crecimiento y recesión"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Oracle",
+      "Microsoft",
+      "SoftBank",
+      "Oro",
+      "ZEW de Alemania"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.45,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Las rebajas de precios objetivos por parte de grandes bancos y la escasa liquidez disponible limitan el potencial alcista pese a posibles rebotes técnicos de corto plazo."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.7,
+        "justificacion": "La liquidez en fondos está en mínimos históricos del 3,5% y los diferenciales de crédito y bonos basura reflejan un mercado muy tensionado."
+      },
+      {
+        "tema": "Empleo",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "El dato de empleo privado semanal ADP de solo 1.250 empleos constata un claro enfriamiento laboral."
+      },
+      {
+        "tema": "Inflación",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "El IPP subyacente superó las expectativas al situarse en +0,4%, lo que sugiere presiones inflacionarias latentes."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Aumentan las dudas sobre la sostenibilidad del gasto y rentabilidad de la IA, motivando recortes de valoración."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "muy alcista",
+        "puntuacion": 0.8,
+        "justificacion": "UBS sitúa el objetivo de precio a largo plazo del oro en 5.000 dólares por onza."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Posible rebote técnico de entre el 3% y el 5% en el mercado por cierre de coberturas de opciones y recompras de cortos",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "sube",
+        "horizonte": "finales de diciembre",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "JP Morgan recorta su previsión del S&P 500 a 7.700 puntos desde 8.200",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "finales de 2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Jefferies rebaja su objetivo para el S&P 500 a 8.200 puntos desde 9.000",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "finales de 2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "UBS prevé que el oro alcance los 5.000 dólares por onza troy",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "finales de 2027",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Caja media de los gestores globales en la encuesta de BofA cae a 3,5% desde 3,6%.",
+      "Creación de empleo semanal ADP privado en solo 1.250 nóminas.",
+      "IPP general de EE. UU. en -0,1% mensual, pero IPP subyacente repunta a +0,4% vs +0,2% esperado.",
+      "La rentabilidad de los bonos basura sube a 8,70% frente a la media de 3 años del 7,30%.",
+      "Credit Default Swap de SoftBank en 620 puntos básicos.",
+      "Índice de confianza ZEW alemán en 24 puntos frente a los 31 proyectados por el consenso."
+    ],
+    "riesgos_mencionados": [
+      "Dudas sobre el retorno de inversión y sostenibilidad del gasto en inteligencia artificial.",
+      "Tensión severa en el mercado de crédito corporativo y bonos de alto rendimiento.",
+      "Gama fuertemente negativa en derivados que puede amplificar la volatilidad y movimientos a la baja.",
+      "Falta de liquidez de reserva en fondos para absorber eventuales caídas."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
