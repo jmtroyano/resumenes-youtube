@@ -1,0 +1,89 @@
+{
+  "video_id": "2ymLlryy9u8",
+  "url": "https://www.youtube.com/watch?v=2ymLlryy9u8",
+  "titulo": "¿Qué Pasaría si se ROMPE la Criptografía?",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-15T18:00:00+00:00",
+  "fecha_resumen": "2026-12-17T06:10:01.943959+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Luis Miguel Ortiz y Jorge Soriano debaten sobre el impacto de la computación cuántica en la criptografía de Bitcoin y la velocidad exponencial del desarrollo de la inteligencia artificial. Soriano defiende que la IA no es una moda pasajera ni una simple burbuja, sino una disrupción real que ya multiplica exponencialmente la productividad empresarial. Asimismo, analizan los riesgos que plantea esta tecnología, tales como la dependencia operativa extrema, la formación de un oligopolio de grandes empresas de modelos fundacionales y la obsolescencia de modelos de negocio de nicho.",
+    "ideas_clave": [
+      "Si la computación cuántica rompiera el cifrado SHA-256, el menor problema sería Bitcoin, ya que colapsaría previamente toda la infraestructura digital de la sociedad.",
+      "La resolución de problemas matemáticos e hitos técnicos en IA se está acelerando drásticamente, pasando de proyecciones de 15 años a plazos de 5 o menos.",
+      "Muchos escépticos de la IA la cuestionan sin haber utilizado herramientas avanzadas (como Claude) de forma profunda en entornos productivos reales.",
+      "Existe un riesgo tangible de oligopolio en el que gigantes como OpenAI, Anthropic y xAI absorban las herramientas y utilidades de nicho.",
+      "La dependencia operativa hacia las herramientas de IA es un riesgo real para las empresas que han integrado profundamente estos sistemas.",
+      "Gracias a la implementación exhaustiva de IA y agentes, una empresa como Criptan puede operar con 25 empleados rindiendo como una plantilla de 100."
+    ],
+    "tesis_principal": "La inteligencia artificial avanza a un ritmo vertiginoso que transforma radicalmente la productividad empresarial y la estructura del mercado tecnológico, superando el escepticismo inicial y concentrando el poder en los grandes proveedores de modelos fundacionales.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Criptomonedas",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "Bitcoin"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.5,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Consideran que la tecnología tiene un enorme recorrido y multiplica de forma masiva la productividad, a pesar de los riesgos de oligopolio y dependencia."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El debate sobre el riesgo cuántico en SHA-256 concluye que afectaría antes a la infraestructura global de la sociedad que al propio Bitcoin."
+      },
+      {
+        "tema": "Valoración de mercado y burbujas",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Desestiman que la IA sea mero humo o 'clickbait' tras observar casos reales de implementación radical en empresas."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Los grandes modelos de inteligencia artificial como Anthropic, OpenAI o xAI absorberán las funcionalidades de software de nicho.",
+        "activo_o_variable": "Software y herramientas de nicho de IA",
+        "direccion": "baja",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "La productividad personal del usuario se multiplicará sustancialmente en el plazo de un mes gracias a los agentes de IA.",
+        "activo_o_variable": "Productividad laboral con IA",
+        "direccion": "sube",
+        "horizonte": "1 mes",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "En Criptan cuentan con una plantilla de 25 empleados pero logran la capacidad operativa equivalente a 100 empleados mediante el uso integral de IA.",
+      "Jorge Soriano estima ser 20 veces más productivo en la actualidad en comparación con el mes anterior gracias al despliegue de agentes y modelos avanzados.",
+      "El avance en resolución matemática de la IA ha acortado estimaciones de 15 a 5 años en cuestión de meses."
+    ],
+    "riesgos_mencionados": [
+      "Pérdida de control humano sobre los procesos por el rápido avance de la IA.",
+      "Dependencia crítica operativa de herramientas de terceros como Claude o Grok.",
+      "Concentración de poder de mercado en un oligopolio de proveedores de modelos de lenguaje.",
+      "Vulnerabilidad de los sistemas criptográficos tradicionales ante hipotéticos avances cuánticos."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "Jorge Soriano"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

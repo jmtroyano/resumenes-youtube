@@ -1,0 +1,123 @@
+{
+  "video_id": "g3pMmvjM-c8",
+  "url": "https://www.youtube.com/watch?v=g3pMmvjM-c8",
+  "titulo": "Cruce de la muerte poco temible - Media sesión - Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-16T12:20:28+00:00",
+  "fecha_resumen": "2026-12-17T06:08:11.100404+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El oscilador McClellan ha perforado el nivel de -100, configurando técnicamente condiciones propicias para buscar un rebote sólido en Wall Street. Al mismo tiempo, se evidencia el desacierto de los grandes bancos de inversión con sus previsiones excesivamente alcistas para el cierre de año en el S&P 500, mientras las ganancias anuales de la bolsa mundial casi se han evaporado. Por su parte, Europa sufre un fuerte lastre debido a la debilidad bancaria y al deterioro de los datos de PMI, especialmente en Francia.",
+    "ideas_clave": [
+      "El oscilador McClellan cayó a -128 (tras 605 valores al alza y 2.098 a la baja en el NYSE), situándose por debajo de -100 y señalando una zona propicia para buscar un rebote alcista.",
+      "Los grandes bancos de inversión fallaron estrepitosamente en sus previsiones de fin de año para el S&P 500: cotizando en 6.985 puntos, el objetivo más prudente era Bank of America (7.100) y el más alto Deutsche Bank (8.000).",
+      "El índice de bolsa mundial de Bloomberg ha borrado prácticamente todas sus ganancias anuales, pasando de subir casi un 14% a mediados de agosto a apenas un 1% actual.",
+      "El 'cruce de la muerte' del Nasdaq 100 históricamente ha ido seguido de subidas a 12 meses el 84% de las veces (+21,9% medio), pero cuando la caída previa superó el 17% (como en la actualidad), la rentabilidad media a un año fue de -2% (muestra de 6 casos).",
+      "Las bolsas europeas se quedan rezagadas arrastradas por el sector bancario, que cae un 1,67% y se acerca a mínimos de seis meses tras flojos datos macroeconómicos.",
+      "El PMI compuesto de la eurozona desciende a 51,3 (frente a 52 esperado), destacando la contracción en Francia con su PMI compuesto en 46 y el de servicios en 45,9.",
+      "Amazon impulsa al sector tecnológico al trascender la compra de más de 14.000 millones de dólares en componentes ópticos a STMicroelectronics para centros de datos."
+    ],
+    "tesis_principal": "A pesar de que indicadores de amplitud como el McClellan sugieren condiciones técnicas para un rebote a corto plazo en Wall Street, el entorno de mercado arrastra una fuerte corrección previa y Europa se ve muy lastrada por la contracción macroeconómica y el castigo al sector bancario.",
+    "temas": [
+      "Análisis técnico",
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Bancos",
+      "Crecimiento y recesión",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "NYSE",
+      "Índice Global de Bloomberg",
+      "STMicroelectronics",
+      "Amazon",
+      "DAX 40",
+      "Euro Stoxx 600"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": -0.1,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "El oscilador McClellan en -128 abre la puerta a un rebote sólido a corto plazo."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Se intenta un rebote técnico liderado por el Nasdaq, aunque condicionado por una fuerte corrección previa."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Las bolsas europeas bajan lastradas por el sector bancario y los malos datos de PMI."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.7,
+        "justificacion": "El sector bancario europeo cae con fuerza situándose cerca de mínimos de seis meses."
+      },
+      {
+        "tema": "Crecimiento y recesión",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Los indicadores PMI en la eurozona marcan mínimos de seis meses y muestran clara contracción en Francia."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "alcista",
+        "puntuacion": 0.5,
+        "justificacion": "La gran inversión de Amazon en componentes ópticos para centros de datos estimula al sector tecnológico."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Los objetivos de los grandes bancos para el S&P 500 a finales de año (entre 7.100 y 8.000 puntos) difícilmente se van a cumplir desde los 6.985 actuales.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "lateral",
+        "horizonte": "finales de año",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El mercado estadounidense está en posición de desarrollar un rebote sólido tras la sobreventa en el oscilador McClellan.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Oscilador McClellan en -128, tras una amplitud de mercado en el NYSE de 605 valores alcistas frente a 2.098 bajistas.",
+      "El S&P 500 cotiza en 6.985 puntos, lejos de las metas de consenso bancario (BofA 7.100, Barclays 7.300, Goldman Sachs 7.600, Morgan Stanley 7.800, Deutsche Bank 8.000).",
+      "El índice global de Bloomberg ha caído desde una rentabilidad de casi el +14% a mediados de agosto hasta apenas un +1% en el acumulado anual.",
+      "Estadística de Diego Puertas: en 25 'cruces de la muerte' del Nasdaq 100 desde 1985, el 84% de las veces subió a 12 meses (+21,9% de media); sin embargo, en los 6 casos con caída previa mayor al 17%, la rentabilidad a un año fue de -2%.",
+      "La banca europea retrocede un 1,67% y se acerca a mínimos de seis meses.",
+      "PMI compuesto de la Eurozona se situó en 51,3 frente a los 52 esperados.",
+      "PMI compuesto de Francia baja de 47,1 a 46,0 y el de servicios retrocede de 47,7 a 45,9.",
+      "Amazon compra más de 14.000 millones de dólares en componentes ópticos a STMicroelectronics para centros de datos."
+    ],
+    "riesgos_mencionados": [
+      "El cruce de la muerte del Nasdaq 100 se ha producido tras una caída mayor al 17%, lo que estadísticamente ha derivado en rentabilidades negativas a doce meses.",
+      "Deterioro económico profundo en Francia con indicadores PMI en zona de clara contracción.",
+      "Debilidad persistente y caídas técnicas en el sector bancario europeo."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Diego Puertas"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
