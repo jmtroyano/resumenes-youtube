@@ -1,0 +1,132 @@
+{
+  "video_id": "6XHNcCjZX-Y",
+  "url": "https://www.youtube.com/watch?v=6XHNcCjZX-Y",
+  "titulo": "Hartnett da señal de compra en sistema sentimiento contrario - Cárpatos Cierre",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-18T16:54:13+00:00",
+  "fecha_resumen": "2026-12-18T17:45:38.155266+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la activación de la señal de compra contraria de Michael Hartnett (BofA), activada tras situarse el 91 % de las bolsas mundiales por debajo de sus medias de 50 y 200 días. El rebote de la jornada muestra una amplitud positiva reflejada en el ETF equiponderado RSP rebotando en su media de 200 días, con fuerte tirón de la ciberseguridad frente a la debilidad de semiconductores tras los resultados de Micron. Paralelamente, se exponen visiones escépticas como la de Jonathan Krinsky (BTIG), que sitúa una fuerte resistencia técnica en el S&P 500, junto a advertencias de John Williams (Fed) sobre el impacto inflacionario de la IA.",
+    "ideas_clave": [
+      "La regla de sobreventa de Michael Hartnett (BofA) se activó al alcanzar un 91 % de bolsas mundiales bajo sus medias de 50 y 200 sesiones (umbral en 88 %); históricamente, esta señal ha producido subidas a 4 semanas en el 75 % de los casos con alzas medias del 4 % al 5 %.",
+      "La amplitud del mercado mejoró notablemente con un 76,3 % de los valores del S&P 500 subiendo y el ETF equiponderado (RSP) rebotando con precisión en su media móvil de 200 sesiones.",
+      "Divergencia marcada en tecnología: la ciberseguridad se disparó (+4,96 % en el ETF BUG) motivada por recomendaciones de JP Morgan, mientras los semiconductores cayeron (-3,05 % en el SOXX) arrastrados por Micron (-9,96 %) y Sandisk (-9,44 %).",
+      "Jonathan Krinsky (BTIG) muestra escepticismo ante el rebote de semiconductores, recordando que en 12 de 14 episodios similares entre 2000 y 2002 el índice acabó marcando nuevos mínimos, y proyecta agotamiento del rebote del S&P 500 en la zona 7.225-7.250.",
+      "El porcentaje de valores por encima de la media de 50 sesiones sigue siendo bajo (37 % en S&P 500 y 34 % en Nasdaq), lo que sugiere que el mercado aún no ha purgado del todo la sobreventa antes de asegurar un suelo definitivo.",
+      "John Williams de la Fed alertó de que la inteligencia artificial está presionando la inflación al alza y abogó por más subidas de tipos; el mercado de apuestas descuenta un 81 % de probabilidad de subida en enero.",
+      "El diario Wall Street Journal cuestionó la estabilidad de los márgenes brutos de Nvidia, apuntando al uso sistemático de provisiones contables para suavizar resultados y cumplir previsiones."
+    ],
+    "tesis_principal": "El mercado bursátil global ha activado una potente señal cuantitativa de compra por sobreventa extrema (regla de Hartnett) respaldada por una mejora de la amplitud interna, aunque persisten riesgos técnicos de resistencia inmediata y presiones monetarias restrictivas por parte de la Fed.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Análisis técnico",
+      "Semiconductores",
+      "Tecnología e inteligencia artificial",
+      "Fed y tipos de interés EE. UU.",
+      "Resultados empresariales"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq",
+      "Russell 2000",
+      "DAX",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "RSP",
+      "SPY",
+      "SOXX",
+      "BUG",
+      "Micron",
+      "Sandisk",
+      "Nvidia",
+      "Tesla",
+      "Amazon",
+      "Alphabet",
+      "Fortinet",
+      "CrowdStrike",
+      "Palo Alto Networks",
+      "VIX",
+      "Bitcoin",
+      "Oro",
+      "Petróleo",
+      "EUR/USD",
+      "USD/JPY"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.2,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "alcista",
+        "puntuacion": 0.35,
+        "justificacion": "El rebote muestra buen apoyo interno en la mayoría de sectores y el RSP se afianza en su media de 200 días, apoyando opciones de un rally de fin de año."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Se contrapone la señal alcista de Hartnett con la fuerte resistencia en 7.225-7.250 y la escasa proporción de títulos sobre la media de 50 sesiones."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Castigo severo en memorias como Micron y Sandisk, junto a precedentes históricos de BTIG que señalan riesgo de falsos rebotes."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Fuerte subida en ciberseguridad contrarrestada por dudas contables sobre los márgenes de Nvidia y debilidad en hardware de memoria."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Tono duro de John Williams sugiriendo más alzas de tipos por el impacto inflacionario de la IA, con un 81 % de probabilidad asignada a subidas en enero."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Hay un 75 % de probabilidades estadísticas de subidas en las bolsas en las próximas 4 semanas, con avances típicos del 4 % al 5 %.",
+        "activo_o_variable": "Bolsas mundiales",
+        "direccion": "sube",
+        "horizonte": "4 semanas",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "El rebote del S&P 500 podría frenarse y girar a la baja en la zona 7.225 - 7.250 puntos tras el vencimiento de opciones.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El 91 % de las bolsas globales cotiza por debajo de sus medias de 50 y 200 días, superando el nivel umbral de compra de Hartnett del 88 %.",
+      "El 76,3 % de los componentes del S&P 500 cotizaba en verde durante la sesión, con sectores como energía (21 de 21) y finanzas (71 de 77) liderando.",
+      "El índice VIX descendió un 9,31 % hasta 18,51 puntos, saliendo de la zona de alta volatilidad (>20).",
+      "El indicador adelantado de EE. UU. (Leading Indicators) cayó un -0,5 % frente al -0,1 % previsto por el consenso.",
+      "La confianza del consumidor de la Universidad de Michigan se revisó al alza a 56,4 puntos desde el 55,7 preliminar.",
+      "El sector del uranio acumula un retroceso del -65 % desde máximos, una magnitud similar al desplome sufrido durante la crisis del Covid (-67 %)."
+    ],
+    "riesgos_mencionados": [
+      "Giro a la baja del S&P 500 al toparse con resistencias técnicas y medias móviles en 7.225-7.250 puntos.",
+      "Riesgo de rebote trampa en semiconductores emulando el comportamiento de la burbuja punto com (2000-2002).",
+      "Persistencia de tipos de interés altos o nuevas subidas por parte de la Fed ante presiones inflacionistas atribuidas a la IA.",
+      "Cuestionamientos sobre la contabilidad de márgenes en grandes tecnológicas líderes como Nvidia.",
+      "Deterioro macroeconómico anticipado por la caída de los indicadores líderes (-0,5 %)."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

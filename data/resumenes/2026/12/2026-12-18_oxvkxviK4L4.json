@@ -1,0 +1,107 @@
+{
+  "video_id": "oxvkxviK4L4",
+  "url": "https://www.youtube.com/watch?v=oxvkxviK4L4",
+  "titulo": "Micron ¿por que se ven mal sus resultados? - Cárpatos Media sesión",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-18T13:34:45+00:00",
+  "fecha_resumen": "2026-12-18T17:48:41.914838+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la debilidad en Micron y el sector de semiconductores de memoria debido a problemas de demanda, debilidad del consumidor chino y trabas regulatorias. Además, destaca un informe de JP Morgan que muestra cómo los inversores minoristas han dejado de comprar las caídas en 2026. La jornada está marcada por la cuádruple hora bruja con vencimientos masivos de 7,6 billones de dólares que desatarán volatilidad en Wall Street, mientras en Europa se debate si el BCE sobrestimó las previsiones de inflación.",
+    "ideas_clave": [
+      "Micron cae y arrastra al sector de memoria tras sus resultados; tres firmas de análisis rebajan su recomendación por restricciones a la exportación y debilidad en China.",
+      "La excesiva subida de precios en el sector de memorias está provocando una fuerte contracción de la demanda que resulta insostenible.",
+      "Un informe de JP Morgan señala un cambio de pauta en los inversores particulares: tras comprar agresivamente las caídas en 2025, en 2026 compran cada vez menos o venden en las correcciones.",
+      "Jornada de cuádruple hora bruja con vencimiento de 7,6 billones de dólares en opciones; el 70% vence a la apertura de Wall Street (15:30 hora de Zúrich), abriendo una ventana de fuerte volatilidad.",
+      "El ETF de semiconductores (SMH) rompe su directriz bajista de octubre en su mayor avance de dos sesiones desde 2002, aunque necesita superar los 471 dólares para confirmar un doble suelo.",
+      "Varios miembros del BCE cuestionan las previsiones de inflación comunicadas por la entidad, considerando que han sido exageradas al alza."
+    ],
+    "tesis_principal": "La debilidad en el sector de memorias por exceso de precios y el cambio de comportamiento de los particulares añaden cautela a un mercado condicionado a muy corto plazo por la volatilidad del masivo vencimiento trimestral de derivados.",
+    "temas": [
+      "Semiconductores",
+      "Resultados empresariales",
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "BCE y tipos de interés Europa",
+      "Inflación",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "Micron",
+      "Roundhill Memory ETF",
+      "Nasdaq 100",
+      "S&P 500",
+      "Russell 2000",
+      "VanEck Semiconductor ETF (SMH)",
+      "Stoxx Europe 600"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.0,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "neutral",
+        "puntuacion": 0.05,
+        "justificacion": "Muestra preocupación por la caída de demanda en memorias de Micron, pero destaca la ruptura técnica de la directriz bajista en el ETF SMH."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El Nasdaq recupera pérdidas matinales, pero la apertura dependerá de la alta volatilidad que desaten los vencimientos de opciones."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "alcista",
+        "puntuacion": 0.35,
+        "justificacion": "La mayoría de sectores cotizan con subidas moderadas lideradas por aseguradoras, aunque automoción se queda rezagada."
+      },
+      {
+        "tema": "BCE y tipos de interés Europa",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Señala discrepancias internas sobre las estimaciones de inflación que podrían resultar estar infladas."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Se abrirá una ventana de alta volatilidad tras el vencimiento de derivados a las 15:30 que facilitará movimientos pronunciados al alza o a la baja.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "no aplica",
+        "horizonte": "intradía",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Para confirmar una figura técnica de doble suelo, el ETF de semiconductores SMH tendría que superar los 471 dólares.",
+        "activo_o_variable": "VanEck Semiconductor ETF (SMH)",
+        "direccion": "sube",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Micron cotiza con caídas del 1,32% arrastrando al ETF de memorias.",
+      "El vencimiento masivo trimestral asciende a 7,6 billones de dólares únicamente en opciones.",
+      "Aproximadamente el 70% del volumen del vencimiento expira a las 15:30 (hora de Zúrich) y el 30% restante al cierre.",
+      "El ETF SMH experimentó su mayor rebote en dos sesiones desde el año 2002.",
+      "El sector de seguros europeo sube un 1,02% en el Stoxx Europe 600, mientras que la automoción apenas avanza un 0,10%."
+    ],
+    "riesgos_mencionados": [
+      "Restricciones a las exportaciones y debilidad del consumo en China afectando a tecnológicas.",
+      "Trabas regulatorias graves que afectan a centros de datos.",
+      "Destrucción de demanda en chips de memoria por encarecimiento insostenible de precios.",
+      "Retirada del apoyo comprador de los inversores particulares en las caídas de mercado.",
+      "Fuerte volatilidad y desestructuración de posiciones por la cuádruple hora bruja."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
