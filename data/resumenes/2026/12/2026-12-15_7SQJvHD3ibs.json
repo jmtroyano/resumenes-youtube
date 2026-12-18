@@ -1,0 +1,139 @@
+{
+  "video_id": "7SQJvHD3ibs",
+  "url": "https://www.youtube.com/watch?v=7SQJvHD3ibs",
+  "titulo": "Nvidia en soporte mayor de largo - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-15T17:00:00+00:00",
+  "fecha_resumen": "2026-12-18T00:46:24.532808+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El mercado muestra debilidad liderada por el desplome de Nvidia, que pone a prueba su media de 200 semanas tras perder un 50 % desde máximos en medio de dudas sobre la infraestructura de IA. Paralelamente, los datos macroeconómicos en Estados Unidos reflejan un parón en la creación de empleo y un repunte inflacionista en el índice de precios a la producción subyacente que eleva al 78 % la probabilidad de subida de tipos en enero. A nivel técnico, el S&P 500 se encuentra en niveles de soporte críticos en torno a los 7.000 puntos, mientras la banca estadounidense encadena 12 jornadas consecutivas de caídas.",
+    "ideas_clave": [
+      "Nvidia cotiza en torno a 120 dólares y tantea a la baja la media móvil de 200 semanas por primera vez desde 2019 tras ceder casi un 50 % desde sus máximos históricos de 250 dólares.",
+      "ZeroHedge denuncia que miles de millones de dólares en bastidores GB300 de Nvidia entregados a Amazon se acumulan en almacenes sin conectar por falta de potencia eléctrica en centros de datos.",
+      "La encuesta de gestores de Bank of America de diciembre muestra una sobreponderación elevada en bolsa y niveles de liquidez mínimos históricos del 3,5 %, dejando poco margen comprador institucional.",
+      "El 56 % de los grandes gestores espera que al menos un hiperescalador recorte sus previsiones de inversión en capex de IA en los próximos 6 meses.",
+      "Las bolsas de Europa (Stoxx 600) y de la India (Nifty) presentan correlaciones bajas o negativas frente al Nasdaq 100, actuando como refugio contra la corrección tecnológica.",
+      "El dato de empleo ADP promedia solo 1.250 empleos creados por semana en el último mes, mientras el IPP subyacente subió un 0,4 % frente al 0,2 % previsto.",
+      "El S&P 500 se sitúa en un soporte clave semanal en la zona de 6.985-7.000 puntos; perder este nivel abriría el camino hacia los 6.660 puntos."
+    ],
+    "tesis_principal": "El pinchazo de la narrativa de gasto en infraestructura de inteligencia artificial y la falta de liquidez remanente en los grandes fondos sitúan al mercado en una posición técnica muy vulnerable y dependiente de soportes críticos como los 7.000 puntos del S&P 500.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Bolsa EE. UU.",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Empleo",
+      "Bancos",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "Nvidia",
+      "Amazon",
+      "Apple",
+      "Tesla",
+      "Meta",
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "Dow Jones",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "Stoxx 600",
+      "Nifty",
+      "KOSPI 200",
+      "Nikkei 225",
+      "Oro",
+      "Petróleo",
+      "VIX",
+      "Bono estadounidense a 10 años",
+      "Bund alemán",
+      "Bitcoin"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.5,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Crecen las dudas sobre la rentabilidad real de los chips y el 56 % de los gestores prevé recortes de capex por parte de los hiperescaladores."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Nvidia pierde soportes de muy largo plazo y se enfrenta a problemas de entregas y restricciones a Asia."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Los gestores ya no tienen liquidez para sostener subidas (efectivo en el 3,5 %) y los índices amenazan soportes clave."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "El mercado monetario descuenta ya un 78 % de probabilidad de una subida de tipos en enero tras el repunte del IPP."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "El ETF bancario estadounidense acumula 12 sesiones seguidas de caídas en un entorno de temor por ciberseguridad."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "El S&P 500 se encuentra al borde de perder la banda inferior de Mogalef y el nivel psicológico de los 7.000 puntos."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el futuro del S&P 500 pierde la zona de soporte de 6.985 a 7.000 puntos, la caída podría extenderse hasta los 6.660 puntos.",
+        "activo_o_variable": "S&P 500 (Futuro Mini)",
+        "direccion": "baja",
+        "horizonte": "medio plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Al menos un gran hiperescalador de la nube anunciará recortes en sus planes de inversión (capex) en inteligencia artificial en los próximos 6 meses.",
+        "activo_o_variable": "Capex en IA de hiperescaladores",
+        "direccion": "baja",
+        "horizonte": "6 meses",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Nvidia cotiza en torno a 120 dólares, habiendo perdido casi el 50 % de su valor desde los máximos de 250 dólares.",
+      "El 78 % de probabilidad implícita en los derivados monetarios apunta a una subida de tipos de interés de la Fed en enero de 2027.",
+      "El IPP subyacente mensual subió un 0,4 % cuando se esperaba un 0,2 %.",
+      "La encuesta ADP refleja una media de solo 1.250 empleos semanales creados en las últimas cuatro semanas.",
+      "El nivel de efectivo de los gestores globales de fondos según Bank of America cayó del 3,6 % al 3,5 %, uno de los niveles más bajos desde 1999.",
+      "La correlación a 3 meses entre el índice indio Nifty y los índices tecnológicos asiáticos expuestos a IA se sitúa en -0,34.",
+      "La ganancia acumulada de las carteras minoristas en acciones de IA ha descendido desde el +121 % en septiembre hasta el +38 % actual.",
+      "El ETF del sector bancario estadounidense registra 12 días consecutivos de pérdidas, marcando un récord histórico."
+    ],
+    "riesgos_mencionados": [
+      "Pinchazo de la burbuja de inteligencia artificial (35 % de preocupación según gestores de fondos).",
+      "Evento de crédito provocado por la deuda emitida para financiar capex de IA en hiperescaladores (34 %).",
+      "Subida desordenada de las rentabilidades de la deuda soberana (11 %).",
+      "Falta de potencia eléctrica en centros de datos de Amazon (AWS) que deja chips GB300 inutilizados.",
+      "Vulnerabilidades graves de ciberseguridad en medios de pago y banca comercial (filtración de 500.000 tarjetas en Redsys).",
+      "Volatilidad añadida por el vencimiento trimestral de derivados (cuádruple hora bruja)."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

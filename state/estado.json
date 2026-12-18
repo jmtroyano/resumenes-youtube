@@ -700,7 +700,11 @@
   "tU4Qnh7L6pU": "2026-12-17T13:34:32.804326+00:00",
   "FEmE4eMntsI": "2026-12-17T13:37:15.513893+00:00",
   "6r5ZlpVX6zg": "2026-12-17T19:49:18.259099+00:00",
-  "MNT-cx6_Y7E": "2026-12-17T19:55:07.304692+00:00"
+  "MNT-cx6_Y7E": "2026-12-17T19:55:07.304692+00:00",
+  "sT26jX3y9uI": "2026-12-18T00:45:00.883791+00:00",
+  "7SQJvHD3ibs": "2026-12-18T00:46:26.121773+00:00",
+  "C-dUWGS5pCQ": "2026-12-18T00:48:04.909435+00:00",
+  "HzJBSQ7CRV4": "2026-12-18T00:50:09.845494+00:00"
  },
  "cola": [
   {
@@ -822,46 +826,6 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 0,
    "en_cola_desde": "2026-12-14T14:20:21.061295+00:00"
-  },
-  {
-   "video_id": "C-dUWGS5pCQ",
-   "titulo": "¿Manos fuertes no quieren que suba bolsa demasiado? -  Apertura Cárpatos",
-   "url": "https://www.youtube.com/watch?v=C-dUWGS5pCQ",
-   "publicado": "2026-12-15T08:23:30+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-15T12:02:32.561555+00:00"
-  },
-  {
-   "video_id": "HzJBSQ7CRV4",
-   "titulo": "Anthropic abre mañana ventana de venta - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=HzJBSQ7CRV4",
-   "publicado": "2026-12-14T16:46:05+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-15T12:02:32.561555+00:00"
-  },
-  {
-   "video_id": "7SQJvHD3ibs",
-   "titulo": "Nvidia en soporte mayor de largo - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=7SQJvHD3ibs",
-   "publicado": "2026-12-15T17:00:00+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-16T05:59:06.088314+00:00"
-  },
-  {
-   "video_id": "sT26jX3y9uI",
-   "titulo": "Gamma negativa da alas a la subida - Cierre Cárpatos",
-   "url": "https://www.youtube.com/watch?v=sT26jX3y9uI",
-   "publicado": "2026-12-17T17:29:30+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-17T19:46:18.093005+00:00"
   }
  ],
  "fallidos": {

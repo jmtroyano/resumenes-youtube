@@ -1,0 +1,123 @@
+{
+  "video_id": "C-dUWGS5pCQ",
+  "url": "https://www.youtube.com/watch?v=C-dUWGS5pCQ",
+  "titulo": "¿Manos fuertes no quieren que suba bolsa demasiado? -  Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-15T08:23:30+00:00",
+  "fecha_resumen": "2026-12-18T00:48:03.362529+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la debilidad y volatilidad de las bolsas tras los bandazos recientes y la fuerte venta intradía registrada en Wall Street. Destaca la notable racha bajista del sector bancario global, presionado por el aumento de la morosidad y el temor a ciberataques impulsados por inteligencia artificial. Asimismo, expone el informe de Goldman Sachs que revela que los grandes inversores institucionales prefieren evitar un 'melt-up' o subida vertical a final de año dado su escaso posicionamiento y la falta de liquidez, mientras surgen dudas crecientes sobre la sostenibilidad del capex y los ingresos en el sector de la IA.",
+    "ideas_clave": [
+      "Fuerte volatilidad y ventas sin catalizador evidente: el futuro del Nasdaq experimentó una caída intradía del 3,08% desde máximos a mínimos de la sesión previa.",
+      "El sector bancario acumula 11 sesiones consecutivas a la baja a nivel global debido al temor a ciberataques con IA y al encarecimiento de la financiación, con la tasa de morosidad en prestatarios pequeños escalando al 6,6%.",
+      "Goldman Sachs advierte de una liquidez de solo un tercio de lo normal en el S&P 500 y ventas de CTAs por 19.000 millones de dólares, en un entorno donde los grandes gestores prefieren que el mercado no suba verticalmente para no quedar descolgados.",
+      "Bank of America alerta de inconsistencias graves en el relato de la IA: las previsiones de ingresos por chips (+31%) superan ampliamente el capex previsto por los hiperescaladores (+8%) para 2027-2028.",
+      "Oracle presentó buenos beneficios pero su flujo de caja libre trimestral se hundió a -24.418 millones de dólares y los anticipos de clientes se desplomaron de 11.363 millones a solo 504 millones.",
+      "Mike Wilson (Morgan Stanley) defiende que no se repite el escenario de finales de 2018 gracias a que el balance de la Fed crece en 200.000 millones y las revisiones de beneficios son positivas, proyectando un escenario base de 8.700 puntos para el S&P 500."
+    ],
+    "tesis_principal": "El mercado se encuentra en una situación de extrema fragilidad por falta de liquidez, dudas de sobrevaloración y capex en IA, y presión en los bancos; además, los grandes gestores institucionales no desean un rally vertical de cierre de año debido a su posicionamiento defensivo.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Tecnología e inteligencia artificial",
+      "Bancos",
+      "Semiconductores",
+      "Liquidez y crédito",
+      "Resultados empresariales",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Dow Jones",
+      "Russell 2000",
+      "DAX",
+      "Euro Stoxx 50",
+      "STXE 600 Banks",
+      "Bono EE. UU. 10 años",
+      "Bund",
+      "VIX",
+      "Oro",
+      "Petróleo WTI",
+      "Bitcoin",
+      "Nvidia",
+      "Oracle",
+      "Apple",
+      "Amazon",
+      "Meta",
+      "Anthropic"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.45,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Mercado frágil, con liquidez a un tercio de lo habitual y ventas agresivas ante cualquier repunte."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Racha de 11 sesiones a la baja globalmente, aumento de mora en pequeñas empresas y alarma ante riesgos de ciberseguridad."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Discrepancias notables entre gasto de hiperescaladores y previsiones de ventas de chips, junto con problemas de caja como en Oracle."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "La profundidad del libro de órdenes se sitúa en un tercio de lo normal, provocando movimientos desproporcionados."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Mike Wilson (Morgan Stanley) establece su objetivo base para el S&P 500 a 12 meses en 8.700 puntos, con un escenario alcista de 10.000 y uno bajista de 6.000 puntos.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "sube",
+        "horizonte": "12 meses",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "SpotGamma señala que por encima de 135 dólares en Nvidia podrían acelerarse las subidas.",
+        "activo_o_variable": "Nvidia",
+        "direccion": "sube",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Caída del Nasdaq del 3,08% entre máximos y mínimos en la sesión anterior sin noticias específicas de gravedad.",
+      "El sector bancario encadena 11 sesiones consecutivas de caídas; la morosidad en prestatarios pequeños subió al 6,6% en noviembre frente al 1,6% de grandes corporaciones.",
+      "La profundidad de la cartera de órdenes del S&P 500 está en un tercio de su media diaria del año.",
+      "CTAs pasaron de compras estimadas de 59.000 millones de dólares hace una semana a ventas de 19.000 millones.",
+      "El flujo de caja libre de Oracle se situó en -24.418 millones de dólares y los anticipos de clientes bajaron de 11.363 millones a solo 504 millones de dólares.",
+      "BofA subraya que se descuenta un crecimiento del beneficio del S&P 500 del 16% en 2026, lo que exigiría a la tecnología crecer por encima del 20% anual (ritmo del 18% a 5 años no visto desde 1931).",
+      "Soporte técnico clave semanal en el S&P 500 en 6.790 y resistencia psicológica y cuantitativa en 7.000 y 7.100 puntos."
+    ],
+    "riesgos_mencionados": [
+      "Ciberseguridad y ataques masivos mediante inteligencia artificial contra el sistema financiero bancario.",
+      "Incremento de la morosidad en deuda corporativa de empresas medianas y pequeñas por tipos de interés elevados.",
+      "Falta de liquidez severa que amplifica cualquier orden de venta en los índices.",
+      "Posible error de política monetaria de la Reserva Federal que desemboque en recesión (advertido por Bill Ackman).",
+      "Desajuste entre el capex real de las grandes tecnológicas y las expectativas desorbitadas de ingresos por chips de IA.",
+      "Ventana de venta de insiders en Anthropic por valor de 37.000 millones de dólares."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "video_id": "sT26jX3y9uI",
+  "url": "https://www.youtube.com/watch?v=sT26jX3y9uI",
+  "titulo": "Gamma negativa da alas a la subida - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-17T17:29:30+00:00",
+  "fecha_resumen": "2026-12-18T00:44:57.811115+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza el potente rebote en las bolsas estadounidenses y europeas, impulsado de forma mecánica por una posición de gamma negativa récord de los intermediarios financieros, que acelera violentamente las compras para cerrar coberturas. A este movimiento técnico se suma la previsión de fuertes rebalanceos de fondos de pensiones a fin de mes y la recuperación del sector tecnológico tras el respaldo explícito de Howard Lutnick a Nvidia. Sin embargo, persisten señales de alerta macroeconómica y técnica, destacando la rentabilidad del bono estadounidense a 10 años rozando el 5%, el repunte del crudo por tensiones con Irán y la advertencia de analistas como Jonathan Krinsky de que aún no se dan las condiciones de un suelo definitivo.",
+    "ideas_clave": [
+      "La gamma negativa estimada de los intermediarios en el S&P 500 alcanzó su nivel más negativo desde 2010, actuando como acelerador del rebote hasta zonas de 7.400-7.500 puntos.",
+      "Se estiman compras masivas por rebalanceo de fin de mes de fondos de pensiones de EE. UU. por unos 63.120 millones de dólares, el nivel más alto visto desde la crisis del COVID.",
+      "El sector tecnológico lidera las subidas encabezado por Nvidia (+7,7% y superando el +8% intradía) tras el respaldo público brindado por Howard Lutnick.",
+      "El Banco Central Europeo subió tipos 25 puntos básicos conforme a lo previsto, mientras que el Banco de Inglaterra sorprendió pausando los tipos con una votación ajustada de 5 a 4.",
+      "Jonathan Krinsky (BTIG) advierte de que el mercado aún no ha hecho suelo consistente: el 27% de los valores del S&P 500 cotiza sobre su media de 50 sesiones (por encima del umbral del 17% histórico de suelos) y la ratio put/call no refleja pánico suficiente.",
+      "El crudo WTI se dispara más del 3,9% superando los 81 dólares por barril tras exigir Irán autorizaciones para el tránsito de buques en el Golfo Pérsico.",
+      "Los bonos continúan bajo presión vendedora, impulsando el rendimiento del bono estadounidense a 10 años al 4,97%, muy cerca del nivel psicológico del 5%."
+    ],
+    "tesis_principal": "El rebote actual de las bolsas no replica el desplome de diciembre de 2018 debido a la fortísima aceleración técnica provocada por la gamma negativa y los rebalanceos de fin de mes, si bien los altos rendimientos de los bonos y la falta de capitulación técnica obligan a mantener la cautela sobre la sostenibilidad de un suelo definitivo.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Semiconductores",
+      "Tecnología e inteligencia artificial",
+      "Bonos y renta fija",
+      "BCE y tipos de interés Europa",
+      "Otros bancos centrales",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Energía y petróleo",
+      "Análisis técnico",
+      "Empleo"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Nvidia",
+      "Apple",
+      "Micron",
+      "Alphabet",
+      "Microsoft",
+      "SpaceX",
+      "Broadcom",
+      "Petróleo WTI",
+      "Oro",
+      "Bitcoin",
+      "Bono EE. UU. a 10 años",
+      "Bund alemán",
+      "EUR/USD",
+      "USD/JPY"
+    ],
+    "sentimiento_general": "alcista",
+    "puntuacion_sentimiento": 0.55,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "alcista",
+        "puntuacion": 0.7,
+        "justificacion": "Fuerte rebote intradía acelerado por gamma negativa, cierre masivo de cortos y rebalanceos multimillonarios."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "alcista",
+        "puntuacion": 0.8,
+        "justificacion": "Subidas contundentes en Nvidia tras el respaldo de Lutnick e inversiones millonarias anunciadas por Micron."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Ventas continuas en deuda soberana que empujan los rendimientos a 10 años en EE. UU. casi al 5%."
+      },
+      {
+        "tema": "Energía y petróleo",
+        "sentimiento": "alcista",
+        "puntuacion": 0.65,
+        "justificacion": "El crudo repunta cerca del 4% debido a la tensión geopolítica y bloqueos marítimos de Irán en el Golfo Pérsico."
+      },
+      {
+        "tema": "Inflación",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Los precios de importación registran subidas récord en bienes de capital y electrónica, presionando al alza las expectativas de precios."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El rebote choca con resistencias clave y analistas como Krinsky señalan complacencia y falta de limpieza para dar por confirmado el suelo."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "La gamma negativa de los intermediarios seguirá impulsando con violencia las subidas hasta acercarse a los 7.400-7.500 puntos del S&P 500, donde su efecto se anula.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Los fondos de pensiones ejecutarán compras masivas de renta variable estadounidense a fin de mes por unos 63.120 millones de dólares.",
+        "activo_o_variable": "Bolsa EE. UU.",
+        "direccion": "sube",
+        "horizonte": "fin de mes",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "El Banco de Inglaterra subirá los tipos de interés en su reunión de febrero tras la pausa actual.",
+        "activo_o_variable": "Tipos de interés Banco de Inglaterra",
+        "direccion": "sube",
+        "horizonte": "febrero",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si el futuro del S&P 500 perfora los 6.900 puntos se activará una señal de alerta roja bajista.",
+        "activo_o_variable": "Futuro S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Gamma negativa de los intermediarios en su nivel más extremo desde el año 2010, amplificando el recorrido al alza.",
+      "El efecto de la gamma negativa pierde fuerza a medida que el S&P 500 sube hacia 7.400 y se disipa completamente hacia los 7.500 puntos.",
+      "Estimación de compras por rebalanceo de fondos de pensiones de 63.120 millones de dólares a cierre de mes.",
+      "Nvidia sube un 7,7% tras las declaraciones de apoyo de Howard Lutnick en su comparecencia.",
+      "Micron anuncia una inversión de 25.000 millones de dólares en memorias previo a la publicación de sus resultados.",
+      "La amplitud de mercado en el S&P 500 muestra 365 valores al alza frente a 132 a la baja.",
+      "El Banco Central Europeo subió tipos 25 pb, mientras que el Banco de Inglaterra mantuvo tipos en votación 5 a 4 pese al 83% de probabilidades descontadas de subida.",
+      "Peticiones semanales de subsidio por desempleo en EE. UU. en 181.000 frente a 195.000 esperadas, aunque el dato está distorsionado por ciberataques en 17 estados.",
+      "Rendimiento del bono estadounidense a 10 años repunta hasta el 4,969%.",
+      "Precios de importación de bienes de capital subieron 1,8% en el mes y 11,8% interanual, la mayor subida de la serie histórica iniciada en 1989.",
+      "Jonathan Krinsky señala que el 27% de valores sobre la media de 50 sesiones y las ratios put/call de 0,63 en acciones y 0,96 compuesto reflejan complacencia y no un suelo real (que históricamente exige menos del 17%)."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de que el rendimiento del bono a 10 años supere y consolide el 5%, lo que penalizaría a la renta variable.",
+      "Tensiones geopolíticas con Irán en el Golfo Pérsico que presionan el precio del crudo al alza e introducen riesgo inflacionario.",
+      "Falta de suelo definitivo según el análisis técnico de amplitud y coberturas de BTIG.",
+      "Resistencias técnicas inmediatas en el S&P 500 en la media de 200 periodos (7.280 puntos) y la zona 7.200-7.250.",
+      "Pérdida del soporte de 6.900 puntos en el S&P 500 que desataría una alerta bajista mayor."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Jonathan Krinsky (citado)",
+      "Howard Lutnick (citado)",
+      "Hammack (citada)",
+      "Austan Goolsbee (citado)"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

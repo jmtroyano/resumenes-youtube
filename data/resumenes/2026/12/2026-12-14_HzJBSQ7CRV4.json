@@ -1,0 +1,131 @@
+{
+  "video_id": "HzJBSQ7CRV4",
+  "url": "https://www.youtube.com/watch?v=HzJBSQ7CRV4",
+  "titulo": "Anthropic abre mañana ventana de venta - Cierre Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-14T16:46:05+00:00",
+  "fecha_resumen": "2026-12-18T00:50:08.290590+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Las bolsas intentan rebotar lideradas por el castigado sector de inteligencia artificial tras alcanzar niveles mínimos de sentimiento, mientras que la tendencia técnica a corto plazo en Wall Street sigue siendo bajista. A pesar de una corrección acumulada del 9,6% en el S&P 500, los datos de crédito y desempleo no muestran señales de recesión macroeconómica. En el ámbito corporativo, destaca la apertura de la ventana de venta de 37.000 millones de dólares en acciones de Anthropic y la presión de la Fed, con declaraciones que apuntan a más subidas de tipos hasta 2027.",
+    "ideas_clave": [
+      "El sentimiento sobre la inteligencia artificial ha tocado mínimos históricos según HSBC y Bloomberg, propiciando un intento de rebote en semiconductores y memoria impulsado por mejoras de recomendación de Bank of America a Marvell y Coherent.",
+      "Si diciembre cierra en negativo (actualmente cae un 3,8%), 2026 será el primer año desde 1950 en que el S&P 500 encadene caídas consecutivas en septiembre, octubre, noviembre y diciembre.",
+      "Deutsche Bank señala que la caída del 9,6% desde máximos en el S&P 500 es moderada comparada con crisis previas, y el diferencial de bonos de alto rendimiento (372 pb) y las peticiones de desempleo (190.000) no alertan de recesión.",
+      "Anthropic afronta mañana la apertura de la ventana de desinversión de 37.000 millones de dólares para empleados e inversores tempranos, tras recibir recomendaciones unánimes de compra de 21 analistas.",
+      "Musalem, de la Reserva Federal, mantiene un sesgo muy restrictivo afirmando que los tipos de interés deberán subir varias veces más hasta finales de la primavera de 2027.",
+      "En el plano técnico, el futuro del Mini S&P 500 mantiene tendencia bajista a corto plazo mientras no supere la resistencia de los 7.200 puntos, con soportes clave en 7.125, 7.096 y 7.050."
+    ],
+    "tesis_principal": "El mercado experimenta un rebote técnico puntual por sobreventa extrema en valores de inteligencia artificial, pero la presión bajista persiste debido a la postura monetaria dura de la Reserva Federal y el riesgo de exceso de capacidad en infraestructuras tecnológicas.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Fed y tipos de interés EE. UU.",
+      "Bonos y renta fija",
+      "Liquidez y crédito",
+      "Empleo",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "DAX",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Dólar Index",
+      "EUR/USD",
+      "USD/JPY",
+      "Bitcoin",
+      "Oro",
+      "Petróleo Brent",
+      "Marvell Technology",
+      "Coherent",
+      "Oracle",
+      "Anthropic",
+      "Nvidia",
+      "Apple",
+      "Tesla",
+      "Alphabet",
+      "Meta",
+      "CoreWeave"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.35,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "La tendencia técnica a corto plazo es nítidamente bajista y diciembre acumula una caída del 3,8%."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Hay rebote técnico por sentimiento en mínimos, pero existen riesgos de sobreinversión en capacidad de cómputo y presión competitiva."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "Miembros de la Fed plantean la necesidad de múltiples subidas adicionales de tipos de interés hasta bien entrado 2027."
+      },
+      {
+        "tema": "Bonos y renta fija",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "El rendimiento del bono a diez años se mantiene estable cerca del 4,90% y los diferenciales corporativos no reflejan estrés de crédito."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El futuro del Mini S&P 500 definirá un movimiento violento al resolver la figura de triángulo ascendente en gráfico horario.",
+        "activo_o_variable": "Mini S&P 500",
+        "direccion": "lateral",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Habrá ventas significativas en Anthropic tras desbloquearse 37.000 millones de dólares en acciones.",
+        "activo_o_variable": "Anthropic",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "La Reserva Federal tendrá que subir los tipos de interés varias veces más hasta finales de la primavera de 2027.",
+        "activo_o_variable": "Tipos de interés Fed",
+        "direccion": "sube",
+        "horizonte": "primavera 2027",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "El sentimiento hacia la IA alcanzó el nivel más bajo desde el lanzamiento de ChatGPT según el índice de Bloomberg y HSBC.",
+      "El S&P 500 acumula una bajada del 9,6% desde máximos, muy lejos del -56,8% de la crisis financiera de 2008 o del -34% del Covid.",
+      "El diferencial de bonos high yield se sitúa en 372 puntos básicos, cinco veces inferior al pico de 2008 (1.971 pb).",
+      "Las peticiones semanales de subsidio de desempleo en EE. UU. se encuentran en torno a 190.000, niveles mínimos históricos.",
+      "CoreWeave emitió 4.300 millones de dólares en deuda con vencimiento a diciembre de 2032 con un cupón del 7,4%, por debajo de su coste medio del 7,9%.",
+      "La capacidad de cómputo proyectada para 2028 se multiplicará por cerca de siete respecto a los niveles de 2026."
+    ],
+    "riesgos_mencionados": [
+      "Exceso de inversión en capex e infraestructuras de cómputo frente a la demanda real.",
+      "Posible salida masiva de papel por valor de 37.000 millones de dólares en Anthropic tras el fin de restricciones a empleados.",
+      "Endurecimiento de restricciones del Senado estadounidense a las exportaciones de semiconductores de Nvidia a China y el sudeste asiático.",
+      "Disrupciones algorítmicas o nuevos paradigmas de entrenamiento (como JEPA) que puedan reducir drásticamente la necesidad de hardware puntero.",
+      "Pérdida del soporte técnico de 7.000 / 7.050 en el futuro del S&P 500."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
