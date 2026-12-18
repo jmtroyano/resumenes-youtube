@@ -1,0 +1,103 @@
+{
+  "video_id": "T4GQPTJp1vU",
+  "url": "https://www.youtube.com/watch?v=T4GQPTJp1vU",
+  "titulo": "Pauta estacional favorable en SP500 - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-14T12:32:16+00:00",
+  "fecha_resumen": "2026-12-18T09:51:06.159093+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El rebote de las bolsas pierde fuerza debido a una serie de noticias desfavorables en torno al sector de la inteligencia artificial. En Estados Unidos, Nvidia afronta presiones políticas del Senado para bloquear sus licencias de exportación a China y al sudeste asiático, además de un recorte de precio objetivo por parte de Evercore, mientras que Anthropic se enfrenta al fin del bloqueo de venta de acciones por 37.000 millones de dólares. En Europa, el sector del automóvil y las telecomunicaciones muestran solidez por mejoras de recomendación, en contraste con el desplome del 13% de Puma tras malos resultados. Como contrapunto técnico positivo, la pauta estacional de Seasonax refleja un comportamiento históricamente muy alcista para el S&P 500 entre finales de diciembre y enero.",
+    "ideas_clave": [
+      "Senadores estadounidenses de ambos partidos presionan para revocar las licencias de exportación de chips de Nvidia a China y el sudeste asiático, cuestionando además la veracidad de algunas ventas.",
+      "Evercore rebaja sustancialmente el precio objetivo de Nvidia, incrementando el escepticismo sobre el sector de semiconductores.",
+      "Anthropic libera el veto de venta para 303 millones de acciones valoradas en unos 37.000 millones de dólares, lo que despierta el temor a un aluvión de ventas de papel en el mercado.",
+      "Preocupación por la concentración de ingresos en el sector de la IA: según informes, el 1% de los clientes genera el 80% de la facturación en Anthropic y OpenAI.",
+      "En Europa, el sector automotriz sube un 1,43% tras mejorar Barclays la recomendación de BMW a sobreponderar, y las telecos avanzan un 1,13% impulsadas por KPN y la rotación defensiva.",
+      "Puma se hunde un 13% en bolsa tras presentar resultados trimestrales peores de lo previsto por problemas de impago o retraso con un cliente relevante en Norteamérica.",
+      "La pauta estacional del S&P 500 entre el 28 de diciembre y el 31 de enero ha sido positiva en 9 de los últimos 10 años, con una subida media del +2,22% según Seasonax."
+    ],
+    "tesis_principal": "El rebote del mercado se desinfla ante el deterioro del sentimiento en las grandes firmas de inteligencia artificial y semiconductores, aunque la pauta estacional de fin de año y ciertos sectores tradicionales europeos ofrecen soporte relativo.",
+    "temas": [
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Resultados empresariales"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nvidia",
+      "Anthropic",
+      "Oracle",
+      "OpenAI",
+      "BMW",
+      "KPN",
+      "Puma",
+      "Adidas"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.35,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Aumentan las dudas por la excesiva concentración de clientes y la presión de ventas masivas tras el fin del bloqueo de acciones en Anthropic."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Nvidia sufre presión política del Senado estadounidense para cortar sus exportaciones y un recorte notable de precio objetivo."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Comportamiento mixto con avances en autos y telecos pero lastrado por el desplome puntual de Puma."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.1,
+        "justificacion": "Pérdida de fuelle intradía por las tecnológicas, aunque respaldada históricamente por una pauta estacional muy positiva a fin de año."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Se prevé una venta efectiva de una buena parte de los 303 millones de acciones liberadas del bloqueo de Anthropic a partir de la próxima sesión.",
+        "activo_o_variable": "Anthropic",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Fin del bloqueo en Anthropic de 303 millones de acciones por un valor acumulado de 37.000 millones de dólares.",
+      "El 1% de los clientes representa el 80% de los ingresos tanto en Anthropic como en OpenAI.",
+      "Nueve firmas de análisis han publicado recomendaciones positivas unánimes para Anthropic tras el cese del veto de cobertura.",
+      "El sector del automóvil europeo sube un 1,43% impulsado por la mejora de Barclays sobre BMW a sobreponderar.",
+      "El sector de telecomunicaciones europeo avanza un 1,13% apoyado por UBS y la búsqueda de valores defensivos frente a la IA.",
+      "Puma cae un 13% en bolsa tras resultados débiles y problemas con un cliente destacado de Canadá/EE. UU.",
+      "Estudio de Seasonax: el S&P 500 subió en 9 de los últimos 10 años entre el 28 de diciembre y el 31 de enero, con una ganancia media de +2,22%."
+    ],
+    "riesgos_mencionados": [
+      "Restricciones regulatorias y retirada de licencias de exportación de chips a China y sudeste asiático para Nvidia.",
+      "Acusaciones de senadores de EE. UU. sobre presunta información falsa en ventas de Nvidia.",
+      "Presión vendedora por exceso de oferta de títulos ante el fin del lock-up de Anthropic.",
+      "Riesgo de concentración extrema de ingresos en compañías de inteligencia artificial (80% concentrado en 1% de clientes).",
+      "Incertidumbre y cautela ante los resultados trimestrales de Oracle tras el cierre."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

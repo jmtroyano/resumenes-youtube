@@ -1,0 +1,120 @@
+{
+  "video_id": "TrfKvj0042c",
+  "url": "https://www.youtube.com/watch?v=TrfKvj0042c",
+  "titulo": "Pauta estacional en Nasdaq negativa - Apertura Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-14T07:55:54+00:00",
+  "fecha_resumen": "2026-12-18T09:56:02.271528+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la apertura de mercado advirtiendo que, pese a los leves rebotes iniciales, el trasfondo técnico y cuantitativo es marcadamente negativo. Destaca una severa pauta estacional bajista en el Nasdaq 100 identificada por BTIG tras la sesión del viernes, que históricamente ha precedido a caídas medias del 7,4% a dos semanas y del 18% a dos meses sin apenas casos positivos. Además, alerta sobre la extrema dependencia del crecimiento económico de la construcción de centros de datos de IA, el récord de 10 sesiones consecutivas de caídas en el sector bancario estadounidense y la falta de capitulación inversora en tecnología.",
+    "ideas_clave": [
+      "Una pauta técnica en el Nasdaq detectada por BTIG tras cumplir cuatro condiciones bajistas muestra que, en los 11 precedentes desde 1990, el índice bajó de media un 7,4% a 10 sesiones (con 0% de casos positivos) y un 18% a 40 sesiones.",
+      "El gasto en construcción privada en EE. UU. se encuentra dopado por la inversión en centros de datos de IA, mientras que el resto de la construcción se ha desplomado.",
+      "El ETF de banca estadounidense (KBE) acumula 10 sesiones seguidas a la baja, una racha negativa histórica que no se vio ni durante la crisis financiera de 2008.",
+      "El descuento de valoración (PER forward) del S&P 500 Growth respecto al S&P 500 Value ha caído a niveles no vistos desde la Gran Crisis Financiera de 2008.",
+      "Los inversores minoristas registraron en noviembre su mayor saldo neto vendedor desde 2017 fuera de Nvidia y Anthropic, concentrando compras casi exclusivamente en estos dos valores.",
+      "Financial Times advierte sobre el riesgo sistémico de 200.000 millones de dólares en deuda garantizada únicamente con microchips, activos sujetos a una rápida depreciación tecnológica.",
+      "Semana de cuádruple hora bruja con vencimiento trimestral de derivados, caracterizada por gamma extremadamente negativa y escasa liquidez, lo que amplificará cualquier movimiento.",
+      "OpenAI incumplió en un 42% sus objetivos internos de ventas corporativas en noviembre, lanzando precipitadamente ChatGPT 6.3 Astra para intentar recuperar terreno."
+    ],
+    "tesis_principal": "El mercado estadounidense afronta un escenario de alta vulnerabilidad y riesgo bajista inminente debido a pautas técnicas históricamente letales en el Nasdaq, el agotamiento del sector bancario, la sobreconcentración en IA y la presencia de gamma supernegativa en plena semana de vencimientos.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Bancos",
+      "Análisis técnico",
+      "Liquidez y crédito",
+      "Resultados empresariales",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "Nasdaq 100",
+      "S&P 500",
+      "ETF KBE",
+      "Nvidia",
+      "Anthropic",
+      "Oracle",
+      "CoreWeave",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "Ibex 35",
+      "Petróleo",
+      "Oro",
+      "Bitcoin"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "La combinación de pautas estacionales muy adversas, gamma negativa y ventas masivas de inversores atrapados anticipa caídas pronunciadas."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Incertidumbre por el excesivo endeudamiento garantizado con chips que se deprecian rápidamente y fallo de ingresos corporativos en OpenAI."
+      },
+      {
+        "tema": "Bancos",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.8,
+        "justificacion": "El ETF bancario KBE sufre una racha histórica de 10 sesiones consecutivas a la baja, peor que en la crisis de 2008."
+      },
+      {
+        "tema": "Análisis técnico",
+        "sentimiento": "bajista",
+        "puntuacion": -0.75,
+        "justificacion": "La señal de BTIG para el Nasdaq y los soportes frágiles del S&P 500 apuntan a correcciones severas de corto y medio plazo."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "La escasa liquidez actual en el mercado magnifica la volatilidad generada por los creadores de mercado bajo gamma negativa."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "El Nasdaq 100 registrará caídas significativas en un horizonte de 10 a 40 sesiones bursátiles según la pauta cuantitativa de BTIG",
+        "activo_o_variable": "Nasdaq 100",
+        "direccion": "baja",
+        "horizonte": "corto a medio plazo (10 a 40 sesiones)",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Las opciones sobre acciones de Oracle descuentan un movimiento brusco de entre el 14% y el 15% tras la publicación de sus resultados",
+        "activo_o_variable": "Oracle",
+        "direccion": "no aplica",
+        "horizonte": "inmediato (tras el cierre)",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "En las 11 ocasiones históricas desde 1990 en que se activó la señal de BTIG en el Nasdaq, la rentabilidad media fue de -7,4% tras 10 sesiones (0 de 11 positivas) y de -18% tras 40 sesiones (9% positivas).",
+      "En noviembre de 2026 los inversores minoristas vendieron 1.530 millones de dólares del mercado general, comprando únicamente 4.380 millones en Nvidia y 712 millones en Anthropic.",
+      "Existen 200.000 millones de dólares en préstamos estructurados con garantías basadas exclusivamente en procesadores/chips de IA.",
+      "OpenAI se situó un 42% por debajo de su previsión de ventas corporativas para el mes de noviembre.",
+      "El S&P 500 tiene soporte inmediato en 7.000 puntos y soportes mayores en 6.870 y 6.800 (media de 100 y banda Mogalef semanal), con resistencia clave en 7.250-7.300 puntos."
+    ],
+    "riesgos_mencionados": [
+      "Riesgo de colateral en la deuda ligada a IA debido a la depreciación acelerada de los microchips que respaldan los créditos.",
+      "Efecto amplificador de caídas por gamma profundamente negativa y baja liquidez durante la semana de vencimiento trimestral de derivados.",
+      "Contagio a la economía real si se pincha la burbuja de gasto e infraestructuras en centros de datos.",
+      "Distorsión en las estadísticas de paro semanal estadounidense a causa de ciberataques sufridos en 17 estados."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
