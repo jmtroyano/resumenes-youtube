@@ -783,24 +783,24 @@
    "en_cola_desde": "2026-12-08T04:26:51.270194+00:00"
   },
   {
-   "video_id": "1t-txOdiLrg",
-   "titulo": "Europa mejor que Wall Street - Media sesión Cárpatos",
-   "url": "https://www.youtube.com/watch?v=1t-txOdiLrg",
-   "publicado": "2026-12-08T13:51:48+00:00",
-   "canal": "José Luis Cárpatos",
-   "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 2,
-   "en_cola_desde": "2026-12-08T18:39:11.472996+00:00"
-  },
-  {
    "video_id": "oTC2ErNrj5c",
    "titulo": "Rebote pero sigue desconfianza IA - Cárpatos Apertura",
    "url": "https://www.youtube.com/watch?v=oTC2ErNrj5c",
    "publicado": "2026-12-08T08:13:11+00:00",
    "canal": "José Luis Cárpatos",
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
-   "intentos": 0,
+   "intentos": 1,
    "en_cola_desde": "2026-12-08T18:39:11.472996+00:00"
+  },
+  {
+   "video_id": "UbS4Tn1FsWU",
+   "titulo": "La Gran Lección del PÓKER que Todo INVERSOR Debería Aprender",
+   "url": "https://www.youtube.com/watch?v=UbS4Tn1FsWU",
+   "publicado": "2026-12-18T19:00:38+00:00",
+   "canal": "Inversión Racional",
+   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
+   "intentos": 1,
+   "en_cola_desde": "2026-12-18T22:05:58.809357+00:00"
   }
  ],
  "fallidos": {
@@ -869,7 +869,8 @@
   "pa66o9E2nkc": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "NDdYz3a6NjI": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
   "My25Be1GyYg": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-  "N65KwY4DMBk": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "N65KwY4DMBk": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "1t-txOdiLrg": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
  },
  "aviso_config": null
 }
