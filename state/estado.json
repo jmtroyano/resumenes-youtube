@@ -709,7 +709,8 @@
   "T4GQPTJp1vU": "2026-12-18T09:51:07.595454+00:00",
   "TrfKvj0042c": "2026-12-18T09:56:03.800109+00:00",
   "6XHNcCjZX-Y": "2026-12-18T17:45:41.247554+00:00",
-  "oxvkxviK4L4": "2026-12-18T17:48:43.477523+00:00"
+  "oxvkxviK4L4": "2026-12-18T17:48:43.477523+00:00",
+  "UbS4Tn1FsWU": "2026-12-19T05:25:02.854597+00:00"
  },
  "cola": [
   {
@@ -791,16 +792,6 @@
    "clave_canal": "UCmJL2llHf2tEcDAjaz-LFgQ",
    "intentos": 1,
    "en_cola_desde": "2026-12-08T18:39:11.472996+00:00"
-  },
-  {
-   "video_id": "UbS4Tn1FsWU",
-   "titulo": "La Gran Lección del PÓKER que Todo INVERSOR Debería Aprender",
-   "url": "https://www.youtube.com/watch?v=UbS4Tn1FsWU",
-   "publicado": "2026-12-18T19:00:38+00:00",
-   "canal": "Inversión Racional",
-   "clave_canal": "UCcyKcWVyR-SiQxQhfKSPzNw",
-   "intentos": 1,
-   "en_cola_desde": "2026-12-18T22:05:58.809357+00:00"
   }
  ],
  "fallidos": {

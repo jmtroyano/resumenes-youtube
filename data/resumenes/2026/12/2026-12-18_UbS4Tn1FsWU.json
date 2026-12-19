@@ -1,0 +1,86 @@
+{
+  "video_id": "UbS4Tn1FsWU",
+  "url": "https://www.youtube.com/watch?v=UbS4Tn1FsWU",
+  "titulo": "La Gran Lección del PÓKER que Todo INVERSOR Debería Aprender",
+  "canal": "Inversión Racional",
+  "handle": "@InversionRacional",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "tertulia",
+  "fecha_publicacion": "2026-12-18T19:00:38+00:00",
+  "fecha_resumen": "2026-12-19T05:25:01.432185+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "Andrés González y Luis Miguel Ortiz analizan la traslación del concepto de valor esperado (EV) del póker al mundo de la inversión. A diferencia del póker, donde las reglas y probabilidades matemáticas son estáticas, en los mercados intervienen factores imprevistos y 'cisnes negros' que pueden alterar la tesis inicial. A través de casos reales como Grifols o NagaCorp, Andrés defiende centrarse en la calidad del proceso de decisión y el valor esperado a largo plazo por encima del resultado inmediato de una jugada o inversión.",
+    "ideas_clave": [
+      "El concepto de valor esperado (EV) del póker enseña a juzgar las decisiones por su probabilidad matemática y proceso a largo plazo, no por el resultado inmediato de ganar o perder una mano.",
+      "En los mercados financieros no hay límites de ganancias como en las casas de apuestas, pero las reglas no son fijas y eventos exógenos pueden alterar drásticamente la partida.",
+      "Andrés González expone que comprar acciones basándose en un análisis riguroso y múltiplos atractivos es una decisión con EV positivo, aun si eventos imprevisibles provocan caídas a corto plazo.",
+      "El caso de Grifols ejemplifica la varianza de mercado: tras comprar con respaldo de tesis de gestores profesionales, la destitución repentina de su consejero delegado provocó una caída del 10%.",
+      "El caso de NagaCorp (casino en Camboya) muestra una valoración extrema (PER 3x, EV/EBITDA 2x, caja neta y dividendo del 8%), afectada de inmediato por regulaciones de China contra el juego.",
+      "Invertir sin entender los fundamentales (como comprar Nvidia solo porque cae) equivale a apostar en un casino, mientras que repetir decisiones con valor esperado positivo conduce al éxito estadístico."
+    ],
+    "tesis_principal": "El éxito en la inversión bursátil exige adoptar la mentalidad probabilística del póker (valor esperado positivo), separando la calidad del proceso analítico de la varianza o los eventos fortuitos a corto plazo.",
+    "temas": [
+      "Value investing",
+      "Bolsa España",
+      "Mercados emergentes",
+      "China",
+      "Valoración de mercado y burbujas"
+    ],
+    "activos_mencionados": [
+      "Grifols",
+      "NagaCorp",
+      "Nvidia"
+    ],
+    "sentimiento_general": "neutral",
+    "puntuacion_sentimiento": 0.05,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Value investing",
+        "sentimiento": "alcista",
+        "puntuacion": 0.6,
+        "justificacion": "Se defiende que invertir con múltiplos muy bajos, balances saneados y valor esperado positivo genera rentabilidades satisfactorias al repetirse consistentemente en el tiempo."
+      },
+      {
+        "tema": "Bolsa España",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se comenta que Grifols cuenta con el respaldo de múltiples gestores profesionales en España pese a la volatilidad sufrida por el relevo de su dirección."
+      },
+      {
+        "tema": "China",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Se señala el impacto negativo de su crisis interna y el endurecimiento regulatorio gubernamental sobre el sector del juego en regiones vecinas."
+      },
+      {
+        "tema": "Mercados emergentes",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Se destacan oportunidades extremadamente baratas como NagaCorp en Camboya, aunque sujetas a riesgo geopolítico y regulatorio."
+      }
+    ],
+    "predicciones": [],
+    "datos_y_argumentos": [
+      "NagaCorp cotizaba a un PER de 3 veces, 2 veces EV/EBITDA, con posición de caja neta y un reparto de dividendo del 8%.",
+      "Grifols experimentó una caída inmediata del 10% tras la decisión sobrevenida del consejo de cesar a su consejero delegado.",
+      "NagaCorp sufrió una corrección adicional del 10% tras el anuncio oficial de China de endurecer las restricciones al juego transfronterizo.",
+      "En el póker, jugar 'all-in' con dos ases frente a una mano aleatoria otorga un 80% de probabilidad teórica de ganar, ilustrando el desfase entre probabilidad y azar en una única tirada."
+    ],
+    "riesgos_mencionados": [
+      "Cisnes negros y cambios repentinos en las reglas del juego que invalidan o retrasan la tesis inicial.",
+      "Riesgos regulatorios y gubernamentales, como la intervención de China contra el juego en el sudeste asiático.",
+      "Riesgo corporativo y de gestión, como relevos o destituciones abruptas en la cúpula directiva.",
+      "Sesgo de resultado: juzgar la validez de una inversión únicamente por la fluctuación del precio a corto plazo."
+    ],
+    "participantes": [
+      "Luis Miguel Ortiz",
+      "Andrés González",
+      "Gabriel Castro (mencionado)"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}
