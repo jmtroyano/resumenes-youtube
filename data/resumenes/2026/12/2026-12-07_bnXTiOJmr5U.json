@@ -1,0 +1,140 @@
+{
+  "video_id": "bnXTiOJmr5U",
+  "url": "https://www.youtube.com/watch?v=bnXTiOJmr5U",
+  "titulo": "Mano fuerte refugiada en monetarios como nunca antes - Cárpatos Apertura",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-07T08:17:45+00:00",
+  "fecha_resumen": "2026-12-19T12:25:12.084904+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "José Luis Cárpatos analiza la profunda desconfianza institucional en las bolsas, evidenciada por un récord histórico de 8,05 billones de dólares aparcados en fondos del mercado monetario estadounidense. La amplitud del mercado se encuentra en niveles extremadamente anómalos, con un 36% de las acciones moviéndose a contracorriente del índice y los fondos tecnológicos perdiendo todas sus ganancias del año. Además, las presiones regulatorias sobre Nvidia y las ventas de los CTA complican el panorama técnico de Wall Street, donde la falta de liquidez de la Reserva Federal sigue actuando como un freno decisivo.",
+    "ideas_clave": [
+      "Récord histórico de liquidez: las manos fuertes mantienen 8,05 billones de dólares en fondos monetarios estadounidenses, duplicando los 4 billones registrados durante la crisis de 2008.",
+      "Extrema anomalía de amplitud: el 36% de las acciones presentan beta negativa a 3 meses (se mueven al revés que el índice), superando con creces el 18% visto en la burbuja puntocom.",
+      "Giro brusco en fondos de cobertura: los fondos dedicados a tecnología (TMT) pasaron de ganar un 24% a mitad de año a una rentabilidad acumulada del 0%, borrando los bonus de Wall Street.",
+      "Posicionamiento bajista de los CTA: mantienen posiciones cortas del 67% en el S&P 500 y del 82% en el Nasdaq a corto plazo, con niveles de activación de compras aún muy alejados.",
+      "Crisis regulatoria en torno a Nvidia: la compañía enfrenta investigaciones del Senado de EE. UU., retrasos en la entrega del modelo 10-Q a la SEC e indagaciones sobre triangulación de chips a China vía Taiwán, provocando un desplome del 5% en la bolsa taiwanesa.",
+      "El balance de la Fed dicta el mercado: históricamente el S&P 500 sube una media anualizada del 17,2% cuando la Fed compra activos, mientras que cuatro de las últimas cinco grandes correcciones coincidieron con retirada de liquidez.",
+      "Corrección en el oro: acumula una caída del 31% desde máximos y un drenaje casi total de posiciones especulativas en futuros; según Goldman Sachs, una caída adicional de apenas el 4% agotaría las ventas de los fondos tendenciales."
+    ],
+    "tesis_principal": "Los inversores institucionales y fondos cuantitativos mantienen una extrema aversión al riesgo y un sesgo bajista debido a la retirada de liquidez de la Fed, las dudas sobre la IA y los problemas de Nvidia, lo que aleja la posibilidad de un rally de fin de año mientras no se recuperen niveles técnicos clave ni vuelva la inyección de liquidez.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Fed y tipos de interés EE. UU.",
+      "Liquidez y crédito",
+      "Tecnología e inteligencia artificial",
+      "Semiconductores",
+      "Oro y metales",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Oro",
+      "Bitcoin",
+      "EUR/USD",
+      "USD/JPY",
+      "Bono EE. UU. a 10 años",
+      "Bund alemán",
+      "Nvidia",
+      "CrowdStrike",
+      "Palo Alto Networks",
+      "Micron Technology",
+      "SoftBank"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.65,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "El S&P 500 volvió a cerrar bajo la media de 200 sesiones, los CTA están fuertemente cortos y no hay signos de un rally navideño."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "bajista",
+        "puntuacion": -0.8,
+        "justificacion": "La Fed continúa drenando liquidez del sistema, lo que históricamente ha generado caídas severas en los mercados."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Los fondos TMT borraron sus ganancias anuales y las sospechas en torno a la IA y el software provocan volatilidad extrema."
+      },
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.75,
+        "justificacion": "Nvidia arrastra problemas regulatorios, investigaciones de ventas a Taiwán y rebajas de recomendación en el sector como Micron."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Aunque ha caído un 31% utilizándose para cubrir llamadas de margen, se encuentra a solo un 4% de caída de agotar las ventas de los CTA."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Hay un 93% de probabilidad de subida de tipos en la reunión semanal pese a las presiones de Donald Trump pidiendo bajadas."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el oro cae un 4% adicional, los fondos sistemáticos (CTA) finalizarán su programa de ventas y se alcanzará una zona de suelo.",
+        "activo_o_variable": "Oro",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si el S&P 500 pierde la zona de soporte mayor entre 7.200 y 7.250 puntos, se activará una señal de alerta roja con caídas adicionales.",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "La producción de oro sintético o de laboratorio no tendrá ningún impacto significativo en la oferta ni en el precio del oro en los próximos 10 a 20 años.",
+        "activo_o_variable": "Oro",
+        "direccion": "lateral",
+        "horizonte": "> 1 año",
+        "conviccion_del_autor": "alta"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Patrimonio en fondos monetarios de EE. UU. alcanza 8,05 billones de dólares frente a los 4 billones de la crisis de 2008.",
+      "La capitalización combinada de CrowdStrike y Palo Alto Networks suma 680.000 millones de dólares, superando a la cesta SaaS de Goldman Sachs (659.000 millones).",
+      "El 36% de las acciones estadounidenses cotizan con beta negativa a 3 meses y el 23% a 1 año, una distorsión jamás vista.",
+      "Los CTA están cortos en un 67% en el S&P 500 y un 82% en el Nasdaq en el corto plazo; los niveles de recompra están en 7.680 y 28.372 respectivamente.",
+      "La rentabilidad de los fondos Long/Short fundamentales cayó del 18% a mitad de año al 8%, y la de fondos TMT del 24% al 0%.",
+      "El índice de la bolsa de Taiwán cayó un 5% con 989 valores a la baja frente a solo 89 al alza tras las dudas sobre Nvidia.",
+      "Los Credit Default Swaps (CDS) de SoftBank subieron a 585 puntos básicos, su nivel más alto desde 2009.",
+      "Históricamente, la rentabilidad media anualizada del S&P 500 con compras de balance de la Fed es del 17,2%, frente al 9,2% con balance plano y 11,1% con QT."
+    ],
+    "riesgos_mencionados": [
+      "Continuación de la retirada de liquidez por parte de la Reserva Federal.",
+      "Investigaciones del Senado estadounidense y la SEC contra Jensen Huang y Nvidia por presunta evasión de controles de exportación hacia China.",
+      "Pérdida del soporte crítico del S&P 500 en los 7.200-7.250 puntos tras el fallo en consolidar la media de 200 sesiones.",
+      "Presión sobre los CDS de entidades vinculadas al ecosistema tecnológico como SoftBank.",
+      "Posible vulnerabilidad cripto frente a avances en inteligencia artificial."
+    ],
+    "participantes": [
+      "José Luis Cárpatos"
+    ],
+    "nivel_conviccion": "alta",
+    "es_contenido_de_mercados": true
+  }
+}

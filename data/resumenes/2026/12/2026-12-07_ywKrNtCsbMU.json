@@ -1,0 +1,118 @@
+{
+  "video_id": "ywKrNtCsbMU",
+  "url": "https://www.youtube.com/watch?v=ywKrNtCsbMU",
+  "titulo": "Nvidia despierta temores - Media sesión Cárpatos",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-07T11:38:16+00:00",
+  "fecha_resumen": "2026-12-19T12:24:42.052046+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "La sesión bursátil se ve lastrada por la caída de Nvidia de un 4%, lo que impide el rebote en Wall Street ante la incertidumbre por sus cuentas y el sector de la inteligencia artificial. Los analistas de Goldman Sachs plantean dos escenarios a corto plazo condicionados por los resultados contables de Nvidia, la reunión de la Reserva Federal y los datos de inflación. En Europa destaca el desplome de Vestas del 15% por problemas técnicos en aerogeneradores marinos, mientras que en materias primas Irak ofrece fuertes descuentos en petróleo e inversores cuantitativos vigilan niveles de recompra en el oro.",
+    "ideas_clave": [
+      "Nvidia cae un 4% y arrastra al Nasdaq, frenando las opciones de rebote en el S&P 500 y el Russell 2000 debido a dudas sobre su informe 10-Q y la financiación de sus clientes.",
+      "Goldman Sachs contempla dos escenarios: uno alcista si no hay irregularidades en Nvidia, el IPC mensual queda en 0,15% y la Fed frena subidas; y otro bajista si hay problemas contables, persistencia de inflación y tono duro del banco central.",
+      "Vestas se hunde un 15% en la bolsa europea tras un grave incidente técnico en una pala eólica marina, arrastrando al sector de renovables.",
+      "Irak ofrece descuentos de entre 8 y 13 dólares por barril para colocar crudo fuera del estrecho de Ormuz.",
+      "Bank of America señala que una subida del 1,3% en el oro (hasta 3.858 $/onza) forzaría el cierre de cortos y recompras masivas por parte de fondos CTA.",
+      "Deutsche Bank estima que el precio medio de compra de los tenedores veteranos de Bitcoin ronda los 48.000 dólares, nivel crítico para evitar ventas adicionales."
+    ],
+    "tesis_principal": "El mercado se encuentra en un punto de indecisión y cautela extrema, pendiente de la confirmación de irregularidades contables en Nvidia, de las decisiones de la Reserva Federal y de los datos de inflación.",
+    "temas": [
+      "Semiconductores",
+      "Tecnología e inteligencia artificial",
+      "Bolsa EE. UU.",
+      "Bolsa Europa",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Oro y metales",
+      "Energía y petróleo",
+      "Criptomonedas"
+    ],
+    "activos_mencionados": [
+      "Nvidia",
+      "Nasdaq 100",
+      "S&P 500",
+      "Russell 2000",
+      "Vestas",
+      "Petróleo",
+      "Oro",
+      "Bitcoin"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.4,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Semiconductores",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Nvidia cae con fuerza ante la inquietud por retrasos en su presentación contable 10-Q y dudas en su modelo de negocio de IA."
+      },
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "El Nasdaq y los principales índices no logran consolidar el rebote ante la incertidumbre técnica y macroeconómica."
+      },
+      {
+        "tema": "Bolsa Europa",
+        "sentimiento": "neutral",
+        "puntuacion": -0.1,
+        "justificacion": "Comportamiento mixto por sectores, pero con fuerte castigo a Vestas y al sector eólico por problemas mecánicos."
+      },
+      {
+        "tema": "Oro y metales",
+        "sentimiento": "alcista",
+        "puntuacion": 0.4,
+        "justificacion": "Pese a caer en el día, los bancos centrales compran y un leve rebote del 1,3% activaría recompras masivas forzosas de fondos CTA."
+      },
+      {
+        "tema": "Criptomonedas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.3,
+        "justificacion": "La mayoría de tenedores de Bitcoin entra en pérdidas y se presiona el precio medio de tenencia a largo plazo."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si el oro sube un 1,3% desde el cierre del viernes hasta la zona de 3.858 dólares, los fondos CTA estarán forzados a recomprar sus posiciones cortas.",
+        "activo_o_variable": "Oro",
+        "direccion": "sube",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "alta"
+      },
+      {
+        "afirmacion": "Alejarse por debajo de la zona de 48.000 dólares en Bitcoin podría provocar un incremento de ventas de tenedores en pérdidas.",
+        "activo_o_variable": "Bitcoin",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "Nvidia registra un retroceso del 4% en la sesión.",
+      "El sector de seguros europeo sube un 0,73% mientras el tecnológico cae un 0,51%.",
+      "Las acciones de Vestas caen un 15% por el desprendimiento de una pala en un parque eólico marino.",
+      "Irak aplica rebajas de 8 a 13 dólares por barril para la venta de crudo evitando el estrecho de Ormuz.",
+      "El nivel clave de recompra de cortos para los fondos CTA en futuros de oro se sitúa en los 3.858 dólares por onza (+1,3%).",
+      "El precio medio de coste para tenedores veteranos de Bitcoin se sitúa en torno a 48.000 dólares según Deutsche Bank."
+    ],
+    "riesgos_mencionados": [
+      "Posibles irregularidades o retrasos contables en el formulario 10-Q de Nvidia.",
+      "Riesgo de falta de financiación entre compradores habituales de chips de IA.",
+      "Reunión de la Fed con posibles advertencias de tipos altos durante más tiempo.",
+      "Dato de inflación (IPC) por encima de lo esperado.",
+      "Fallo estructural no puntual en aerogeneradores de Vestas que afecte a más proyectos."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Priborovsky (mencionado, analista de Goldman Sachs)"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}

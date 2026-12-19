@@ -1,0 +1,134 @@
+{
+  "video_id": "oTC2ErNrj5c",
+  "url": "https://www.youtube.com/watch?v=oTC2ErNrj5c",
+  "titulo": "Rebote pero sigue desconfianza IA - Cárpatos Apertura",
+  "canal": "José Luis Cárpatos",
+  "handle": "@JoséLuisCárpatos",
+  "idioma_canal": "es",
+  "region": "España",
+  "tipo_canal": "actualidad diaria",
+  "fecha_publicacion": "2026-12-08T08:13:11+00:00",
+  "fecha_resumen": "2026-12-19T12:23:30.457825+00:00",
+  "modelo": "gemini-3.8-flash",
+  "fuente": "video",
+  "resumen": {
+    "resumen_breve": "El mercado intenta un rebote técnico liderado por Nvidia tras dos sesiones de fuertes caídas, aunque sin catalizadores fundamentales sólidos de fondo. Persiste una gran división entre analistas como Simon White, que alerta de recesión inminente por señales de estrés, y Mike Wilson, que mantiene una postura alcista apoyada en beneficios futuros. Goldman Sachs destaca la persistente desconfianza sobre la sostenibilidad del capex en inteligencia artificial, el retraso contable de Nvidia y una severa falta de liquidez en el libro de órdenes. La fuerte rotación hacia sectores defensivos en detrimento de la tecnología evidencia un claro sesgo de aversión al riesgo ante las inminentes citas de la Fed y el IPC.",
+    "ideas_clave": [
+      "Divergencia entre analistas estrella: Simon White (Bloomberg) alerta de recesión y prevé una caída del 33% si la Fed no recorta tipos ya, mientras que Mike Wilson (Morgan Stanley) ve caídas como oportunidad de compra esperando un crecimiento del 14% en beneficios para 2027.",
+      "El rebote matinal del mercado está impulsado por Nvidia (+2%) rebotando desde soportes semanales, pero carece de argumentos fundamentales sólidos.",
+      "Goldman Sachs identifica cinco causas del castigo: dudas crecientes sobre la rentabilidad del capex en IA, retraso en las cuentas (10-Q) de Nvidia (-5%), ruptura de negociaciones de fusión de Tesla con SpaceX (-11%), miedo a la reunión de la Fed y al IPC, y una caída del 50% en la liquidez del mercado.",
+      "Según Bloomberg, la previsión de inversión acumulada (capex) en infraestructura en la nube para 2027-2030 se ha recortado un 41%, apuntando a un techo de inversión.",
+      "Rotación masiva hacia activos defensivos desde máximos de octubre: consumo básico (+13%) y salud (+10,9%) lideran las subidas, mientras tecnología se desploma un 22,2%.",
+      "Tensión en el mercado de crédito: los CDS a 5 años de Oracle escalan a 420 puntos básicos, encareciendo drásticamente la cobertura contra impago.",
+      "Bank of America proyecta una depreciación adicional del 6% en el euro frente al dólar en el primer semestre de 2027, aproximándolo a la paridad."
+    ],
+    "tesis_principal": "El rebote actual es vulnerable y puramente técnico; la pérdida de liquidez, la rotación hacia sectores defensivos y las dudas estructurales sobre el gasto en inteligencia artificial imponen cautela ante las decisiones de la Fed y los datos de inflación.",
+    "temas": [
+      "Bolsa EE. UU.",
+      "Tecnología e inteligencia artificial",
+      "Fed y tipos de interés EE. UU.",
+      "Inflación",
+      "Liquidez y crédito",
+      "Dólar y divisas",
+      "Análisis técnico"
+    ],
+    "activos_mencionados": [
+      "S&P 500",
+      "Nasdaq 100",
+      "Russell 2000",
+      "Dow Jones",
+      "DAX 40",
+      "Euro Stoxx 50",
+      "IBEX 35",
+      "Nvidia",
+      "Tesla",
+      "Oracle",
+      "EUR/USD",
+      "USD/JPY",
+      "Bitcoin",
+      "Oro",
+      "Petróleo WTI",
+      "Bono EE. UU. 10 años",
+      "Bund alemán"
+    ],
+    "sentimiento_general": "bajista",
+    "puntuacion_sentimiento": -0.4,
+    "sentimiento_por_tema": [
+      {
+        "tema": "Bolsa EE. UU.",
+        "sentimiento": "bajista",
+        "puntuacion": -0.4,
+        "justificacion": "Pérdida de la media de 200 sesiones, curva de VIX invertida y fuerte salida de dinero hacia sectores defensivos."
+      },
+      {
+        "tema": "Tecnología e inteligencia artificial",
+        "sentimiento": "bajista",
+        "puntuacion": -0.6,
+        "justificacion": "Crecientes dudas sobre el retorno del capex y desplome de las previsiones de gasto en centros de datos."
+      },
+      {
+        "tema": "Liquidez y crédito",
+        "sentimiento": "muy bajista",
+        "puntuacion": -0.7,
+        "justificacion": "Iliquidez en mínimos con caída del 50% en la profundidad de órdenes y fuerte encarecimiento de los CDS corporativos."
+      },
+      {
+        "tema": "Fed y tipos de interés EE. UU.",
+        "sentimiento": "neutral",
+        "puntuacion": 0.0,
+        "justificacion": "Expectación e incertidumbre total ante la reunión del banco central y las declaraciones sobre futuras decisiones."
+      },
+      {
+        "tema": "Dólar y divisas",
+        "sentimiento": "bajista",
+        "puntuacion": -0.5,
+        "justificacion": "Bank of America pronostica una caída adicional del 6% para el euro frente al dólar hacia la paridad."
+      }
+    ],
+    "predicciones": [
+      {
+        "afirmacion": "Si la Fed no gira a tiempo recortando tipos ante las señales de estrés, la economía entrará en recesión con una caída media de la bolsa del 33%",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "no especificado",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "El euro bajará otro 6% frente al dólar dirigiéndose hacia la zona de paridad",
+        "activo_o_variable": "EUR/USD",
+        "direccion": "baja",
+        "horizonte": "primer semestre 2027",
+        "conviccion_del_autor": "media"
+      },
+      {
+        "afirmacion": "Si el S&P 500 pierde el soporte de la banda inferior en 7.200 puntos, podría caer hasta los 7.000 puntos",
+        "activo_o_variable": "S&P 500",
+        "direccion": "baja",
+        "horizonte": "corto plazo",
+        "conviccion_del_autor": "media"
+      }
+    ],
+    "datos_y_argumentos": [
+      "La inversión estimada en nube entre 2027 y 2030 ha sido revisada a la baja un 41% según Bloomberg.",
+      "Las órdenes de compra en primera línea del mercado sumaron solo 3,4 millones de dólares, un 50% menos respecto al viernes.",
+      "El sector tecnológico acumula una caída del 22,2% desde el 6 de octubre, mientras que consumo básico sube un 13% y salud un 10,9%.",
+      "Los CDS a 5 años de Oracle se situaron en 420 puntos básicos, lo que supone pagar 420.000 dólares anuales para cubrir 10 millones de deuda.",
+      "El mercado de opciones descuenta un movimiento implícito de +/-1,40% para el día de la Fed y de +/-1,80% para el dato de IPC."
+    ],
+    "riesgos_mencionados": [
+      "Peligro de recesión económica si la Fed mantiene tipos restrictivos por demasiado tiempo.",
+      "Falta de liquidez severa que amplifica cualquier orden de compra o venta en mercado.",
+      "Pérdida de soportes técnicos clave en el S&P 500 como los 7.250 y 7.200 puntos.",
+      "Posible intervención cambiaria en el cruce USD/JPY en niveles de 160.",
+      "Escalada geopolítica en el estrecho de Ormuz tras ataques a buques metaneros."
+    ],
+    "participantes": [
+      "José Luis Cárpatos",
+      "Simon White",
+      "Mike Wilson",
+      "Ryan Detrick"
+    ],
+    "nivel_conviccion": "media",
+    "es_contenido_de_mercados": true
+  }
+}
